@@ -1,0 +1,8 @@
+name = "rubric-counter"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rubric-counter"
+database_id = "595e6b80-4f07-495c-9577-c4020656b8fd"

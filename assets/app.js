@@ -71,6 +71,37 @@
     toast.timer = setTimeout(() => { t.hidden = true; }, 2200);
   }
 
+  // Visit and download counter (Cloudflare Worker with a D1 database; source in counter/).
+  const COUNTER_URL = "https://rubric-counter.yesselmanlab-unl.workers.dev";
+  const VISIT_KEY = "rubric-visit-counted";
+
+  function showUsage(c) {
+    if (!c || typeof c.visits !== "number") return;
+    $("stat-visits").textContent = fmtInt(c.visits);
+    $("stat-downloads").textContent = fmtInt(c.downloads);
+    $("stat-visits-box").hidden = false;
+    $("stat-downloads-box").hidden = false;
+  }
+
+  function counter(method, path) {
+    return fetch(COUNTER_URL + path, { method, cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then(showUsage)
+      .catch(() => {});
+  }
+
+  // Counts a visit once per browser session (reloads do not count again) and shows the totals.
+  function loadUsage() {
+    let counted = false;
+    try { counted = sessionStorage.getItem(VISIT_KEY) === "1"; } catch (e) { /* storage blocked */ }
+    if (counted) { counter("GET", "/counts"); return; }
+    try { sessionStorage.setItem(VISIT_KEY, "1"); } catch (e) { /* storage blocked */ }
+    counter("POST", "/hit?k=visits");
+  }
+
+  // Adds one to the download count and shows the new totals.
+  function countDownload() { counter("POST", "/hit?k=downloads"); }
+
   function downloadBlob(text, name, type) {
     const url = URL.createObjectURL(new Blob([text], { type }));
     const a = document.createElement("a");
@@ -139,6 +170,7 @@
     $("stat-entries").textContent = fmtInt(state.rows.length);
     $("stat-updated").textContent = last ? last.date : "n/a";
     $("stat-version").textContent = last ? last.rubric_version : "n/a";
+    loadUsage();
   }
 
   // ---- Table of all entries ----------------------------------------------------
@@ -437,7 +469,7 @@
   // The ZIP is built in the browser from the gzipped reports as they download. Chrome
   // and Edge write it straight to disk; other browsers hold it in memory until the end.
 
-  const ZIP_WORKERS = 6;
+  const ZIP_WORKERS = 12;
   const MEMORY_WARN_BYTES = 500e6;
   const BYTES_PER_NT = 90;  // gzipped report size per RNA nucleotide, for the estimate
   let zipJob = null;
@@ -480,7 +512,7 @@
     $("zip-progress").hidden = false;
     const progress = () => {
       $("zip-progress-label").textContent =
-        `Downloading ${fmtInt(done)} of ${fmtInt(ids.length)} reports (${fmtBytes(zip.bytes())})`;
+        `Downloading ${fmtInt(done)} of ${fmtInt(ids.length)} reports`;
       $("zip-bar-fill").style.width = `${(100 * done / ids.length).toFixed(1)}%`;
     };
     progress();
@@ -521,6 +553,7 @@
       await zip.finish();
       if (file) await file.close();
       else saveBlob(new Blob(chunks, { type: "application/zip" }), name);
+      countDownload();
       toast(missing.length ? `Saved; ${missing.length} reports could not be downloaded (see missing.txt)` : "Download complete");
     } catch (e) {
       const byUser = cancelled;
@@ -1095,7 +1128,8 @@
       const copy = e.target.closest("[data-copy]");
       if (copy) { copyText(copy.dataset.copy); return; }
       if (e.target.closest("[data-copy-link]")) { copyText(location.href, "Link copied"); return; }
-      if (e.target.closest('[data-dl="json"]')) downloadBlob(data.text, `${id}.json`, "application/json");
+      if (e.target.closest('a[download][href$=".json.gz"]')) { countDownload(); return; }
+      if (e.target.closest('[data-dl="json"]')) { downloadBlob(data.text, `${id}.json`, "application/json"); countDownload(); }
     };
     redrawTables = draw;
     draw();

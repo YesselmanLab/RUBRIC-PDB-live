@@ -46,6 +46,33 @@ test("the archive passes unzip's integrity check", async () => {
   execFileSync("unzip", ["-tq", "t.zip"], { cwd: dir });
 });
 
+test("files added by parallel workers stay whole and keep their names", async () => {
+  // Same pattern as the site: 12 workers take ids from a shared list and add each
+  // report once its (randomly delayed) download finishes, while writes are slow too.
+  const ids = Array.from({ length: 300 }, (_, i) => `ID${String(i).padStart(4, "0")}`);
+  const body = (id) => JSON.stringify({ pdb_id: id, pad: id.repeat(50 + (Number(id.slice(2)) % 37) * 40) });
+  const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+  const chunks = [];
+  const zip = ZipWriter(async (c) => { await wait(Math.random() * 2); chunks.push(Buffer.from(c)); });
+  let next = 0;
+  async function worker() {
+    while (next < ids.length) {
+      const id = ids[next++];
+      await wait(Math.random() * 5);
+      await zip.addGzip(`rubric_pdb_reports/${id}.json`, new Uint8Array(zlib.gzipSync(body(id))));
+    }
+  }
+  await Promise.all(Array.from({ length: 12 }, worker));
+  await zip.finish();
+  const buf = Buffer.concat(chunks);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "rubric-zip-"));
+  fs.writeFileSync(path.join(dir, "t.zip"), buf);
+  execFileSync("unzip", ["-tq", "t.zip"], { cwd: dir });
+  const out = unzipTo(buf);
+  assert.equal(fs.readdirSync(path.join(out, "rubric_pdb_reports")).length, ids.length);
+  for (const id of ids) assert.equal(fs.readFileSync(path.join(out, `rubric_pdb_reports/${id}.json`), "utf8"), body(id));
+});
+
 test("gzip headers with a file name are skipped correctly", () => {
   const body = Buffer.from('{"a":1}');
   const plain = zlib.gzipSync(body);

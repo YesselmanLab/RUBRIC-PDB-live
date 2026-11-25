@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261117f">
+  <link rel="stylesheet" href="assets/style.css?v=20261125">
   <script>
     try {
       var t = localStorage.getItem("rubric-theme");
@@ -63,6 +63,8 @@
             <div><dt>Entries</dt><dd id="stat-entries">&nbsp;</dd></div>
             <div><dt>Last updated</dt><dd id="stat-updated">&nbsp;</dd></div>
             <div><dt>RUBRIC version</dt><dd id="stat-version">&nbsp;</dd></div>
+            <div id="stat-visits-box" hidden><dt>Visits</dt><dd id="stat-visits">&nbsp;</dd></div>
+            <div id="stat-downloads-box" hidden><dt>Downloads</dt><dd id="stat-downloads">&nbsp;</dd></div>
           </dl>
           </div>
         </div>
@@ -177,8 +179,9 @@
       <div class="wrap about-grid">
         <div>
           <h2>About</h2>
-          <p><a href="https://github.com/YesselmanLab/RUBRIC" target="_blank" rel="noopener">RUBRIC</a> classifies the base pairs of an RNA structure in the Leontis-Westhof scheme and scores each pair from 0 to 100 against pairs of the same type and class in high-quality structures. It also assigns each backbone suite to a conformer, suggests target torsions for suites that fit poorly, and flags riboses whose pucker is inconsistent.</p>
-          <p>Every Thursday, the day after the weekly PDB release, this site scores the RNA entries that are new or were revised and removes entries that were made obsolete. All results come from one RUBRIC version, shown at the top of the page.</p>
+          <p><a href="https://github.com/YesselmanLab/RUBRIC" target="_blank" rel="noopener">RUBRIC</a> (Rapid Unified Base-pair, Ribose and backbone Integrity Check) classifies the base pairs of an RNA structure in the Leontis-Westhof scheme and reports both candidate classes when a pair's geometry is ambiguous. Each unambiguous pair is scored from 0 to 100 against pairs of the same type and class in high-quality structures, and the parameters responsible for a low score are listed. RUBRIC also assigns each backbone suite to a conformer, suggests target torsions for suites that fit poorly, and flags riboses whose pucker is inconsistent.</p>
+          <p>For each entry, the pair score is the mean score of its scored pairs, and the RUBRIC suiteness is the mean over its backbone suites, as in the wwPDB validation report.</p>
+          <p>This site provides PDB-wide RNA analyses, updated weekly and accessible through this interface and as downloadable reports for automated analysis and machine-learning workflows. All results come from one RUBRIC version, shown at the top of the page.</p>
         </div>
         <div>
           <h3>Pair tiers</h3>
@@ -199,7 +202,6 @@
         <a href="https://github.com/YesselmanLab/RUBRIC-PDB-live/blob/main/data/LICENSE" target="_blank" rel="noopener">Data CC BY 4.0</a>
         <a href="https://github.com/YesselmanLab/RUBRIC-PDB-live/blob/main/LICENSE" target="_blank" rel="noopener">Code MIT</a>
         <a href="https://www.rcsb.org" target="_blank" rel="noopener">Structures from the RCSB PDB</a>
-        <a href="https://github.com/YesselmanLab/RUBRIC-PDB-live/issues" target="_blank" rel="noopener">Report a problem</a>
       </span>
     </div>
   </footer>
@@ -209,6 +211,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
   <script src="assets/zip.js?v=20261117f"></script>
   <script src="assets/rubric3d.js?v=20261117f"></script>
-  <script src="assets/app.js?v=20261117f"></script>
+  <script src="assets/app.js?v=20261125b"></script>
 </body>
 </html>
