@@ -3,12 +3,12 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 10FB,E. coli TGT covalent intermediate with 1 tRNA,ELECTRON MICROSCOPY,3.01,2026-07-15,2026-07-29,1,85,33,33,33,0,95.82,17,13,3,0.42,24,0,1.0,2026-11-18
 10FC,E. coli TGT covalent intermediate with 2 tRNAs,ELECTRON MICROSCOPY,2.72,2026-07-22,2026-07-29,2,170,69,69,69,0,96.85,38,27,4,0.38,55,0,1.0,2026-11-18
 10FZ,30S ribosomal subunit from E. coli missing the gene encoding for the 16S rRNA 2'-O-methyltransferase RsmI,ELECTRON MICROSCOPY,2.91,2026-03-18,2026-04-08,1,1542,640,640,640,0,96.05,359,245,36,0.47,367,0,1.0,2026-11-18
-10JF,Structure of Human Argonaute2-miR200b RISC bound to 13nt long target in closed conformation,ELECTRON MICROSCOPY,3.4,2026-09-23,2026-09-23,2,35,6,6,6,0,97.16,1,5,0,0.28,13,0,1.0,2026-11-18
-10JG,Structure of Human Argonaute2-miR200b RISC bound to 13nt long target in open conformation,ELECTRON MICROSCOPY,3.6,2026-09-23,2026-09-23,2,35,9,9,9,0,93.32,5,3,1,0.32,14,0,1.0,2026-11-18
-10JH,Structure of Human Argonaute2-miR200b RISC bound to 14nt long target RNA,ELECTRON MICROSCOPY,3.4,2026-09-23,2026-09-23,2,36,9,9,9,0,91.64,4,4,1,0.34,11,0,1.0,2026-11-18
-10JI,Structure of Human Argonaute2-miR200b RISC bound to 14nt long target in complex with kinase CK1alpha,ELECTRON MICROSCOPY,3.7,2026-09-23,2026-09-23,2,36,10,10,10,0,93.9,4,5,1,0.36,9,0,1.0,2026-11-18
-10JJ,Structure of Human Argonaute2-miR200b RISC bound to 30nt long target RNA,ELECTRON MICROSCOPY,2.8,2026-09-23,2026-09-23,2,52,11,11,11,0,98.01,7,4,0,0.44,8,0,1.0,2026-11-18
-10JK,Structure of Human Argonaute2-miR200b RISC bound to 30nt long target in complex with kinase CK1alpha,ELECTRON MICROSCOPY,2.8,2026-09-23,2026-09-23,2,52,12,12,12,0,96.24,7,4,1,0.40,8,0,1.0,2026-11-18
+10JF,Structure of Human Argonaute2-miR200b RISC bound to 13nt long target in closed conformation,ELECTRON MICROSCOPY,3.4,2026-09-23,2026-11-25,2,35,6,6,6,0,97.16,1,5,0,0.28,13,0,1.0,2026-11-26
+10JG,Structure of Human Argonaute2-miR200b RISC bound to 13nt long target in open conformation,ELECTRON MICROSCOPY,3.6,2026-09-23,2026-11-25,2,35,9,9,9,0,93.32,5,3,1,0.32,14,0,1.0,2026-11-26
+10JH,Structure of Human Argonaute2-miR200b RISC bound to 14nt long target RNA,ELECTRON MICROSCOPY,3.4,2026-09-23,2026-11-25,2,36,9,9,9,0,91.64,4,4,1,0.34,11,0,1.0,2026-11-26
+10JI,Structure of Human Argonaute2-miR200b RISC bound to 14nt long target in complex with kinase CK1alpha,ELECTRON MICROSCOPY,3.7,2026-09-23,2026-11-25,2,36,10,10,10,0,93.9,4,5,1,0.36,9,0,1.0,2026-11-26
+10JJ,Structure of Human Argonaute2-miR200b RISC bound to 30nt long target RNA,ELECTRON MICROSCOPY,2.8,2026-09-23,2026-11-25,2,52,11,11,11,0,98.01,7,4,0,0.44,8,0,1.0,2026-11-26
+10JK,Structure of Human Argonaute2-miR200b RISC bound to 30nt long target in complex with kinase CK1alpha,ELECTRON MICROSCOPY,2.8,2026-09-23,2026-11-25,2,52,12,12,12,0,96.24,7,4,1,0.40,8,0,1.0,2026-11-26
 10MA,"Closed Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with a closed active site (closed TL, SI3 and RH-FL)",ELECTRON MICROSCOPY,2.9,2026-04-29,2026-07-15,1,19,29,0,0,0,,0,0,0,0.57,0,0,1.0,2026-11-18
 10MB,"Open1 Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with an open active site (open TL, SI3 and RH-FL)",ELECTRON MICROSCOPY,2.9,2026-04-29,2026-07-15,1,19,24,0,0,0,,0,0,0,0.64,1,0,1.0,2026-11-18
 10MC,"Open2 Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with an open active site (open TL, SI3 and RH-FL)",ELECTRON MICROSCOPY,2.8,2026-04-29,2026-07-15,1,19,24,0,0,0,,0,0,0,0.72,1,0,1.0,2026-11-18
@@ -24,6 +24,8 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 10QM,E.coli 50S ribosomal subunit bound to compound 48a,ELECTRON MICROSCOPY,2.49,2026-06-10,2026-09-23,2,3024,1339,1339,1337,2,98.76,1162,147,28,0.47,493,0,1.0,2026-11-18
 10RR,Human RNase PNK bound to AMPPNP ligand + rCAA in PNK active site,ELECTRON MICROSCOPY,3.5,2026-08-26,2026-09-16,2,6,0,0,0,0,,0,0,0,0.82,0,0,1.0,2026-11-18
 10YZ,Crystal structure of mouse DXO in complex with pGGGUU RNA and two magnesium ions,X-RAY DIFFRACTION,1.6,2026-06-10,2026-06-10,1,5,0,0,0,0,,0,0,0,0.69,0,0,1.0,2026-11-18
+10ZD,Wild-type Escherichia coli ribosome stalled with antibiotic tedizolid and MNTAIK peptide,ELECTRON MICROSCOPY,2.16,2026-11-25,2026-11-25,5,4660,2110,2110,2106,4,98.94,1806,272,28,0.57,686,1,1.0,2026-11-26
+10ZE,Wild-type Escherichia coli ribosome stalled with MNTAIK peptide,ELECTRON MICROSCOPY,2.77,2026-11-25,2026-11-25,5,4660,2106,2106,2099,7,98.91,1731,345,23,0.52,819,3,1.0,2026-11-26
 10ZP,Cryo-EM structure of TccCas13a-crRNA-target RNA ternary complex,ELECTRON MICROSCOPY,3.13,2026-10-07,2026-10-28,1,95,35,35,35,0,97.5,23,12,0,0.52,28,0,1.0,2026-11-18
 10ZT,gRNAde designed RNA molecule,ELECTRON MICROSCOPY,2.9,2026-05-27,2026-09-09,1,519,44,44,44,0,99.42,35,9,0,0.50,20,0,1.0,2026-11-18
 10ZU,MPNN-fixbb designed RNA molecule,ELECTRON MICROSCOPY,4.0,2026-05-27,2026-09-09,1,518,40,40,40,0,95.96,18,22,0,0.45,28,0,1.0,2026-11-18
@@ -67,8 +69,8 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 12CF,Head-on RNAP-RNAP Collision: 29 bp distance,ELECTRON MICROSCOPY,2.87,2026-11-11,2026-11-11,1,13,32,0,0,0,,0,0,0,0.65,1,0,1.0,2026-11-18
 12CG,Head-on RNAP-RNAP Collision: 31 bp distance,ELECTRON MICROSCOPY,2.62,2026-11-11,2026-11-11,1,13,33,0,0,0,,0,0,0,0.62,1,0,1.0,2026-11-18
 12CH,Head-on RNAP-RNAP Collision: RNA hairpin,ELECTRON MICROSCOPY,2.93,2026-11-11,2026-11-11,1,33,37,5,5,0,93.48,3,1,1,0.44,4,2,1.0,2026-11-18
-12CI,"Structure of dopamine-binding aptamer, DGR-1A, in complex with dopamine",X-RAY DIFFRACTION,2.59,2026-05-13,2026-08-12,2,164,80,80,80,0,97.41,48,31,1,0.41,39,1,1.0,2026-11-18
-12CJ,"Apo structure of dopamine-binding aptamer, DGR-1B",X-RAY DIFFRACTION,2.93,2026-05-13,2026-05-13,2,154,74,74,74,0,97.79,47,26,1,0.56,22,0,1.0,2026-11-18
+12CI,"Structure of dopamine-binding aptamer, DGR-1A, in complex with dopamine",X-RAY DIFFRACTION,2.59,2026-05-13,2026-11-25,2,164,80,80,80,0,97.41,48,31,1,0.41,39,1,1.0,2026-11-26
+12CJ,"Apo structure of dopamine-binding aptamer, DGR-1B",X-RAY DIFFRACTION,2.93,2026-05-13,2026-11-25,2,154,74,74,74,0,97.79,47,26,1,0.56,22,0,1.0,2026-11-26
 12DM,AHA hibernation factor bound to the 70S ribosome of Haloferax volcanii,ELECTRON MICROSCOPY,2.4,2026-11-04,2026-11-11,4,4586,1970,1970,1967,3,99.07,1702,244,21,0.56,588,0,1.0,2026-11-18
 12DP,"Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with sparsomycin, mRNA, and aminoacylated initiator P-site fMet-tRNAmet at 2.95A resolution",X-RAY DIFFRACTION,2.95,2026-09-09,2026-09-09,10,9316,4109,4109,4096,13,95.97,2023,1901,172,0.42,1828,0,1.0,2026-11-18
 12DQ,"Crystal structure of Thermus thermophilus 70S ribosome in complex with sparsomycin, protein Y, and P-site MTI-tripeptidyl-tRNA analog ACCA-ITM at 2.75A resolution",X-RAY DIFFRACTION,2.75,2026-09-09,2026-09-09,8,9122,4072,4072,4060,12,96.24,2077,1814,169,0.41,1795,1,1.0,2026-11-18
@@ -826,6 +828,12 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 1ZZ5,Molecular Recognition of RNA by Neomycin and a Restricted Neomycin Derivative,X-RAY DIFFRACTION,3.0,2005-09-20,2024-02-14,4,58,24,24,24,0,93.43,9,13,2,0.64,5,0,1.0,2026-11-18
 1ZZN,Crystal structure of a group I intron/two exon complex that includes all catalytic metal ion ligands.,X-RAY DIFFRACTION,3.37,2005-08-30,2023-08-23,3,222,90,90,90,0,94.31,40,42,8,0.41,48,2,1.0,2026-11-18
 205D,STRUCTURE OF AN RNA DOUBLE HELIX INCLUDING URACIL-URACIL BASE PAIRS IN AN INTERNAL LOOP,X-RAY DIFFRACTION,2.64,1995-09-15,2024-02-14,2,24,12,12,12,0,94.14,3,9,0,0.24,8,0,1.0,2026-11-18
+20XO,Gdi-1 pre back-splicing(Mg2+),ELECTRON MICROSCOPY,2.53,2026-11-25,2026-11-25,2,941,360,360,358,2,97.68,271,75,12,0.52,157,1,1.0,2026-11-26
+20XQ,Gdi-1 post branching,ELECTRON MICROSCOPY,2.69,2026-11-25,2026-11-25,2,1742,353,353,350,3,98.01,261,82,7,0.50,162,0,1.0,2026-11-26
+20XR,Gdi-1 pre branching(Ca2+),ELECTRON MICROSCOPY,3.0,2026-11-25,2026-11-25,1,935,339,339,338,1,96.74,218,105,15,0.45,199,0,1.0,2026-11-26
+20XS,Gdi-1 pre back-splicing(Ca2+),ELECTRON MICROSCOPY,3.2,2026-11-25,2026-11-25,2,941,343,343,342,1,97.01,217,109,16,0.40,213,0,1.0,2026-11-26
+20YA,Gdi-1 Branched Product(Cs-Mg),ELECTRON MICROSCOPY,2.82,2026-11-25,2026-11-25,1,934,335,335,334,1,97.89,257,71,6,0.46,165,0,1.0,2026-11-26
+20YB,Gdi-1 pre back-splicing(Cs-Mg),ELECTRON MICROSCOPY,2.59,2026-11-25,2026-11-25,2,941,355,355,354,1,98.2,280,68,6,0.53,145,0,1.0,2026-11-26
 219D,DNA/RNA HYBRID DUPLEX (5'-D(*GP*CP*TP*AP*TP*AP*APS*TP*GP*G)-3')(DOT) (5'-R(*CP*CP*AP*UP*UP*AP*UP*AP*GP*C)-3') WITH A PHOSPHOROTHIOATE MOIETY,SOLUTION NMR,,1995-10-15,2024-05-22,1,10,10,0,0,0,,0,0,0,0.41,1,0,1.0,2026-11-18
 21BH,Cryo-EM structure of type VII CRISPR-Cas complex at the target engagement state,ELECTRON MICROSCOPY,3.1,2026-04-22,2026-04-22,2,114,23,23,23,0,91.91,3,17,3,0.29,28,0,1.0,2026-11-18
 21CB,Cryo-EM structure of DICER with pre-mir-517a-GU in pre-dicing state,ELECTRON MICROSCOPY,3.0,2026-03-11,2026-05-27,1,61,22,22,22,0,93.76,9,11,2,0.55,11,0,1.0,2026-11-18
@@ -835,8 +843,9 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 21DZ,Cryo-EM structure of AtCas9-sgRNA-underwound DNA (CATA PAM) ternary complex,ELECTRON MICROSCOPY,2.41,2026-07-01,2026-07-22,1,117,69,35,35,0,99.13,33,1,1,0.60,14,0,1.0,2026-11-18
 21EA,Cryo-EM structure of AtCas9-sgRNA-underwound DNA (TATA PAM) ternary complex,ELECTRON MICROSCOPY,2.65,2026-07-01,2026-07-22,1,117,69,34,34,0,97.85,28,4,2,0.56,15,0,1.0,2026-11-18
 21ET,1'-sugar-tethered cholesterol-modified siRNA,X-RAY DIFFRACTION,2.8,2026-07-15,2026-08-12,6,78,24,24,24,0,98.52,17,7,0,0.71,0,0,1.0,2026-11-18
+21JC,Filament-like structure of HMA-ssDNA/ssRNA,ELECTRON MICROSCOPY,3.4,2026-11-25,2026-11-25,1,24,0,0,0,0,,0,0,0,0.24,11,0,1.0,2026-11-26
 21KL,Cryo-EM structure of TasH-pre-tigRNA-dsDNA complex,ELECTRON MICROSCOPY,3.19,2026-03-11,2026-04-22,1,37,33,3,3,0,93.05,1,2,0,0.46,8,0,1.0,2026-11-18
-21LD,Crystal structure of the ester-hydrolyzing ribozyme (EHR),X-RAY DIFFRACTION,2.69,2026-11-04,2026-11-18,3,62,24,24,24,0,98.48,19,4,1,0.57,8,0,1.0,2026-11-18
+21LD,Crystal structure of the ester-hydrolyzing ribozyme (EHR),X-RAY DIFFRACTION,2.69,2026-11-04,2026-11-25,3,62,24,24,24,0,98.48,19,4,1,0.57,8,0,1.0,2026-11-26
 21TH,Enterovirus 71 Polymerase (S417G mutant) Elongation Complex with Remdesivir Nucleotides at Product Strand Positions -2 and -4 (C1S1 form),X-RAY DIFFRACTION,2.23,2026-10-07,2026-11-04,2,49,8,8,8,0,96.42,5,3,0,0.67,1,0,1.0,2026-11-18
 21TI,Enterovirus 71 Polymerase (S417G mutant) Elongation Complex with Remdesivir Nucleotides at Product Strand Positions -3 and -5 (C2S4 form),X-RAY DIFFRACTION,2.22,2026-10-07,2026-11-04,2,51,7,7,7,0,98.6,3,4,0,0.75,0,0,1.0,2026-11-18
 21TJ,"Enterovirus 71 Polymerase (S417G mutant) Elongation Complex with Two Remdesivir Nucleotides Posing between Product Strand Positions -4/-5 and -6/-7, respectively (C3S1o form)",X-RAY DIFFRACTION,2.03,2026-10-07,2026-11-04,2,51,4,4,4,0,100.0,4,0,0,0.71,1,0,1.0,2026-11-18
@@ -862,6 +871,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 23AR,Rotated 80S with A/P-P/E tRNA,ELECTRON MICROSCOPY,2.75,2026-11-04,2026-11-04,7,5639,2098,2098,2088,10,97.79,1539,486,63,0.42,1570,0,1.0,2026-11-18
 23EA,Non-rotated 80S with eRF1(AAQ) and P/P tRNA,ELECTRON MICROSCOPY,2.59,2026-11-04,2026-11-04,6,5562,2001,2001,1992,9,98.14,1618,310,64,0.39,1612,0,1.0,2026-11-18
 23EZ,semi-rotated 80S with A/A-P/P tRNA,ELECTRON MICROSCOPY,3.35,2026-11-04,2026-11-04,7,5634,1998,1998,1990,8,95.8,1160,697,133,0.38,1734,1,1.0,2026-11-18
+23FS,Structure for Cascade-Acr1 complex,ELECTRON MICROSCOPY,3.6,2026-11-25,2026-11-25,1,40,0,0,0,0,,0,0,0,0.13,22,0,1.0,2026-11-26
 23JY,pre-miR-6074 internal loop,X-RAY DIFFRACTION,2.8,2026-05-06,2026-06-24,2,44,20,20,20,0,97.79,11,9,0,0.55,5,0,1.0,2026-11-18
 23JZ,pre-miR-6074 internal loop in complex with amiloride (Form 1),X-RAY DIFFRACTION,2.9,2026-05-06,2026-06-24,1,35,14,14,14,0,99.74,12,2,0,0.54,6,0,1.0,2026-11-18
 23KA,pre-miR-6074 internal loop in complex with amiloride (Form 2),X-RAY DIFFRACTION,2.59,2026-05-06,2026-06-24,3,105,43,43,43,0,98.9,35,8,0,0.54,14,0,1.0,2026-11-18
@@ -895,12 +905,14 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 25QL,Cryo-EM structure of TasH-tigRNA-MM5 dsDNA complex,ELECTRON MICROSCOPY,3.02,2026-08-26,2026-08-26,1,37,18,3,3,0,99.28,2,1,0,0.41,10,0,1.0,2026-11-18
 25SJ,An NMR solution model of duplex RNA r(GGUCGACC)2,SOLUTION NMR,,2026-04-29,2026-04-29,2,16,8,8,8,0,97.71,5,3,0,0.15,7,0,1.0,2026-11-18
 25SM,An NMR solution model of 3-CN-3-deazaguanosine modified duplex RNA,SOLUTION NMR,,2026-04-29,2026-04-29,2,16,6,6,6,0,98.82,5,1,0,0.08,3,0,1.0,2026-11-18
+25WE,"Gdi-1 Post Branching(Cs,Mg)",ELECTRON MICROSCOPY,2.42,2026-11-25,2026-11-25,2,1081,358,358,354,4,98.32,276,70,8,0.49,172,1,1.0,2026-11-26
 25XM,Cryo-EM structure of the Crimean-Congo hemorrhagic fever virus L protein (5'-cRNA-bound form),ELECTRON MICROSCOPY,2.67,2026-08-05,2026-10-07,1,14,1,1,1,0,100.0,1,0,0,0.37,3,0,1.0,2026-11-18
 25XN,Cryo-EM structure of the Crimean-Congo hemorrhagic fever virus full-length L protein RdRP elongation complex (EC14 form),ELECTRON MICROSCOPY,3.01,2026-08-05,2026-10-07,5,112,12,12,12,0,97.6,7,5,0,0.45,8,0,1.0,2026-11-18
 25XO,Cryo-EM structure of the Crimean-Congo hemorrhagic fever virus full-length L protein RdRP elongation complex (EC14b form),ELECTRON MICROSCOPY,3.18,2026-08-05,2026-10-07,5,112,12,12,12,0,97.6,7,5,0,0.45,8,0,1.0,2026-11-18
 26HH,Cryo-EM structure of Ll.LtrB Group II intron within graphene reservoir,ELECTRON MICROSCOPY,2.7,2026-09-30,2026-09-30,1,932,213,213,211,2,95.2,128,66,17,0.28,302,1,1.0,2026-11-18
 26JZ,Cryo-EM structure of Crimean-Congo hemorrhagic fever virus RNA polymerase in complex with 5'/3' vRNA dual-promotor,ELECTRON MICROSCOPY,2.65,2026-08-19,2026-09-16,2,41,1,1,1,0,97.19,0,1,0,0.16,11,0,1.0,2026-11-18
 26KA,Cryo-EM structure of Crimean-Congo hemorrhagic fever virus RNA polymerase in complex with the 5' vRNA promotor from the 5'/3' vRNA dual-promoter dataset,ELECTRON MICROSCOPY,3.03,2026-08-19,2026-09-16,1,15,1,1,1,0,100.0,1,0,0,0.30,5,0,1.0,2026-11-18
+26VV,"Gdi-1 FL Branched product(K,Mg)",ELECTRON MICROSCOPY,2.86,2026-11-25,2026-11-25,1,935,342,342,338,4,97.88,250,79,9,0.48,173,0,1.0,2026-11-26
 280D,THE STRUCTURE OF AN RNA DODECAMER SHOWS HOW TANDEM U-U BASE PAIRS INCREASE THE RANGE OF STABLE RNA STRUCTURES AND THE DIVERSITY OF RECOGNITION SITES,X-RAY DIFFRACTION,2.4,1996-09-30,2024-04-03,4,48,24,24,24,0,99.69,20,4,0,0.69,2,0,1.0,2026-11-18
 283D,A CURVED RNA HELIX INCORPORATING AN INTERNAL LOOP WITH G-A AND A-A NON-WATSON-CRICK BASE PAIRING,X-RAY DIFFRACTION,2.3,1996-09-30,2024-04-03,1,12,0,0,0,0,,0,0,0,0.70,0,0,1.0,2026-11-18
 28JW,Structure of the Chlamydomonas reinhardtii chlororibosome with P-site tRNA,ELECTRON MICROSCOPY,2.84,2026-04-01,2026-06-24,8,4372,1964,1964,1959,5,98.99,1651,284,24,0.54,618,0,1.0,2026-11-18
@@ -1652,15 +1664,17 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 300D,"CAPTURING THE STRUCTURE OF A CATALYTIC RNA INTERMEDIATE: RNA HAMMERHEAD RIBOZYME, MN(II)-SOAKED",X-RAY DIFFRACTION,3.0,1997-01-24,2024-02-21,2,41,19,19,19,0,87.77,2,13,4,0.28,1,0,1.0,2026-11-18
 301D,"CAPTURING THE STRUCTURE OF A CATALYTIC RNA INTERMEDIATE: RNA HAMMERHEAD RIBOZYME, MG(II)-SOAKED",X-RAY DIFFRACTION,3.0,1997-01-24,2024-02-21,2,41,20,20,20,0,90.19,3,14,3,0.23,4,0,1.0,2026-11-18
 30EP,"Cryo-EM structure of the yeast RNA polymerase II elongation complex with 19-mer RNA in State III (TL-open), in the presence of substrate ATP",ELECTRON MICROSCOPY,2.55,2026-07-01,2026-07-08,1,19,43,0,0,0,,0,0,0,0.34,4,0,1.0,2026-11-18
+30EQ,Vaccinia Virus early-transcription machinery in resting-state (VPK2/L4-bound vRNAP-VETF dimer),ELECTRON MICROSCOPY,5.9,2026-11-25,2026-11-25,2,144,62,62,62,0,97.41,42,20,0,0.58,28,0,1.0,2026-11-26
+30ER,Vaccinia Virus early-transcription machinery in resting-state (vRNAP-VETF dimer),ELECTRON MICROSCOPY,7.6,2026-11-25,2026-11-25,2,144,64,64,64,0,97.42,46,16,2,0.57,28,0,1.0,2026-11-26
 30ES,"Cryo-EM structure of the yeast RNA polymerase II elongation complex with 19-mer RNA in State V (TL-closed), in the presence of substrate ATP",ELECTRON MICROSCOPY,2.54,2026-07-01,2026-07-08,1,19,42,0,0,0,,0,0,0,0.39,2,0,1.0,2026-11-18
 30FH,RNA polymerase II initially transcribing complex with a 6-nt RNA and the +1 nucleosome,ELECTRON MICROSCOPY,7.6,2026-07-22,2026-09-02,1,6,200,0,0,2,,0,0,0,0.20,3,0,1.0,2026-11-18
-30GA,Cryo-EM structure of the PseCascade-TniQ-TnsC-TnsAB holocomplex,ELECTRON MICROSCOPY,3.2,2026-06-17,2026-06-17,1,93,146,6,6,0,99.67,4,2,0,0.21,26,0,1.0,2026-11-18
-30GB,Cryo-EM structure of the PseCascade-TniQ-TnsC complex bound to PseTnsB-hook motifs,ELECTRON MICROSCOPY,2.9,2026-06-17,2026-06-17,1,93,65,6,6,0,99.04,5,1,0,0.22,26,0,1.0,2026-11-18
-30GT,Cryo-EM structure of the PseCascade-TniQ-TnsC complex,ELECTRON MICROSCOPY,3.3,2026-06-17,2026-06-17,1,93,60,6,6,0,98.53,5,1,0,0.23,26,0,1.0,2026-11-18
+30GA,Cryo-EM structure of the PseCascade-TniQ-TnsC-TnsAB holocomplex,ELECTRON MICROSCOPY,3.2,2026-06-17,2026-11-25,1,93,146,6,6,0,99.67,4,2,0,0.21,26,0,1.0,2026-11-26
+30GB,Cryo-EM structure of the PseCascade-TniQ-TnsC complex bound to PseTnsB-hook motifs,ELECTRON MICROSCOPY,2.9,2026-06-17,2026-11-25,1,93,65,6,6,0,99.04,5,1,0,0.22,26,0,1.0,2026-11-26
+30GT,Cryo-EM structure of the PseCascade-TniQ-TnsC complex,ELECTRON MICROSCOPY,3.3,2026-06-17,2026-11-25,1,93,60,6,6,0,98.53,5,1,0,0.23,26,0,1.0,2026-11-26
 30HI,"Ternary complex of translating ribosome, NAC and NatB",ELECTRON MICROSCOPY,3.2,2026-10-07,2026-10-07,6,7296,2306,2306,2304,2,95.91,1350,807,147,0.58,883,0,1.0,2026-11-18
-30QM,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco1 subtype",ELECTRON MICROSCOPY,3.2,2026-10-07,2026-11-18,1,126,37,37,37,0,96.75,30,5,2,0.31,39,2,1.0,2026-11-18
-30QU,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco3 subtype.",ELECTRON MICROSCOPY,3.5,2026-10-07,2026-11-18,1,137,34,34,34,0,99.19,24,10,0,0.49,28,0,1.0,2026-11-18
-30QX,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco3 subtype with dNTPs",ELECTRON MICROSCOPY,3.3,2026-10-07,2026-11-18,1,137,34,34,34,0,99.61,30,4,0,0.48,29,0,1.0,2026-11-18
+30QM,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco1 subtype",ELECTRON MICROSCOPY,3.2,2026-10-07,2026-11-25,1,126,37,37,37,0,96.75,30,5,2,0.31,39,2,1.0,2026-11-26
+30QU,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco3 subtype.",ELECTRON MICROSCOPY,3.5,2026-10-07,2026-11-25,1,137,34,34,34,0,99.19,24,10,0,0.49,28,0,1.0,2026-11-26
+30QX,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco3 subtype with dNTPs",ELECTRON MICROSCOPY,3.3,2026-10-07,2026-11-25,1,137,34,34,34,0,99.61,30,4,0,0.48,29,0,1.0,2026-11-26
 30QZ,E. coli 50S ribosome with peptidyl-tRNA and Hsp15,ELECTRON MICROSCOPY,2.23,2026-05-27,2026-06-24,3,3101,1370,1370,1367,3,98.76,1096,250,21,0.54,368,2,1.0,2026-11-18
 30RA,"E. coli 70S ribosome with peptidyl-tRNA, mRNA and Hsp15",ELECTRON MICROSCOPY,2.78,2026-05-27,2026-06-24,5,4646,2083,2083,2080,3,98.26,1511,536,33,0.48,753,7,1.0,2026-11-18
 30RB,E. coli 70S ribosome with peptidyl-tRNA and Hsp15,ELECTRON MICROSCOPY,2.92,2026-05-27,2026-06-24,4,4643,2042,2042,2038,4,96.71,1224,720,94,0.44,818,6,1.0,2026-11-18
@@ -1677,11 +1691,12 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 32PC,Structural characterization of hibernating ribosomes in the Gram-negative pathogen Klebsiella quasipneumoniae with no E-site tRNA and no bS21,ELECTRON MICROSCOPY,2.5,2026-11-18,2026-11-18,4,4604,2118,2118,2114,4,99.04,1831,256,27,0.55,681,1,1.0,2026-11-18
 32PD,Structural characterization of hibernating ribosomes in the Gram-negative pathogen Acinetobacter baumannii with E-site tRNA and no bS21,ELECTRON MICROSCOPY,2.7,2026-11-18,2026-11-18,5,4637,2114,2114,2108,6,99.0,1788,297,23,0.50,890,0,1.0,2026-11-18
 32PE,Structural characterization of hibernating ribosomes in the Gram-negative pathogen Enterobacter cloacae complex with E-site tRNA and no bS21,ELECTRON MICROSCOPY,2.8,2026-11-18,2026-11-18,5,4653,2145,2145,2141,4,99.07,1843,273,25,0.52,717,1,1.0,2026-11-18
+32QC,Structure of 3' cRNA bound avian H5N1 influenza A polymerase heterotrimer in complex with WSN NEP (Replicase conformation).,ELECTRON MICROSCOPY,2.6,2026-11-25,2026-11-25,1,15,0,0,0,0,,0,0,0,0.33,2,0,1.0,2026-11-26
 32UM,Structure of ZNFX1 bound to RNA,ELECTRON MICROSCOPY,3.1,2026-09-30,2026-10-14,1,11,0,0,0,0,,0,0,0,0.23,2,0,1.0,2026-11-18
 32YK,CryoEM structure of NSUN2-C271S and the human tRNA Asp (GUC) - Non-crosslinked,ELECTRON MICROSCOPY,3.0,2026-11-18,2026-11-18,1,75,26,26,26,0,95.63,17,6,3,0.47,18,2,1.0,2026-11-18
-32ZQ,B. subtilis RNA Polymerase delta/omega variant with SigA,ELECTRON MICROSCOPY,2.8,2026-10-28,2026-10-28,1,5,51,0,0,0,,0,0,0,0.85,0,0,1.0,2026-11-18
-32ZR,B. subtilis RNA Polymerase delta omega variant with SigA,ELECTRON MICROSCOPY,2.8,2026-10-28,2026-10-28,1,5,51,0,0,0,,0,0,0,0.80,0,0,1.0,2026-11-18
-32ZS,B. subtilis RNA Polymerase with SigA,ELECTRON MICROSCOPY,3.1,2026-10-28,2026-10-28,1,5,41,0,0,0,,0,0,0,0.79,0,0,1.0,2026-11-18
+32ZQ,B. subtilis RNA Polymerase delta/omega variant with SigA,ELECTRON MICROSCOPY,2.8,2026-10-28,2026-11-25,1,5,51,0,0,0,,0,0,0,0.85,0,0,1.0,2026-11-26
+32ZR,B. subtilis RNA Polymerase delta omega variant with SigA,ELECTRON MICROSCOPY,2.8,2026-10-28,2026-11-25,1,5,51,0,0,0,,0,0,0,0.80,0,0,1.0,2026-11-26
+32ZS,B. subtilis RNA Polymerase with SigA,ELECTRON MICROSCOPY,3.1,2026-10-28,2026-11-25,1,5,41,0,0,0,,0,0,0,0.79,0,0,1.0,2026-11-26
 333D,THE CRYSTAL STRUCTURE OF AN RNA OLIGOMER INCORPORATING TANDEM ADENOSINE-INOSINE MISMATCHES,X-RAY DIFFRACTION,2.52,1997-10-16,2024-04-03,1,8,0,0,0,0,,0,0,0,0.45,0,0,1.0,2026-11-18
 353D,CRYSTAL STRUCTURE OF DOMAIN A OF THERMUS FLAVUS 5S RRNA AND THE CONTRIBUTION OF WATER MOLECULES TO ITS STRUCTURE,X-RAY DIFFRACTION,2.4,1997-11-10,2023-08-02,2,24,12,12,12,0,87.8,3,6,3,0.34,2,0,1.0,2026-11-18
 354D,Structure of loop E FROM E. coli 5S RRNA,X-RAY DIFFRACTION,1.5,1997-11-26,2024-02-21,2,24,11,11,10,0,99.81,8,2,0,0.85,0,0,1.0,2026-11-18
@@ -1696,6 +1711,9 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 35TX,"VIPR Ternary Complex with an ssRNA substrate, Closed Conformation, 11 subunits",ELECTRON MICROSCOPY,2.76,2026-09-16,2026-09-30,2,127,38,38,38,0,98.82,31,7,0,0.29,50,0,1.0,2026-11-18
 361D,CRYSTAL STRUCTURE OF DOMAIN E OF THERMUS FLAVUS 5S RRNA: A HELICAL RNA-STRUCTURE INCLUDING A TETRALOOP,X-RAY DIFFRACTION,3.0,1998-07-01,2024-04-03,2,40,16,16,16,0,75.14,1,5,10,0.11,24,0,1.0,2026-11-18
 364D,3.0 A STRUCTURE OF FRAGMENT I FROM E. COLI 5S RRNA,X-RAY DIFFRACTION,3.0,1998-01-02,2024-02-21,3,61,29,29,29,0,94.66,13,13,3,0.45,9,0,1.0,2026-11-18
+36AB,Cryo-EM structure of the VchCAST holo integration complex (HIC) - focused on Cascade,ELECTRON MICROSCOPY,3.9,2026-11-25,2026-11-25,1,317,62,3,3,0,69.97,0,1,2,0.19,36,0,1.0,2026-11-26
+36AU,Cryo-EM structure of the VchCAST holo integration complex (HIC),ELECTRON MICROSCOPY,4.5,2026-11-25,2026-11-25,1,317,169,3,3,0,69.97,0,1,2,0.19,36,0,1.0,2026-11-26
+36BQ,Cryo-EM structure of the VchCAST Cascade-TniQ Target Recognition Complex (TRC),ELECTRON MICROSCOPY,3.0,2026-11-25,2026-11-25,1,317,42,5,5,0,89.78,1,3,1,0.15,35,1,1.0,2026-11-26
 36HT,Retron-Kva2 Complex Composite,ELECTRON MICROSCOPY,3.7,2026-08-12,2026-08-12,3,519,117,20,20,0,94.46,3,16,1,0.25,41,1,1.0,2026-11-18
 36LC,RNA-L-G monomer complex,X-RAY DIFFRACTION,2.18,2026-07-01,2026-10-14,2,28,16,16,16,0,98.66,10,6,0,0.53,2,0,1.0,2026-11-18
 36LE,RNA-dGMP complex with L-G-terminal primer,X-RAY DIFFRACTION,1.73,2026-07-01,2026-10-14,4,56,24,24,24,0,99.89,23,1,0,0.60,0,0,1.0,2026-11-18
@@ -1715,7 +1733,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 36PR,P. fulva VIPR Ternary Complex Consensus Conformation,ELECTRON MICROSCOPY,2.5,2026-09-16,2026-09-30,1,52,13,0,0,0,,0,0,0,0.30,9,0,1.0,2026-11-18
 36PT,"Cryo-EM Structure of RSV Polymerase (L:P) Bound to Tr3-mimic RNA (TrC12-4U-Tr3), Unreacted Tr3-mimic Form A",ELECTRON MICROSCOPY,3.55,2026-11-04,2026-11-04,2,15,3,3,3,0,100.0,3,0,0,0.48,3,0,1.0,2026-11-18
 36PU,"Cryo-EM Structure of RSV Polymerase (L:P) Bound to Tr3-mimic RNA (TrC12-4U-Tr3), Unreacted Tr3-mimic Form B",ELECTRON MICROSCOPY,3.48,2026-11-04,2026-11-04,2,15,3,3,3,0,100.0,3,0,0,0.53,2,0,1.0,2026-11-18
-36UK,Geobacillus stearothermophilus RNase P holoenzyme in complex with precursor tRNA at 2 mM MgCl2,ELECTRON MICROSCOPY,2.8,2026-08-19,2026-08-19,3,539,227,227,227,0,96.8,167,48,12,0.46,122,0,1.0,2026-11-18
+36UK,Geobacillus stearothermophilus RNase P holoenzyme in complex with precursor tRNA at 2 mM MgCl2,ELECTRON MICROSCOPY,2.8,2026-08-19,2026-11-25,3,539,227,227,227,0,96.8,167,48,12,0.46,122,0,1.0,2026-11-26
 377D,5'-R(*CP*GP*UP*AP*CP*DG)-3',X-RAY DIFFRACTION,1.76,1998-08-10,2024-02-21,4,24,12,12,8,0,99.38,7,1,0,0.89,0,0,1.0,2026-11-18
 379D,THE STRUCTURAL BASIS OF HAMMERHEAD RIBOZYME SELF-CLEAVAGE,X-RAY DIFFRACTION,3.1,1998-02-11,2024-04-03,2,41,14,14,14,0,77.65,1,5,8,0.22,4,0,1.0,2026-11-18
 37CM,env2 cobalamin riboswitch aptamer domain in complex with ethynyl-N-cyclopropylpropiolamide-cobalamin,X-RAY DIFFRACTION,2.51,2026-08-05,2026-10-21,2,152,60,60,60,0,99.51,55,5,0,0.52,25,1,1.0,2026-11-18
@@ -2374,6 +2392,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 439D,"5'-R(*CP*UP*GP*GP*GP*CP*GP*G)-3', 5'-R(*CP*CP*GP*CP*CP*UP*GP*G)-3'",X-RAY DIFFRACTION,1.6,2001-09-14,2023-12-27,2,16,7,7,7,0,98.02,5,2,0,0.75,0,0,1.0,2026-11-18
 43YH,Cryo-EM structure of enterohemorrhagic Escherichia coli CdiA-CT:Tu(GTP):Ts:tRNA complex,ELECTRON MICROSCOPY,2.85,2026-11-11,2026-11-11,1,75,21,21,21,0,92.12,7,10,4,0.41,26,0,1.0,2026-11-18
 44BB,cryoEM structure of tobacco mosaic virus tRNA-like structure complexed with tobacco 60S and cycloheximide (CHX),ELECTRON MICROSCOPY,2.5,2026-09-23,2026-09-23,4,3876,1499,1499,1496,3,98.35,1172,294,30,0.44,741,5,1.0,2026-11-18
+45PZ,Structure of Cas12a/crRNA Complex,ELECTRON MICROSCOPY,3.15,2026-11-25,2026-11-25,1,43,8,8,8,0,95.39,3,5,0,0.52,3,0,1.0,2026-11-26
 462D,CRYSTAL STRUCTURE OF THE HIV-1 GENOMIC RNA DIMERIZATION INITIATION SITE,X-RAY DIFFRACTION,2.3,1999-12-02,2023-12-27,2,46,22,22,22,0,99.72,19,3,0,0.72,3,1,1.0,2026-11-18
 464D,DISORDER AND TWIN REFINEMENT OF RNA HEPTAMER DOUBLE HELIX,X-RAY DIFFRACTION,1.23,1999-08-16,2024-02-28,4,28,14,14,14,0,100.0,14,0,0,0.80,0,0,1.0,2026-11-18
 466D,DISORDER AND TWIN REFINEMENT OF RNA HEPTAMER DOUBLE HELIX,X-RAY DIFFRACTION,1.16,1999-08-16,2024-02-28,4,28,14,14,14,0,100.0,14,0,0,0.73,0,0,1.0,2026-11-18
@@ -9855,7 +9874,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9QZJ,SARS-CoV-2 omicron stem-loop-II-motif (s2m_omicron),SOLUTION NMR,,2025-10-01,2025-11-26,1,19,7,7,7,0,100.0,7,0,0,0.08,15,0,1.0,2026-11-18
 9QZP,Mouse Ribosome Classical Pre translocation state,ELECTRON MICROSCOPY,3.43,2026-05-27,2026-07-01,8,5765,2360,2360,2352,8,98.13,1799,498,55,0.46,1318,0,1.0,2026-11-18
 9R3A,Structure of Stalled Beta-Galactosidase 70S Ribosome Nascent Chain,ELECTRON MICROSCOPY,2.86,2026-01-28,2026-06-24,6,4722,1940,1940,1935,5,98.51,1449,465,21,0.52,597,1,1.0,2026-11-18
-9R3D,Cryo-EM structure of the human pre-Bact-OTS complex (whole map),ELECTRON MICROSCOPY,3.12,2026-05-13,2026-05-13,3,191,54,54,54,0,91.67,13,35,6,0.41,56,0,1.0,2026-11-18
+9R3D,Cryo-EM structure of the human pre-Bact-OTS complex (core map),ELECTRON MICROSCOPY,3.12,2026-05-13,2026-11-25,3,191,54,54,54,0,91.67,13,35,6,0.41,56,0,1.0,2026-11-26
 9R7Q,Paranemic crossover triangle (PXT) with 2'-Fluoro-modified pyrimidines (FY RNA),ELECTRON MICROSCOPY,4.41,2026-02-25,2026-02-25,1,238,107,107,0,0,,0,0,0,0.69,4,0,1.0,2026-11-18
 9R7R,Potato virus A (PVA),ELECTRON MICROSCOPY,2.39,2026-01-21,2026-02-25,36,180,0,0,0,0,,0,0,0,0.67,0,0,1.0,2026-11-18
 9R7S,Potato virus A (PVA) after incubation in solution at 4C for 6 months,ELECTRON MICROSCOPY,2.54,2026-01-21,2026-02-25,36,180,0,0,0,0,,0,0,0,0.59,0,0,1.0,2026-11-18
@@ -9864,7 +9883,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9R7W,5-Helix Tile - Twist Corrected (5HT-TC) with 2'-Fluoro-modified pyrimidines (FY RNA),ELECTRON MICROSCOPY,6.06,2026-02-25,2026-02-25,1,552,255,255,9,0,97.64,1,8,0,0.57,28,0,1.0,2026-11-18
 9R81,ssRNA-containing helical virus-like particle composed of PVA coat protein with D138C mutation,ELECTRON MICROSCOPY,2.33,2026-01-21,2026-02-25,36,180,0,0,0,0,,0,0,0,0.65,0,0,1.0,2026-11-18
 9R82,6-Helix Bundle - with a Clasp (6HB-C)-monomer with 2'-Fluoro-modified pyrimidines (FY RNA),ELECTRON MICROSCOPY,9.33,2026-02-25,2026-02-25,1,728,346,346,12,0,96.02,5,6,1,0.30,77,0,1.0,2026-11-18
-9R8V,Cryo-EM structure of the human pre-Bact-OTS complex (whole map),ELECTRON MICROSCOPY,8.5,2026-05-27,2026-05-27,4,821,74,74,74,0,75.7,1,33,40,0.32,125,0,1.0,2026-11-18
+9R8V,Cryo-EM structure of the human pre-Bact-OTS complex (whole map),ELECTRON MICROSCOPY,8.5,2026-05-27,2026-11-25,4,821,74,74,74,0,75.7,1,33,40,0.32,125,0,1.0,2026-11-26
 9R95,"Cryo-EM structure of the human mitochondrial RNA polymerase transcription initiation complex (POLRMT/TFAM/TFB2M/DNA/RNA) with a slipped 3-mer RNA, pppGpGpA (slipped IC3)",ELECTRON MICROSCOPY,3.2,2025-07-30,2025-09-03,1,3,43,0,0,0,,0,0,0,0.76,0,0,1.0,2026-11-18
 9R96,Cryo-EM structure of the human mitochondrial RNA polymerase transcription initiation complex (POLRMT/TFAM/TFB2M/DNA/RNA) with a slipped 3-mer RNA (pppGpGpA) and GTP poised for catalysis (slipped pre-IC4),ELECTRON MICROSCOPY,3.1,2025-07-30,2025-09-03,1,3,45,0,0,0,,0,0,0,,0,0,1.0,2026-11-18
 9R9O,Yeast 80S with nascent chain in complex with Ssb1-ADP in the S1 state,ELECTRON MICROSCOPY,2.9,2025-12-24,2026-03-11,6,5785,2072,2072,2069,3,97.14,1008,1014,47,0.48,805,2,1.0,2026-11-18
@@ -10158,7 +10177,8 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9TZ9,Empty 50S Subunit of the Coxiella burnetii Ribosome,ELECTRON MICROSCOPY,2.19,2026-04-22,2026-11-04,2,3042,1364,1364,1363,1,98.8,1126,216,21,0.55,373,8,1.0,2026-11-18
 9TZE,70S Coxiella burnetii Ribosome with Doxycycline and HPFcold,ELECTRON MICROSCOPY,2.48,2026-04-22,2026-11-04,3,4577,2095,2095,2092,3,98.87,1727,332,33,0.55,604,8,1.0,2026-11-18
 9TZV,60S ribosome subunit from plasmaFIB milled S. cerevisiae as part of a damage study,ELECTRON MICROSCOPY,3.2,2026-11-18,2026-11-18,3,3675,1353,1353,1353,0,98.33,1023,304,26,0.50,642,0,1.0,2026-11-18
-9U0O,Priestia megaterium isoleucyl-tRNA synthetase 2 in complex with Escherichia coli tRNA-Ile-GAU and ATP,X-RAY DIFFRACTION,5.3,2026-09-16,2026-09-16,4,308,127,127,127,0,98.84,102,23,2,0.59,52,0,1.0,2026-11-18
+9U0F,Bovine ephemeral fever virus nucleoprotein in complex with RNA,ELECTRON MICROSCOPY,2.9,2026-11-25,2026-11-25,1,9,0,0,0,0,,0,0,0,0.26,3,0,1.0,2026-11-26
+9U0O,Priestia megaterium isoleucyl-tRNA synthetase 2 in complex with Escherichia coli tRNA-Ile-GAU and ATP,X-RAY DIFFRACTION,5.3,2026-09-16,2026-11-25,4,308,127,127,127,0,98.84,102,23,2,0.59,52,0,1.0,2026-11-26
 9U47,Cryo-EM structure of spMETTL16 in complex with U6 snRNA_delta17,ELECTRON MICROSCOPY,3.4,2025-08-06,2025-09-24,1,82,17,17,17,0,97.73,11,6,0,0.47,10,0,1.0,2026-11-18
 9U48,Cryo-EM structure of spMETTL16 in complex with U6 snRNA and SAM,ELECTRON MICROSCOPY,2.99,2025-08-06,2025-09-24,1,99,18,18,18,0,95.89,12,4,2,0.36,14,0,1.0,2026-11-18
 9U49,crystal structure of Cdn1 in complex with cA4,X-RAY DIFFRACTION,1.9,2026-02-04,2026-02-04,1,4,0,0,0,0,,0,0,0,0.00,3,0,1.0,2026-11-18
@@ -10169,10 +10189,10 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9UBL,"The structure of type III CRISPR-associated deaminase in complex cA6 and ATP, state 3",ELECTRON MICROSCOPY,2.77,2026-04-15,2026-04-15,1,6,0,0,0,0,,0,0,0,0.07,4,0,1.0,2026-11-18
 9UBM,"The structure of type III CRISPR-associated deaminase in complex cA6 and ATP, state 4",ELECTRON MICROSCOPY,2.94,2026-04-15,2026-04-15,2,12,0,0,0,0,,0,0,0,0.06,6,0,1.0,2026-11-18
 9UBO,"The structure of type III CRISPR-associated deaminase in complex cA6 and ATP, state 5",ELECTRON MICROSCOPY,2.84,2026-04-15,2026-04-15,3,18,0,0,0,0,,0,0,0,0.02,13,0,1.0,2026-11-18
-9UCX,Cryo-EM structure of R2Tg bound to template RNA and target DNA in the target-primed reverse transcription initiation state (state 1),ELECTRON MICROSCOPY,2.19,2026-10-14,2026-11-11,1,117,79,25,25,0,99.59,21,4,0,0.55,5,0,1.0,2026-11-18
-9UCY,Cryo-EM structure of the R2Tg retrotransposon in complex with R2RNA and rDNA in the initiating target-primed reverse transcription state (top strand cleaved),ELECTRON MICROSCOPY,2.54,2026-10-14,2026-11-11,1,117,75,25,25,0,99.9,23,2,0,0.57,6,0,1.0,2026-11-18
-9UCZ,Cryo-EM structure of the R2Tg retrotransposon in complex with R2RNA and rDNA in the initiating target-primed reverse transcription state (ZF3/2 disordered),ELECTRON MICROSCOPY,2.61,2026-10-14,2026-11-11,1,117,79,25,25,0,99.95,23,2,0,0.58,5,0,1.0,2026-11-18
-9UD1,"Cryo-EM structure of STITCHR (R2Tg and Cas9 nickase) bound to guide RNA, template RNA, and target DNA in the target-primed reverse transcription initiation state",ELECTRON MICROSCOPY,3.3,2026-10-14,2026-11-11,2,176,116,48,48,0,98.39,34,13,1,0.49,31,0,1.0,2026-11-18
+9UCX,Cryo-EM structure of R2Tg bound to template RNA and target DNA in the target-primed reverse transcription initiation state (state 1),ELECTRON MICROSCOPY,2.19,2026-10-14,2026-11-25,1,117,79,25,25,0,99.59,21,4,0,0.55,5,0,1.0,2026-11-26
+9UCY,Cryo-EM structure of the R2Tg retrotransposon in complex with R2RNA and rDNA in the initiating target-primed reverse transcription state (top strand cleaved),ELECTRON MICROSCOPY,2.54,2026-10-14,2026-11-25,1,117,75,25,25,0,99.9,23,2,0,0.57,6,0,1.0,2026-11-26
+9UCZ,Cryo-EM structure of the R2Tg retrotransposon in complex with R2RNA and rDNA in the initiating target-primed reverse transcription state (ZF3/2 disordered),ELECTRON MICROSCOPY,2.61,2026-10-14,2026-11-25,1,117,79,25,25,0,99.95,23,2,0,0.58,5,0,1.0,2026-11-26
+9UD1,"Cryo-EM structure of STITCHR (R2Tg and Cas9 nickase) bound to guide RNA, template RNA, and target DNA in the target-primed reverse transcription initiation state",ELECTRON MICROSCOPY,3.3,2026-10-14,2026-11-25,2,176,116,48,48,0,98.39,34,13,1,0.49,31,0,1.0,2026-11-26
 9UDI,"Cryo-EM structure of the RdCas12n-sgRNA-DNA ternary complex, Conformation 2",ELECTRON MICROSCOPY,3.01,2025-06-04,2025-07-23,1,214,57,36,36,0,90.81,12,18,6,0.39,29,0,1.0,2026-11-18
 9UH7,large lobe of human Ribonuclease MRP,ELECTRON MICROSCOPY,2.84,2026-04-22,2026-04-22,1,270,37,37,36,1,88.83,4,27,5,0.48,48,0,1.0,2026-11-18
 9UH9,human Ribonuclease MRP state 1,ELECTRON MICROSCOPY,3.47,2026-04-22,2026-04-22,1,270,51,51,50,1,88.47,8,36,6,0.49,55,0,1.0,2026-11-18
@@ -10307,7 +10327,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9WHV,Cross-Stacking-Stabilized Intra-Locked RNA G-Quadruplex,SOLUTION NMR,,2025-10-15,2026-06-24,8,80,50,50,50,0,98.67,35,15,0,0.01,71,3,1.0,2026-11-18
 9WHX,"Cryo-EM structure of the IS621 recombinase in complex with bridge RNA, left-half DNA, and right-half DNA in the pre-strand exchange state",ELECTRON MICROSCOPY,2.5,2026-08-12,2026-10-14,2,360,94,29,29,0,98.95,27,1,1,0.43,18,0,1.0,2026-11-18
 9WHY,"Cryo-EM structure of the IS621 recombinase in complex with bridge RNA, left-half DNA, and right-half DNA in the post-strand exchange state",ELECTRON MICROSCOPY,2.6,2026-08-12,2026-10-14,2,360,97,31,31,0,97.09,19,11,1,0.42,25,0,1.0,2026-11-18
-9WMH,Cryo-EM strucutre of MbpAgo-gDNA-tgRNA complex,ELECTRON MICROSCOPY,2.55,2026-05-13,2026-05-13,1,19,15,0,0,0,,0,0,0,0.23,8,0,1.0,2026-11-18
+9WMH,Cryo-EM strucutre of MbpAgo-gDNA-tgRNA complex,ELECTRON MICROSCOPY,2.55,2026-05-13,2026-11-25,1,19,15,0,0,0,,0,0,0,0.23,8,0,1.0,2026-11-26
 9WMS,"Co-transcriptional histone H3K36 methylation complex containing RNA polymerase II elongation complex, Set2, and the upstream nucleosome. (temp115, type B)",ELECTRON MICROSCOPY,3.4,2025-12-24,2026-03-04,1,20,128,0,0,0,,0,0,0,0.38,8,0,1.0,2026-11-18
 9WMT,"Co-transcriptional histone H3K36 methylation complex containing RNA polymerase II elongation complex, Set2, and the upstream nucleosome. (temp115, type A)",ELECTRON MICROSCOPY,3.59,2025-12-24,2026-03-04,1,20,131,0,0,0,,0,0,0,0.38,8,0,1.0,2026-11-18
 9WMU,"Co-transcriptional histone H3K36 methylation complex containing RNA polymerase II elongation complex, Set2, and the upstream nucleosome. (temp130, type A)",ELECTRON MICROSCOPY,4.28,2025-12-24,2026-03-04,1,19,175,0,0,0,,0,0,0,0.37,8,0,1.0,2026-11-18
@@ -10327,7 +10347,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9WXH,Cryo-EM structure of the type III-D2 CRISPR-Cas effector complex bound to a cognate target RNA in the pre-cleavage state,ELECTRON MICROSCOPY,2.6,2026-06-24,2026-07-08,2,90,29,29,29,0,95.8,14,13,2,0.32,20,0,1.0,2026-11-18
 9WXI,Cryo-EM structure of the type III-D2 CRISPR-Cas effector complex bound to a cognate target RNA in the post-cleavage state,ELECTRON MICROSCOPY,2.8,2026-06-24,2026-07-08,2,75,22,22,22,0,93.83,11,9,2,0.26,25,1,1.0,2026-11-18
 9WXJ,Cryo-EM structure of the type III-D2 CRISPR-Cas effector complex bound to a non-cognate target RNA in the pre-cleavage state,ELECTRON MICROSCOPY,2.7,2026-06-24,2026-07-08,2,90,32,32,32,0,95.48,13,17,2,0.28,26,0,1.0,2026-11-18
-9WZR,PmCas12m-crRNA-target DNA complex,ELECTRON MICROSCOPY,3.21,2026-09-23,2026-09-30,1,56,39,15,15,0,97.22,5,10,0,0.48,11,0,1.0,2026-11-18
+9WZR,PmCas12m-crRNA-target DNA complex,ELECTRON MICROSCOPY,3.21,2026-09-23,2026-11-25,1,56,39,15,15,0,97.22,5,10,0,0.48,11,0,1.0,2026-11-26
 9X21,Tetrahymena Ribozyme scaffolded SicX sRNA in complex with C-di-GMP,ELECTRON MICROSCOPY,3.28,2026-10-07,2026-10-07,1,381,146,146,145,1,96.75,93,47,5,0.46,91,0,1.0,2026-11-18
 9X25,Target analog-bound type III-B Cmr complex of Archaeoglobus fulgidus,ELECTRON MICROSCOPY,3.4,2025-12-10,2025-12-10,1,39,18,0,0,0,,0,0,0,0.23,10,0,1.0,2026-11-18
 9X4D,Structure of the old Killifish Ribosome,ELECTRON MICROSCOPY,2.93,2026-10-07,2026-10-07,4,6143,2083,2083,2079,4,98.63,1683,359,37,0.50,834,1,1.0,2026-11-18
@@ -10374,8 +10394,17 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9XJH,In situ 80S ribosome from intact HEK293T cells - consensus map of 60S region,ELECTRON MICROSCOPY,1.97,2026-11-11,2026-11-11,5,5425,1637,1637,1635,2,98.97,1410,201,24,0.58,521,2,1.0,2026-11-18
 9XP4,Cryo-EM structure of the 70S ribosome from stationary-phase Methanolobus in complex with P/E-tRNA,ELECTRON MICROSCOPY,2.7,2026-11-18,2026-11-18,5,4585,2066,2066,2061,5,98.54,1588,442,31,0.54,816,0,1.0,2026-11-18
 9XP5,Cryo-EM structure of the 50S ribosomal subunit from stationary-phase Methanolobus,ELECTRON MICROSCOPY,2.1,2026-11-18,2026-11-18,2,3036,1384,1384,1378,6,98.94,1136,231,11,0.58,444,0,1.0,2026-11-18
+9XRD,Group I intron ribozyme from CboIStron at pre-1S state,ELECTRON MICROSCOPY,2.66,2026-11-25,2026-11-25,1,442,179,179,179,0,98.35,149,23,7,0.43,94,0,1.0,2026-11-26
+9XRE,Group I intron ribozyme from CboIStron at post-2S state,ELECTRON MICROSCOPY,3.0,2026-11-25,2026-11-25,2,476,185,185,185,0,97.62,130,49,6,0.35,132,0,1.0,2026-11-26
+9XRF,Group I intron ribozyme from CboIStron at pre-2S state,ELECTRON MICROSCOPY,3.2,2026-11-25,2026-11-25,2,489,166,166,165,1,95.06,83,70,12,0.25,187,0,1.0,2026-11-26
+9XRG,TnpB-omegaRNA complex from CboIStron,ELECTRON MICROSCOPY,2.4,2026-11-25,2026-11-25,1,239,49,49,49,0,95.22,30,13,6,0.38,54,0,1.0,2026-11-26
 9XRX,Core-5RNA CCHFV,ELECTRON MICROSCOPY,3.32,2026-10-28,2026-10-28,1,18,1,1,1,0,92.02,0,1,0,0.19,6,0,1.0,2026-11-18
 9XSB,CCHFV-FL-RNA-bound state,ELECTRON MICROSCOPY,3.76,2026-10-28,2026-10-28,1,18,1,1,1,0,79.43,0,0,1,0.24,4,0,1.0,2026-11-18
+9XSY,SNP detecting probe in complex with an off-target RNA,X-RAY DIFFRACTION,2.8,2026-11-25,2026-11-25,4,36,37,0,0,0,,0,0,0,0.70,0,0,1.0,2026-11-26
+9XSZ,SNP detecting probe in complex with a target RNA,X-RAY DIFFRACTION,2.99,2026-11-25,2026-11-25,4,36,36,0,0,0,,0,0,0,0.60,1,0,1.0,2026-11-26
+9XT0,SNP detecting probe in complex with a target RNA,X-RAY DIFFRACTION,2.6,2026-11-25,2026-11-25,4,36,38,0,0,0,,0,0,0,0.68,0,0,1.0,2026-11-26
+9XT2,SNP detecting probe in complex with a target RNA,X-RAY DIFFRACTION,2.1,2026-11-25,2026-11-25,2,18,19,0,0,0,,0,0,0,0.83,1,0,1.0,2026-11-26
+9XT3,SNP detecting probe in complex with a target RNA,X-RAY DIFFRACTION,1.9,2026-11-25,2026-11-25,1,9,9,0,0,0,,0,0,0,0.75,1,0,1.0,2026-11-26
 9XTC,"E.coli delta lepA 30S ribosomal subunit class C, body domain",ELECTRON MICROSCOPY,2.1,2026-04-08,2026-04-08,1,1542,550,550,550,0,98.8,465,77,8,0.58,181,0,1.0,2026-11-18
 9XTD,"E.coli delta lepA 30S ribosomal subunit class B, body domain",ELECTRON MICROSCOPY,2.26,2026-04-08,2026-04-08,1,1542,533,533,532,1,98.73,443,79,10,0.57,169,0,1.0,2026-11-18
 9XTE,"E.coli delta lepA 30S ribosomal subunit class A, body domain",ELECTRON MICROSCOPY,2.24,2026-04-08,2026-04-08,1,1542,483,483,482,1,99.04,416,58,8,0.55,164,1,1.0,2026-11-18
@@ -10476,6 +10505,10 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9Z2U,CryoEM structure of human NSUN2(C271A) with SAH cross-linked to tRNA Lys(TTT) (D-arm conformation),ELECTRON MICROSCOPY,3.0,2026-06-03,2026-07-22,1,76,28,28,28,0,98.93,21,7,0,0.58,18,0,1.0,2026-11-18
 9Z2W,CryoEM structure of human NSUN2(C271A) with SAH cross-linked to tRNA Lys(TTT) (No D-arm conformation),ELECTRON MICROSCOPY,3.1,2026-06-03,2026-07-22,1,76,24,24,24,0,99.72,18,6,0,0.64,13,0,1.0,2026-11-18
 9Z3D,CryoEM structure of human NSUN2(C271A) with SAH cross-linked to a pre-tRNA Leu(CAA) intron,ELECTRON MICROSCOPY,2.96,2026-06-03,2026-07-22,1,31,8,8,8,0,92.47,4,2,2,0.53,4,0,1.0,2026-11-18
+9Z4K,80S ribosome bound to SW394672 inhibitor,ELECTRON MICROSCOPY,2.2,2026-11-25,2026-11-25,1,1141,467,467,467,0,99.18,395,65,7,0.59,161,0,1.0,2026-11-26
+9Z4L,80S ribosome bound to SW394766 inhibitor,ELECTRON MICROSCOPY,2.2,2026-11-25,2026-11-25,1,1141,473,473,473,0,99.11,400,68,5,0.54,184,0,1.0,2026-11-26
+9Z4M,80S ribosome bound to SW394970 inhibitor,ELECTRON MICROSCOPY,2.53,2026-11-25,2026-11-25,1,1141,449,449,448,1,97.68,239,202,7,0.59,154,0,1.0,2026-11-26
+9Z4N,80S ribosome bound to SW394969 inhibitor,ELECTRON MICROSCOPY,2.55,2026-11-25,2026-11-25,1,1141,462,462,461,1,98.93,368,86,7,0.58,156,0,1.0,2026-11-26
 9Z6I,Cryo-EM structure of the open state of cIL RNA at 4.3 A resolution,ELECTRON MICROSCOPY,4.32,2026-05-27,2026-06-03,1,155,47,47,47,0,98.48,39,6,2,0.55,33,0,1.0,2026-11-18
 9Z6J,"cA4 signal molecule bound structure of Type III CRISPR-Associated, Membrane Pore-Forming Cap1 Effector.",ELECTRON MICROSCOPY,2.9,2026-11-18,2026-11-18,1,4,0,0,0,0,,0,0,0,0.00,3,0,1.0,2026-11-18
 9Z6K,"cA4 signal molecule bound structure of Type III CRISPR-Associated, Membrane Pore-Forming Cap1 Effector with DUF domain.",ELECTRON MICROSCOPY,3.6,2026-11-18,2026-11-18,1,4,0,0,0,0,,0,0,0,0.00,3,0,1.0,2026-11-18
@@ -10495,87 +10528,87 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9ZCB,1-methyl-pseudouridine twist corrected RNA origami 6-helix bundle type-1 dimer,ELECTRON MICROSCOPY,11.5,2025-12-10,2026-07-29,2,1460,423,423,417,6,91.85,165,179,73,0.63,105,0,1.0,2026-11-18
 9ZCC,1-methyl-pseudouridine twist corrected RNA origami 6-helix bundle type-2 dimer,ELECTRON MICROSCOPY,12.2,2025-12-03,2026-07-29,2,1460,640,640,640,0,96.98,343,272,25,0.63,109,0,1.0,2026-11-18
 9ZCD,Flavobacterium johnsoniae 30S ribosomal subunit.,ELECTRON MICROSCOPY,2.7,2026-04-15,2026-04-15,1,1520,635,635,634,1,98.44,485,137,12,0.54,257,0,1.0,2026-11-18
-9ZDV,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 51",ELECTRON MICROSCOPY,3.3,2026-05-13,2026-10-21,1,417,174,174,173,1,95.86,110,48,15,0.43,119,0,1.0,2026-11-18
+9ZDV,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 51",ELECTRON MICROSCOPY,3.3,2026-05-13,2026-11-25,1,417,174,174,173,1,95.86,110,48,15,0.43,119,0,1.0,2026-11-26
 9ZE0,Cryo-EM structure of the endogenous U2/branchpoint spliceosomal complex (Proximal DHX15 state),ELECTRON MICROSCOPY,3.43,2026-04-15,2026-04-15,2,79,16,16,16,0,90.76,6,7,3,0.38,29,1,1.0,2026-11-18
 9ZE2,Cryo-EM structure of the endogenous U2/branchpoint spliceosomal complex (core),ELECTRON MICROSCOPY,3.26,2026-04-15,2026-04-15,2,79,16,16,16,0,92.19,6,9,1,0.44,21,1,1.0,2026-11-18
 9ZE3,Cryo-EM structure of the endogenous U2/branchpoint spliceosomal complex (Distal DHX15 state),ELECTRON MICROSCOPY,3.93,2026-04-15,2026-04-15,2,81,13,13,13,0,90.25,5,6,2,0.38,28,2,1.0,2026-11-18
 9ZEC,Cryo-EM structure of the endogenous U2/branchpoint spliceosomal complex (SF3A state 1),ELECTRON MICROSCOPY,3.61,2026-04-15,2026-04-15,2,79,16,16,16,0,90.3,6,7,3,0.44,23,1,1.0,2026-11-18
 9ZED,Cryo-EM structure of the endogenous U2/branchpoint spliceosomal complex (SF3A state 2),ELECTRON MICROSCOPY,3.94,2026-04-15,2026-04-15,2,79,14,14,14,0,91.29,5,7,2,0.44,24,1,1.0,2026-11-18
-9ZF2,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 1",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,174,174,173,1,96.98,130,33,10,0.48,108,0,1.0,2026-11-18
-9ZF3,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 48",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-10-21,1,417,166,166,164,2,96.79,109,48,7,0.46,115,0,1.0,2026-11-18
-9ZF5,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 49",ELECTRON MICROSCOPY,3.1,2026-05-13,2026-10-21,1,417,168,168,168,0,95.64,103,54,11,0.42,130,0,1.0,2026-11-18
-9ZF9,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 55",ELECTRON MICROSCOPY,3.9,2026-05-13,2026-10-21,1,417,151,151,151,0,95.13,98,42,11,0.39,143,0,1.0,2026-11-18
-9ZFC,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 2",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,173,173,173,0,96.25,121,40,12,0.49,102,0,1.0,2026-11-18
-9ZFD,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 3",ELECTRON MICROSCOPY,2.93,2026-05-13,2026-10-21,1,417,174,174,174,0,95.94,120,41,13,0.48,106,0,1.0,2026-11-18
-9ZGM,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 4",ELECTRON MICROSCOPY,3.01,2026-05-13,2026-10-21,1,417,173,173,173,0,95.62,109,50,14,0.47,109,0,1.0,2026-11-18
-9ZGN,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 5",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,173,173,173,0,96.79,120,44,9,0.49,98,1,1.0,2026-11-18
-9ZGO,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 6",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-10-21,1,417,172,172,172,0,96.78,121,44,7,0.50,104,0,1.0,2026-11-18
-9ZGP,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 7",ELECTRON MICROSCOPY,2.86,2026-05-13,2026-10-21,1,417,177,177,177,0,96.2,124,39,14,0.50,104,0,1.0,2026-11-18
-9ZGQ,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 8",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,163,163,163,0,95.67,118,31,14,0.46,124,0,1.0,2026-11-18
-9ZGR,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 9",ELECTRON MICROSCOPY,2.93,2026-05-13,2026-10-21,1,417,164,164,163,1,96.34,114,40,9,0.40,142,0,1.0,2026-11-18
-9ZGS,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 10",ELECTRON MICROSCOPY,2.91,2026-05-13,2026-10-21,1,417,163,163,163,0,96.45,119,30,14,0.48,120,0,1.0,2026-11-18
-9ZGT,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 11",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-10-21,1,417,161,161,160,1,96.26,101,48,11,0.41,128,0,1.0,2026-11-18
-9ZGU,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 12",ELECTRON MICROSCOPY,3.3,2026-05-13,2026-10-21,1,417,157,157,156,1,96.46,100,47,9,0.41,135,0,1.0,2026-11-18
-9ZGV,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 14",ELECTRON MICROSCOPY,2.93,2026-05-13,2026-10-21,1,417,172,172,172,0,94.62,113,41,18,0.45,119,0,1.0,2026-11-18
-9ZGW,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 13",ELECTRON MICROSCOPY,2.98,2026-05-13,2026-10-21,1,417,170,170,169,1,95.84,111,45,13,0.44,120,0,1.0,2026-11-18
-9ZGX,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 15",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,165,165,165,0,96.2,114,38,13,0.44,108,0,1.0,2026-11-18
-9ZGY,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 16",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,170,170,169,1,96.48,125,32,12,0.48,112,0,1.0,2026-11-18
-9ZGZ,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 17",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,166,166,166,0,96.34,114,41,11,0.47,110,0,1.0,2026-11-18
-9ZH0,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 18",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,173,173,173,0,96.88,123,41,9,0.43,117,0,1.0,2026-11-18
-9ZH1,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 19",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-10-21,1,417,178,178,178,0,96.78,125,41,12,0.44,115,0,1.0,2026-11-18
-9ZH2,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 20",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-10-21,1,417,166,166,166,0,96.05,112,40,14,0.45,135,0,1.0,2026-11-18
-9ZH5,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 21",ELECTRON MICROSCOPY,2.94,2026-05-13,2026-10-21,1,417,171,171,171,0,95.96,119,42,10,0.48,106,0,1.0,2026-11-18
-9ZH7,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 22",ELECTRON MICROSCOPY,2.89,2026-05-13,2026-10-21,1,417,172,172,172,0,96.77,123,39,10,0.47,102,0,1.0,2026-11-18
-9ZH9,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 23",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-10-21,1,417,175,175,175,0,96.75,128,37,10,0.51,97,0,1.0,2026-11-18
-9ZHA,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 24",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-10-21,1,417,166,166,166,0,96.39,121,33,12,0.47,121,0,1.0,2026-11-18
-9ZHB,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 25",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,166,166,166,0,97.36,121,39,6,0.45,111,0,1.0,2026-11-18
-9ZHC,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 26",ELECTRON MICROSCOPY,2.93,2026-05-13,2026-10-21,1,417,168,168,167,1,96.35,120,36,11,0.47,111,0,1.0,2026-11-18
-9ZHD,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 27",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,171,171,171,0,96.48,121,39,11,0.49,113,0,1.0,2026-11-18
-9ZHE,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 28",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,171,171,171,0,96.48,121,39,11,0.49,113,0,1.0,2026-11-18
-9ZHF,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 29",ELECTRON MICROSCOPY,2.88,2026-05-13,2026-10-21,1,417,171,171,170,1,96.7,125,35,10,0.48,104,0,1.0,2026-11-18
-9ZHG,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 30",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,177,177,177,0,97.57,134,36,7,0.47,110,0,1.0,2026-11-18
-9ZHI,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 31",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,171,171,171,0,96.99,128,32,11,0.47,119,0,1.0,2026-11-18
-9ZHJ,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 32",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-10-21,1,417,163,163,162,1,95.89,112,36,14,0.46,127,0,1.0,2026-11-18
-9ZHK,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 33",ELECTRON MICROSCOPY,3.03,2026-05-13,2026-10-21,1,417,172,172,172,0,96.45,117,45,10,0.50,106,0,1.0,2026-11-18
-9ZHL,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 34",ELECTRON MICROSCOPY,3.03,2026-05-13,2026-05-13,1,417,171,171,171,0,96.05,110,49,12,0.49,100,0,1.0,2026-11-18
-9ZHO,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 35",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-05-13,1,417,171,171,170,1,97.26,112,52,6,0.48,100,0,1.0,2026-11-18
-9ZHP,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 36",ELECTRON MICROSCOPY,3.12,2026-05-13,2026-05-13,1,417,165,165,165,0,95.34,106,43,16,0.45,112,0,1.0,2026-11-18
-9ZHR,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 37",ELECTRON MICROSCOPY,2.93,2026-05-13,2026-05-13,1,417,164,164,164,0,95.29,107,40,17,0.48,111,0,1.0,2026-11-18
-9ZHS,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 38",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-05-13,1,417,163,163,163,0,97.22,112,44,7,0.46,117,0,1.0,2026-11-18
-9ZHT,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 39",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-05-13,1,417,172,172,172,0,96.41,111,51,10,0.50,98,0,1.0,2026-11-18
-9ZHU,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 40",ELECTRON MICROSCOPY,3.07,2026-05-13,2026-05-13,1,417,169,169,169,0,96.34,117,43,9,0.47,119,0,1.0,2026-11-18
-9ZHV,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 41",ELECTRON MICROSCOPY,3.1,2026-05-13,2026-05-13,1,417,168,168,166,2,97.2,113,47,6,0.43,118,0,1.0,2026-11-18
-9ZHW,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 42",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-05-13,1,417,172,172,172,0,97.04,125,38,9,0.47,109,1,1.0,2026-11-18
-9ZHX,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 43",ELECTRON MICROSCOPY,3.14,2026-05-13,2026-05-13,1,417,164,164,163,1,96.08,115,34,14,0.46,118,0,1.0,2026-11-18
-9ZHZ,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 44",ELECTRON MICROSCOPY,3.11,2026-05-13,2026-05-13,1,417,174,174,172,2,94.68,103,50,19,0.45,108,0,1.0,2026-11-18
-9ZI0,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 50",ELECTRON MICROSCOPY,3.1,2026-05-13,2026-05-13,1,417,181,181,181,0,96.24,122,47,12,0.46,112,0,1.0,2026-11-18
-9ZI2,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 45",ELECTRON MICROSCOPY,2.97,2026-05-13,2026-05-13,1,417,177,177,176,1,96.41,121,46,9,0.48,103,0,1.0,2026-11-18
-9ZI3,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 46",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-05-13,1,417,165,165,165,0,96.26,121,31,13,0.47,112,1,1.0,2026-11-18
-9ZI4,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 53",ELECTRON MICROSCOPY,3.2,2026-05-13,2026-05-13,1,417,176,176,176,0,94.56,111,46,19,0.44,107,0,1.0,2026-11-18
-9ZI5,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 47",ELECTRON MICROSCOPY,2.96,2026-05-13,2026-10-21,1,417,171,171,171,0,96.68,115,46,10,0.46,117,0,1.0,2026-11-18
-9ZI6,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 52",ELECTRON MICROSCOPY,3.2,2026-05-13,2026-10-21,1,417,175,175,175,0,96.22,108,56,11,0.44,110,0,1.0,2026-11-18
-9ZI7,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 54",ELECTRON MICROSCOPY,3.3,2026-05-13,2026-10-21,1,417,176,176,176,0,96.08,110,54,12,0.46,106,0,1.0,2026-11-18
-9ZI8,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 1",ELECTRON MICROSCOPY,3.18,2026-05-13,2026-05-13,1,417,174,174,173,1,96.14,107,56,10,0.46,110,0,1.0,2026-11-18
-9ZI9,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 2",ELECTRON MICROSCOPY,3.2,2026-05-13,2026-05-13,1,417,179,179,179,0,96.69,111,62,6,0.44,118,0,1.0,2026-11-18
-9ZIB,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 3",ELECTRON MICROSCOPY,3.1,2026-05-13,2026-05-13,1,417,166,166,166,0,95.68,99,55,12,0.42,132,1,1.0,2026-11-18
-9ZIC,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 4",ELECTRON MICROSCOPY,3.2,2026-05-13,2026-05-13,1,417,168,168,168,0,96.11,109,50,9,0.47,104,0,1.0,2026-11-18
-9ZID,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 5",ELECTRON MICROSCOPY,3.4,2026-05-13,2026-05-13,1,417,173,173,173,0,95.31,99,64,10,0.44,109,0,1.0,2026-11-18
-9ZIE,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 6",ELECTRON MICROSCOPY,3.16,2026-05-13,2026-05-13,1,417,176,176,176,0,95.49,111,54,11,0.44,118,0,1.0,2026-11-18
-9ZIF,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 7",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-05-13,1,417,170,170,170,0,95.78,102,58,10,0.47,103,0,1.0,2026-11-18
-9ZIG,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 8",ELECTRON MICROSCOPY,3.44,2026-05-13,2026-05-13,1,417,174,174,173,1,95.6,104,56,13,0.45,100,0,1.0,2026-11-18
-9ZIH,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 9",ELECTRON MICROSCOPY,3.07,2026-05-13,2026-05-13,1,417,165,165,163,2,95.56,102,49,12,0.46,105,1,1.0,2026-11-18
-9ZII,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 10",ELECTRON MICROSCOPY,3.09,2026-05-13,2026-05-13,1,417,160,160,158,2,95.73,101,45,12,0.44,112,0,1.0,2026-11-18
-9ZIJ,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 11",ELECTRON MICROSCOPY,3.35,2026-05-13,2026-05-13,1,417,171,171,170,1,94.71,95,60,15,0.45,114,0,1.0,2026-11-18
-9ZIK,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 12",ELECTRON MICROSCOPY,3.33,2026-05-13,2026-05-13,1,417,179,179,179,0,96.48,120,52,7,0.47,97,0,1.0,2026-11-18
-9ZIL,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 13",ELECTRON MICROSCOPY,3.1,2026-05-13,2026-05-13,1,417,173,173,173,0,94.5,103,53,17,0.42,120,0,1.0,2026-11-18
-9ZIM,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 14",ELECTRON MICROSCOPY,3.21,2026-05-13,2026-05-13,1,417,167,167,167,0,95.82,97,60,10,0.48,106,1,1.0,2026-11-18
-9ZIN,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 15",ELECTRON MICROSCOPY,3.25,2026-05-13,2026-05-13,1,417,168,168,168,0,95.36,97,60,11,0.45,106,0,1.0,2026-11-18
-9ZIU,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 16",ELECTRON MICROSCOPY,3.45,2026-05-13,2026-10-21,1,417,167,167,166,1,94.4,84,66,16,0.39,132,1,1.0,2026-11-18
-9ZIV,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 17",ELECTRON MICROSCOPY,3.5,2026-05-13,2026-10-21,1,417,170,170,170,0,95.2,102,55,13,0.43,119,0,1.0,2026-11-18
-9ZIW,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 18",ELECTRON MICROSCOPY,3.4,2026-05-13,2026-10-21,1,417,174,174,173,1,96.42,114,49,10,0.46,115,0,1.0,2026-11-18
-9ZIX,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 20",ELECTRON MICROSCOPY,3.68,2026-05-13,2026-10-21,1,417,172,172,172,0,94.2,92,65,15,0.38,144,0,1.0,2026-11-18
-9ZIY,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 21",ELECTRON MICROSCOPY,3.3,2026-05-13,2026-10-21,1,417,167,167,166,1,94.42,87,66,13,0.40,121,0,1.0,2026-11-18
-9ZIZ,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 19",ELECTRON MICROSCOPY,3.24,2026-05-13,2026-10-21,1,417,171,171,171,0,95.78,103,54,14,0.44,104,0,1.0,2026-11-18
+9ZF2,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 1",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,174,174,173,1,96.98,130,33,10,0.48,108,0,1.0,2026-11-26
+9ZF3,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 48",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,166,166,164,2,96.79,109,48,7,0.46,115,0,1.0,2026-11-26
+9ZF5,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 49",ELECTRON MICROSCOPY,3.1,2026-05-13,2026-11-25,1,417,168,168,168,0,95.64,103,54,11,0.42,130,0,1.0,2026-11-26
+9ZF9,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 55",ELECTRON MICROSCOPY,3.9,2026-05-13,2026-11-25,1,417,151,151,151,0,95.13,98,42,11,0.39,143,0,1.0,2026-11-26
+9ZFC,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 2",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,173,173,173,0,96.25,121,40,12,0.49,102,0,1.0,2026-11-26
+9ZFD,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 3",ELECTRON MICROSCOPY,2.93,2026-05-13,2026-11-25,1,417,174,174,174,0,95.94,120,41,13,0.48,106,0,1.0,2026-11-26
+9ZGM,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 4",ELECTRON MICROSCOPY,3.01,2026-05-13,2026-11-25,1,417,173,173,173,0,95.62,109,50,14,0.47,109,0,1.0,2026-11-26
+9ZGN,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 5",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,173,173,173,0,96.79,120,44,9,0.49,98,1,1.0,2026-11-26
+9ZGO,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 6",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,172,172,172,0,96.78,121,44,7,0.50,104,0,1.0,2026-11-26
+9ZGP,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 7",ELECTRON MICROSCOPY,2.86,2026-05-13,2026-11-25,1,417,177,177,177,0,96.2,124,39,14,0.50,104,0,1.0,2026-11-26
+9ZGQ,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 8",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,163,163,163,0,95.67,118,31,14,0.46,124,0,1.0,2026-11-26
+9ZGR,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 9",ELECTRON MICROSCOPY,2.93,2026-05-13,2026-11-25,1,417,164,164,163,1,96.34,114,40,9,0.40,142,0,1.0,2026-11-26
+9ZGS,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 10",ELECTRON MICROSCOPY,2.91,2026-05-13,2026-11-25,1,417,163,163,163,0,96.45,119,30,14,0.48,120,0,1.0,2026-11-26
+9ZGT,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 11",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,161,161,160,1,96.26,101,48,11,0.41,128,0,1.0,2026-11-26
+9ZGU,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 12",ELECTRON MICROSCOPY,3.3,2026-05-13,2026-11-25,1,417,157,157,156,1,96.46,100,47,9,0.41,135,0,1.0,2026-11-26
+9ZGV,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 14",ELECTRON MICROSCOPY,2.93,2026-05-13,2026-11-25,1,417,172,172,172,0,94.62,113,41,18,0.45,119,0,1.0,2026-11-26
+9ZGW,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 13",ELECTRON MICROSCOPY,2.98,2026-05-13,2026-11-25,1,417,170,170,169,1,95.84,111,45,13,0.44,120,0,1.0,2026-11-26
+9ZGX,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 15",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,165,165,165,0,96.2,114,38,13,0.44,108,0,1.0,2026-11-26
+9ZGY,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 16",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,170,170,169,1,96.48,125,32,12,0.48,112,0,1.0,2026-11-26
+9ZGZ,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 17",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,166,166,166,0,96.34,114,41,11,0.47,110,0,1.0,2026-11-26
+9ZH0,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 18",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,173,173,173,0,96.88,123,41,9,0.43,117,0,1.0,2026-11-26
+9ZH1,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 19",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,178,178,178,0,96.78,125,41,12,0.44,115,0,1.0,2026-11-26
+9ZH2,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 20",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,166,166,166,0,96.05,112,40,14,0.45,135,0,1.0,2026-11-26
+9ZH5,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 21",ELECTRON MICROSCOPY,2.94,2026-05-13,2026-11-25,1,417,171,171,171,0,95.96,119,42,10,0.48,106,0,1.0,2026-11-26
+9ZH7,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 22",ELECTRON MICROSCOPY,2.89,2026-05-13,2026-11-25,1,417,172,172,172,0,96.77,123,39,10,0.47,102,0,1.0,2026-11-26
+9ZH9,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 23",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,175,175,175,0,96.75,128,37,10,0.51,97,0,1.0,2026-11-26
+9ZHA,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 24",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,166,166,166,0,96.39,121,33,12,0.47,121,0,1.0,2026-11-26
+9ZHB,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 25",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,166,166,166,0,97.36,121,39,6,0.45,111,0,1.0,2026-11-26
+9ZHC,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 26",ELECTRON MICROSCOPY,2.93,2026-05-13,2026-11-25,1,417,168,168,167,1,96.35,120,36,11,0.47,111,0,1.0,2026-11-26
+9ZHD,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 27",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,171,171,171,0,96.48,121,39,11,0.49,113,0,1.0,2026-11-26
+9ZHE,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 28",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,171,171,171,0,96.48,121,39,11,0.49,113,0,1.0,2026-11-26
+9ZHF,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 29",ELECTRON MICROSCOPY,2.88,2026-05-13,2026-11-25,1,417,171,171,170,1,96.7,125,35,10,0.48,104,0,1.0,2026-11-26
+9ZHG,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 30",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,177,177,177,0,97.57,134,36,7,0.47,110,0,1.0,2026-11-26
+9ZHI,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 31",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,171,171,171,0,96.99,128,32,11,0.47,119,0,1.0,2026-11-26
+9ZHJ,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 32",ELECTRON MICROSCOPY,2.9,2026-05-13,2026-11-25,1,417,163,163,162,1,95.89,112,36,14,0.46,127,0,1.0,2026-11-26
+9ZHK,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 33",ELECTRON MICROSCOPY,3.03,2026-05-13,2026-11-25,1,417,172,172,172,0,96.45,117,45,10,0.50,106,0,1.0,2026-11-26
+9ZHL,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 34",ELECTRON MICROSCOPY,3.03,2026-05-13,2026-11-25,1,417,171,171,171,0,96.05,110,49,12,0.49,100,0,1.0,2026-11-26
+9ZHO,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 35",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,171,171,170,1,97.26,112,52,6,0.48,100,0,1.0,2026-11-26
+9ZHP,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 36",ELECTRON MICROSCOPY,3.12,2026-05-13,2026-11-25,1,417,165,165,165,0,95.34,106,43,16,0.45,112,0,1.0,2026-11-26
+9ZHR,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 37",ELECTRON MICROSCOPY,2.93,2026-05-13,2026-11-25,1,417,164,164,164,0,95.29,107,40,17,0.48,111,0,1.0,2026-11-26
+9ZHS,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 38",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,163,163,163,0,97.22,112,44,7,0.46,117,0,1.0,2026-11-26
+9ZHT,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 39",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,172,172,172,0,96.41,111,51,10,0.50,98,0,1.0,2026-11-26
+9ZHU,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 40",ELECTRON MICROSCOPY,3.07,2026-05-13,2026-11-25,1,417,169,169,169,0,96.34,117,43,9,0.47,119,0,1.0,2026-11-26
+9ZHV,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 41",ELECTRON MICROSCOPY,3.1,2026-05-13,2026-11-25,1,417,168,168,166,2,97.2,113,47,6,0.43,118,0,1.0,2026-11-26
+9ZHW,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 42",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,172,172,172,0,97.04,125,38,9,0.47,109,1,1.0,2026-11-26
+9ZHX,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 43",ELECTRON MICROSCOPY,3.14,2026-05-13,2026-11-25,1,417,164,164,163,1,96.08,115,34,14,0.46,118,0,1.0,2026-11-26
+9ZHZ,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 44",ELECTRON MICROSCOPY,3.11,2026-05-13,2026-11-25,1,417,174,174,172,2,94.68,103,50,19,0.45,108,0,1.0,2026-11-26
+9ZI0,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 50",ELECTRON MICROSCOPY,3.1,2026-05-13,2026-11-25,1,417,181,181,181,0,96.24,122,47,12,0.46,112,0,1.0,2026-11-26
+9ZI2,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 45",ELECTRON MICROSCOPY,2.97,2026-05-13,2026-11-25,1,417,177,177,176,1,96.41,121,46,9,0.48,103,0,1.0,2026-11-26
+9ZI3,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 46",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,165,165,165,0,96.26,121,31,13,0.47,112,1,1.0,2026-11-26
+9ZI4,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 53",ELECTRON MICROSCOPY,3.2,2026-05-13,2026-11-25,1,417,176,176,176,0,94.56,111,46,19,0.44,107,0,1.0,2026-11-26
+9ZI5,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 47",ELECTRON MICROSCOPY,2.96,2026-05-13,2026-11-25,1,417,171,171,171,0,96.68,115,46,10,0.46,117,0,1.0,2026-11-26
+9ZI6,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 52",ELECTRON MICROSCOPY,3.2,2026-05-13,2026-11-25,1,417,175,175,175,0,96.22,108,56,11,0.44,110,0,1.0,2026-11-26
+9ZI7,"Cryo-EM structure of RNase P RNA from Geobacillus stearothermophilus, conformer 54",ELECTRON MICROSCOPY,3.3,2026-05-13,2026-11-25,1,417,176,176,176,0,96.08,110,54,12,0.46,106,0,1.0,2026-11-26
+9ZI8,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 1",ELECTRON MICROSCOPY,3.18,2026-05-13,2026-11-25,1,417,174,174,173,1,96.14,107,56,10,0.46,110,0,1.0,2026-11-26
+9ZI9,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 2",ELECTRON MICROSCOPY,3.2,2026-05-13,2026-11-25,1,417,179,179,179,0,96.69,111,62,6,0.44,118,0,1.0,2026-11-26
+9ZIB,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 3",ELECTRON MICROSCOPY,3.1,2026-05-13,2026-11-25,1,417,166,166,166,0,95.68,99,55,12,0.42,132,1,1.0,2026-11-26
+9ZIC,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 4",ELECTRON MICROSCOPY,3.2,2026-05-13,2026-11-25,1,417,168,168,168,0,96.11,109,50,9,0.47,104,0,1.0,2026-11-26
+9ZID,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 5",ELECTRON MICROSCOPY,3.4,2026-05-13,2026-11-25,1,417,173,173,173,0,95.31,99,64,10,0.44,109,0,1.0,2026-11-26
+9ZIE,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 6",ELECTRON MICROSCOPY,3.16,2026-05-13,2026-11-25,1,417,176,176,176,0,95.49,111,54,11,0.44,118,0,1.0,2026-11-26
+9ZIF,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 7",ELECTRON MICROSCOPY,3.0,2026-05-13,2026-11-25,1,417,170,170,170,0,95.78,102,58,10,0.47,103,0,1.0,2026-11-26
+9ZIG,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 8",ELECTRON MICROSCOPY,3.44,2026-05-13,2026-11-25,1,417,174,174,173,1,95.6,104,56,13,0.45,100,0,1.0,2026-11-26
+9ZIH,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 9",ELECTRON MICROSCOPY,3.07,2026-05-13,2026-11-25,1,417,165,165,163,2,95.56,102,49,12,0.46,105,1,1.0,2026-11-26
+9ZII,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 10",ELECTRON MICROSCOPY,3.09,2026-05-13,2026-11-25,1,417,160,160,158,2,95.73,101,45,12,0.44,112,0,1.0,2026-11-26
+9ZIJ,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 11",ELECTRON MICROSCOPY,3.35,2026-05-13,2026-11-25,1,417,171,171,170,1,94.71,95,60,15,0.45,114,0,1.0,2026-11-26
+9ZIK,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 12",ELECTRON MICROSCOPY,3.33,2026-05-13,2026-11-25,1,417,179,179,179,0,96.48,120,52,7,0.47,97,0,1.0,2026-11-26
+9ZIL,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 13",ELECTRON MICROSCOPY,3.1,2026-05-13,2026-11-25,1,417,173,173,173,0,94.5,103,53,17,0.42,120,0,1.0,2026-11-26
+9ZIM,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 14",ELECTRON MICROSCOPY,3.21,2026-05-13,2026-11-25,1,417,167,167,167,0,95.82,97,60,10,0.48,106,1,1.0,2026-11-26
+9ZIN,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 15",ELECTRON MICROSCOPY,3.25,2026-05-13,2026-11-25,1,417,168,168,168,0,95.36,97,60,11,0.45,106,0,1.0,2026-11-26
+9ZIU,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 16",ELECTRON MICROSCOPY,3.45,2026-05-13,2026-11-25,1,417,167,167,166,1,94.4,84,66,16,0.39,132,1,1.0,2026-11-26
+9ZIV,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 17",ELECTRON MICROSCOPY,3.5,2026-05-13,2026-11-25,1,417,170,170,170,0,95.2,102,55,13,0.43,119,0,1.0,2026-11-26
+9ZIW,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 18",ELECTRON MICROSCOPY,3.4,2026-05-13,2026-11-25,1,417,174,174,173,1,96.42,114,49,10,0.46,115,0,1.0,2026-11-26
+9ZIX,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 20",ELECTRON MICROSCOPY,3.68,2026-05-13,2026-11-25,1,417,172,172,172,0,94.2,92,65,15,0.38,144,0,1.0,2026-11-26
+9ZIY,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 21",ELECTRON MICROSCOPY,3.3,2026-05-13,2026-11-25,1,417,167,167,166,1,94.42,87,66,13,0.40,121,0,1.0,2026-11-26
+9ZIZ,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 19",ELECTRON MICROSCOPY,3.24,2026-05-13,2026-11-25,1,417,171,171,171,0,95.78,103,54,14,0.44,104,0,1.0,2026-11-26
 9ZN2,Escherichia coli 70S ribosome initiation complex bound to IF1 and extended IF2-GDPCP (70S IC*),ELECTRON MICROSCOPY,3.0,2026-09-30,2026-09-30,5,4667,2026,2026,2019,7,98.67,1613,373,33,0.52,664,0,1.0,2026-11-18
 9ZNF,Cryo-EM structure of the Methanosarcina acetivorans 70S ribosome in complex with SriA and SriB,ELECTRON MICROSCOPY,2.03,2026-01-28,2026-07-01,4,4590,1982,1982,1974,8,99.05,1681,274,19,0.60,625,3,1.0,2026-11-18
 9ZNG,Cryo-EM structure of the Methanosarcina acetivorans 70S ribosome in complex with SriD,ELECTRON MICROSCOPY,2.06,2026-01-28,2026-07-01,4,4590,1990,1990,1983,7,99.24,1748,214,21,0.60,576,2,1.0,2026-11-18
@@ -10585,6 +10618,10 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9ZP3,E. coli RNA polymerase elongation complex containing the unnatural dP:Z*TP base pair in a trigger-loop-closed conformation,ELECTRON MICROSCOPY,2.75,2026-07-29,2026-09-16,1,9,18,0,0,0,,0,0,0,0.66,1,0,1.0,2026-11-18
 9ZP4,E. coli RNA polymerase elongation complex containing the unnatural dZ:PTP base pair in a trigger-loop-closed conformation,ELECTRON MICROSCOPY,2.42,2026-09-02,2026-09-16,1,9,19,0,0,0,,0,0,0,0.80,0,0,1.0,2026-11-18
 9ZQ6,Structure of SpyCas9 in complex with the anti-CRISPR protein AcrIIA26,ELECTRON MICROSCOPY,2.98,2026-02-04,2026-02-18,1,120,26,26,26,0,98.42,16,10,0,0.60,6,0,1.0,2026-11-18
+9ZR0,Class-Ia: EF-G bound E. coli 70S pre-H1 early translocation intermediate in the presence of GTP-gamma-S,ELECTRON MICROSCOPY,2.6,2026-11-25,2026-11-25,6,4778,2160,2160,2155,5,99.1,1835,299,21,0.54,766,1,1.0,2026-11-26
+9ZR1,Class-Ib: EF-G bound E. coli 70S pre-H1 early translocation intermediate in the presence of GTP-gamma-S,ELECTRON MICROSCOPY,3.0,2026-11-25,2026-11-25,6,4778,2154,2154,2148,6,98.9,1761,358,29,0.52,811,1,1.0,2026-11-26
+9ZR3,Class II: EF-G bound E. coli 70S INT1-elbow I early translocation intermediate in the presence of GTP-gamma-S,ELECTRON MICROSCOPY,2.71,2026-11-25,2026-11-25,6,4778,2161,2161,2156,5,99.0,1779,354,23,0.54,775,1,1.0,2026-11-26
+9ZR4,Class III: EF-G bound E. coli 70S INT1-elbow II early translocation intermediate in the presence of GTP-gamma-S,ELECTRON MICROSCOPY,2.75,2026-11-25,2026-11-25,6,4778,2144,2144,2137,7,98.91,1769,344,24,0.54,783,1,1.0,2026-11-26
 9ZRG,Structure of naked mole-rat ribosome (non-rotated),ELECTRON MICROSCOPY,3.1,2026-02-18,2026-02-18,6,9992,2258,2258,2256,2,97.27,1401,791,64,0.40,1736,3,1.0,2026-11-18
 9ZS2,S. marcescens Cas10-Csm unbound to target RNA,ELECTRON MICROSCOPY,4.4,2026-04-22,2026-04-22,1,42,0,0,0,0,,0,0,0,0.22,11,0,1.0,2026-11-18
 9ZS4,S. marcescens Cas10-Csm bound to target RNA,ELECTRON MICROSCOPY,3.8,2026-05-13,2026-11-11,2,84,22,22,22,0,86.0,5,10,7,0.27,24,0,1.0,2026-11-18
