@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Usage · RUBRIC-PDB-live</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234C72B0'/%3E%3Cpath d='M9 8h8a5 5 0 0 1 0 10h-8zM9 18l9 7' stroke='white' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=20261126">
+  <script>
+    try {
+      var t = localStorage.getItem("rubric-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <style>
+    .track { --bar: #4c72b0; padding-top: 34px; padding-bottom: 48px; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .track { --bar: #6a92d8; } }
+    :root[data-theme="dark"] .track { --bar: #6a92d8; }
+    .track h1 { font-size: 1.6rem; margin: 0 0 6px; }
+    .track h2 { font-size: 1rem; margin: 0; }
+    .track .stats { margin-top: 22px; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 440px; }
+    .track-time { padding: 16px 18px; margin-top: 26px; }
+    .track-time-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .track-time-note { margin: 6px 0 0; }
+    .track-charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 14px; }
+    .chart { margin: 0; min-width: 0; }
+    .chart figcaption { font-size: .9rem; font-weight: 600; margin-bottom: 6px; }
+    .chart figcaption span { font-weight: 400; color: var(--muted); margin-left: 6px; }
+    .chart-box { position: relative; height: 190px; }
+    .chart-box svg { display: block; width: 100%; height: 100%; overflow: visible; stroke: none; }
+    .chart-box text { font: 11px var(--sans); fill: var(--muted); font-variant-numeric: tabular-nums; }
+    .chart-box .grid { stroke: var(--border); stroke-width: 1; shape-rendering: crispEdges; }
+    .chart-box .base { stroke: var(--border-strong); stroke-width: 1; shape-rendering: crispEdges; }
+    .chart-box .bar { fill: var(--bar); }
+    .chart-box .bar.on { opacity: .72; }
+    .chart-box .hit { fill: transparent; outline: none; }
+    .chart-box .hit:focus-visible { stroke: var(--accent); stroke-width: 1.5; }
+    .chart-tip {
+      position: absolute; z-index: 2; pointer-events: none; white-space: nowrap;
+      transform: translate(-50%, calc(-100% - 8px)); padding: 6px 10px; font-size: .8rem;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); box-shadow: var(--shadow);
+    }
+    .chart-tip strong { display: block; font-size: .92rem; color: var(--text); font-variant-numeric: tabular-nums; }
+    .chart-tip span { color: var(--muted); }
+    .track-table { max-height: 320px; overflow-y: auto; margin-top: 18px; border: 1px solid var(--border); border-radius: 10px; }
+    .track-actions { display: flex; gap: 14px; align-items: center; margin-top: 14px; }
+    @media (max-width: 760px) { .track-charts { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-name">RUBRIC<span class="brand-sub">-PDB-live</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap track">
+    <h1>Usage</h1>
+    <p class="muted">Visits and downloads of RUBRIC-PDB-live.</p>
+    <p class="muted small" id="status" role="status" aria-live="polite"></p>
+
+    <section id="usage" hidden>
+      <dl class="stats">
+        <div><dt>Visits</dt><dd id="total-visits"></dd></div>
+        <div><dt>Downloads</dt><dd id="total-downloads"></dd></div>
+      </dl>
+
+      <div class="panel track-time">
+        <div class="track-time-head">
+          <h2>Over time</h2>
+          <div class="seg" role="group" aria-label="Count per">
+            <button type="button" data-unit="day" aria-pressed="true">Day</button>
+            <button type="button" data-unit="week" aria-pressed="false">Week</button>
+            <button type="button" data-unit="month" aria-pressed="false">Month</button>
+            <button type="button" data-unit="year" aria-pressed="false">Year</button>
+          </div>
+        </div>
+        <p class="muted small track-time-note" id="time-note"></p>
+        <div class="track-charts">
+          <figure class="chart">
+            <figcaption>Visits<span id="window-visits"></span></figcaption>
+            <div class="chart-box" id="chart-visits"></div>
+          </figure>
+          <figure class="chart">
+            <figcaption>Downloads<span id="window-downloads"></span></figcaption>
+            <div class="chart-box" id="chart-downloads"></div>
+          </figure>
+        </div>
+        <div class="track-table">
+          <table class="data">
+            <thead><tr><th id="period-head">Day</th><th class="num">Visits</th><th class="num">Downloads</th></tr></thead>
+            <tbody id="periods"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="track-actions">
+        <button type="button" class="btn" id="refresh">Refresh</button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const COUNTER_URL = window.RUBRIC_COUNTER_URL || "https://rubric-counter.yesselmanlab-unl.workers.dev";
+      const $ = (id) => document.getElementById(id);
+      const fmt = (n) => Number(n || 0).toLocaleString("en-US");
+      const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+      // Periods are keyed by strings that sort in time order: 2026-11-25 (day), the Monday
+      // of the week (week), 2026-11 (month) and 2026 (year). All dates are UTC.
+      const DAY_MS = 86400000;
+      const toDate = (s) => new Date(s + "T00:00:00Z");
+      const iso = (d) => d.toISOString().slice(0, 10);
+      const addDays = (s, n) => iso(new Date(toDate(s).getTime() + n * DAY_MS));
+      const fmtDate = (s, opts) => toDate(s).toLocaleDateString("en-US", { ...opts, timeZone: "UTC" });
+      const addMonths = (k, n) => {
+        const t = Number(k.slice(0, 4)) * 12 + Number(k.slice(5, 7)) - 1 + n;
+        return `${Math.floor(t / 12)}-${String((t % 12) + 1).padStart(2, "0")}`;
+      };
+      const UNITS = {
+        day: {
+          name: "Day", per: "Per day", recent: 30, recentText: "last 30 days",
+          key: (s) => s, step: addDays,
+          tick: (k) => fmtDate(k, { month: "short", day: "numeric" }),
+          full: (k) => fmtDate(k, { year: "numeric", month: "short", day: "numeric" }),
+        },
+        week: {
+          name: "Week", per: "Per week, starting on Monday", recent: 26, recentText: "last 26 weeks",
+          key: (s) => addDays(s, -((toDate(s).getUTCDay() + 6) % 7)), step: (k, n) => addDays(k, 7 * n),
+          tick: (k) => fmtDate(k, { month: "short", day: "numeric" }),
+          full: (k) => "Week of " + fmtDate(k, { year: "numeric", month: "short", day: "numeric" }),
+        },
+        month: {
+          name: "Month", per: "Per month", recent: 24, recentText: "last 24 months",
+          key: (s) => s.slice(0, 7), step: addMonths,
+          tick: (k) => fmtDate(k + "-01", { month: "short", year: "numeric" }),
+          full: (k) => fmtDate(k + "-01", { month: "long", year: "numeric" }),
+        },
+        year: {
+          name: "Year", per: "Per year", recent: Infinity, recentText: "all years",
+          key: (s) => s.slice(0, 4), step: (k, n) => String(Number(k) + n),
+          tick: (k) => k, full: (k) => k,
+        },
+      };
+
+      let usage = null;
+      let unit = "day";
+
+      // Sums the daily counts per period, from `start` to `end`, with empty periods as zero.
+      function periods(u, start, end) {
+        const sums = new Map();
+        for (const r of usage.daily) {
+          const k = u.key(r.day);
+          const s = sums.get(k) || { visits: 0, downloads: 0 };
+          s.visits += r.visits;
+          s.downloads += r.downloads;
+          sums.set(k, s);
+        }
+        const out = [];
+        for (let k = start; k <= end; k = u.step(k, 1)) out.push({ k, ...(sums.get(k) || { visits: 0, downloads: 0 }) });
+        return out;
+      }
+
+      function niceTicks(max) {
+        if (max <= 0) return [0, 1];
+        const raw = max / 3;
+        const mag = 10 ** Math.floor(Math.log10(raw));
+        const step = Math.max(1, [1, 2, 5, 10].map((m) => m * mag).find((s) => s >= raw));
+        const ticks = [];
+        for (let v = 0; v < max + step; v += step) ticks.push(v);
+        return ticks;
+      }
+
+      // Draws one column chart into `box`; each column shows its value and period on hover or focus.
+      function drawChart(box, points, field, noun, u) {
+        const W = Math.max(240, box.clientWidth);
+        const H = box.clientHeight;
+        const ticks = niceTicks(Math.max(0, ...points.map((p) => p[field])));
+        const top = ticks[ticks.length - 1];
+        const left = 10 + 7 * fmt(top).length;
+        const right = 6, upper = 10, lower = 24;
+        const plotW = W - left - right, plotH = H - upper - lower;
+        const y = (v) => upper + plotH * (1 - v / top);
+        const band = plotW / points.length;
+        const barW = Math.max(1, Math.min(24, band * 0.7, band - 2));
+        const labelEvery = Math.ceil(points.length / Math.max(1, Math.floor(plotW / 78)));
+
+        let svg = `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="${esc(noun)}, ${esc(u.per.toLowerCase())}">`;
+        for (const t of ticks) {
+          const ty = Math.round(y(t)) + 0.5;
+          svg += `<line class="${t === 0 ? "base" : "grid"}" x1="${left}" x2="${W - right}" y1="${ty}" y2="${ty}"/>`;
+          svg += `<text x="${left - 8}" y="${ty + 4}" text-anchor="end">${fmt(t)}</text>`;
+        }
+        points.forEach((p, i) => {
+          const cx = left + band * (i + 0.5);
+          const v = p[field];
+          if (v > 0) {
+            const x = cx - barW / 2, yTop = y(v), y0 = y(0);
+            const r = Math.min(4, barW / 2, y0 - yTop);
+            svg += `<path class="bar" data-i="${i}" d="M${x},${y0}V${yTop + r}Q${x},${yTop} ${x + r},${yTop}H${x + barW - r}Q${x + barW},${yTop} ${x + barW},${yTop + r}V${y0}Z"/>`;
+          }
+          if ((points.length - 1 - i) % labelEvery === 0) {
+            const anchor = cx - left < 24 ? "start" : W - right - cx < 24 ? "end" : "middle";
+            const tx = anchor === "start" ? cx - barW / 2 : anchor === "end" ? cx + barW / 2 : cx;
+            svg += `<text x="${tx}" y="${H - 6}" text-anchor="${anchor}">${esc(u.tick(p.k))}</text>`;
+          }
+        });
+        points.forEach((p, i) => {
+          svg += `<rect class="hit" data-i="${i}" tabindex="0" x="${left + band * i}" y="${upper}" width="${band}" height="${plotH}"` +
+            ` aria-label="${esc(u.full(p.k))}: ${fmt(p[field])} ${esc(noun.toLowerCase())}"/>`;
+        });
+        svg += "</svg>";
+        box.innerHTML = svg;
+
+        const tip = document.createElement("div");
+        tip.className = "chart-tip";
+        tip.hidden = true;
+        const value = tip.appendChild(document.createElement("strong"));
+        const label = tip.appendChild(document.createElement("span"));
+        box.appendChild(tip);
+
+        const show = (e) => {
+          const i = Number(e.target.dataset.i);
+          const p = points[i];
+          box.querySelectorAll(".bar.on").forEach((b) => b.classList.remove("on"));
+          const bar = box.querySelector(`.bar[data-i="${i}"]`);
+          if (bar) bar.classList.add("on");
+          value.textContent = `${fmt(p[field])} ${p[field] === 1 ? noun.toLowerCase().replace(/s$/, "") : noun.toLowerCase()}`;
+          label.textContent = u.full(p.k);
+          tip.hidden = false;
+          const half = tip.offsetWidth / 2;
+          const cx = left + band * (i + 0.5);
+          tip.style.left = `${Math.min(Math.max(cx, half), W - half)}px`;
+          tip.style.top = `${y(p[field])}px`;
+        };
+        const hide = () => {
+          tip.hidden = true;
+          box.querySelectorAll(".bar.on").forEach((b) => b.classList.remove("on"));
+        };
+        box.querySelectorAll(".hit").forEach((h) => {
+          h.addEventListener("pointerenter", show);
+          h.addEventListener("focus", show);
+          h.addEventListener("pointerleave", hide);
+          h.addEventListener("blur", hide);
+        });
+      }
+
+      function renderTime() {
+        const u = UNITS[unit];
+        const today = iso(new Date());
+        const days = usage.daily.map((r) => r.day).sort();
+        const end = u.key(days.length && days[days.length - 1] > today ? days[days.length - 1] : today);
+        const first = u.key(days.length ? days[0] : today);
+        const windowStart = u.recent === Infinity ? first : u.step(end, -(u.recent - 1));
+        const shown = periods(u, windowStart, end);
+
+        $("time-note").textContent = `${u.per}, ${u.recentText}. Dates are in UTC.`;
+        for (const [field, noun] of [["visits", "Visits"], ["downloads", "Downloads"]]) {
+          const total = shown.reduce((a, p) => a + p[field], 0);
+          $(`window-${field}`).textContent = u.recent === Infinity ? `${fmt(total)} in total` : `${fmt(total)} in the ${u.recentText}`;
+          drawChart($(`chart-${field}`), shown, field, noun, u);
+        }
+
+        $("period-head").textContent = u.name;
+        const all = days.length ? periods(u, first, end).reverse() : [];
+        $("periods").innerHTML = all.length
+          ? all.map((p) => `<tr><td>${esc(u.full(p.k))}</td><td class="num">${fmt(p.visits)}</td><td class="num">${fmt(p.downloads)}</td></tr>`).join("")
+          : `<tr><td class="empty" colspan="3">No visits yet</td></tr>`;
+        document.querySelectorAll("[data-unit]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.unit === unit)));
+      }
+
+      function render() {
+        $("total-visits").textContent = fmt(usage.visits);
+        $("total-downloads").textContent = fmt(usage.downloads);
+        $("usage").hidden = false;
+        renderTime();
+      }
+
+      async function load() {
+        $("status").textContent = "Loading…";
+        try {
+          const r = await fetch(`${COUNTER_URL}/stats`, { cache: "no-store" });
+          if (!r.ok) throw new Error(`HTTP ${r.status}`);
+          usage = await r.json();
+          render();
+          $("status").textContent = `Updated ${new Date().toLocaleString()}`;
+        } catch (e) {
+          $("status").textContent = `The counter could not be reached (${e.message}).`;
+        }
+      }
+
+      document.querySelectorAll("[data-unit]").forEach((b) => b.addEventListener("click", () => {
+        unit = b.dataset.unit;
+        if (usage) renderTime();
+      }));
+      let resizeFrame = 0;
+      window.addEventListener("resize", () => {
+        cancelAnimationFrame(resizeFrame);
+        resizeFrame = requestAnimationFrame(() => { if (usage) renderTime(); });
+      });
+      $("refresh").addEventListener("click", load);
+      load();
+    })();
+  </script>
+</body>
+</html>

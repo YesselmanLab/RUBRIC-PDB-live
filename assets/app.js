@@ -71,36 +71,26 @@
     toast.timer = setTimeout(() => { t.hidden = true; }, 2200);
   }
 
-  // Visit and download counter (Cloudflare Worker with a D1 database; source in counter/).
-  const COUNTER_URL = "https://rubric-counter.yesselmanlab-unl.workers.dev";
-  const VISIT_KEY = "rubric-visit-counted";
+  // Usage counter (Cloudflare Worker with a D1 database; source in counter/). It only records;
+  // the totals are shown on the key-protected track/ page.
+  const COUNTER_URL = window.RUBRIC_COUNTER_URL || "https://rubric-counter.yesselmanlab-unl.workers.dev";
 
-  function showUsage(c) {
-    if (!c || typeof c.visits !== "number") return;
-    $("stat-visits").textContent = fmtInt(c.visits);
-    $("stat-downloads").textContent = fmtInt(c.downloads);
-    $("stat-visits-box").hidden = false;
-    $("stat-downloads-box").hidden = false;
+  function count(kind, id) {
+    const query = `k=${kind}` + (id ? `&id=${encodeURIComponent(id)}` : "");
+    fetch(`${COUNTER_URL}/hit?${query}`, { method: "POST", keepalive: true }).catch(() => {});
   }
 
-  function counter(method, path) {
-    return fetch(COUNTER_URL + path, { method, cache: "no-store" })
-      .then((r) => (r.ok ? r.json() : null))
-      .then(showUsage)
-      .catch(() => {});
+  // Counts something once per browser session, so reloading the page does not count it again.
+  function countOnce(sessionKey, kind, id) {
+    try {
+      if (sessionStorage.getItem(sessionKey)) return;
+      sessionStorage.setItem(sessionKey, "1");
+    } catch (e) { /* storage blocked: count anyway */ }
+    count(kind, id);
   }
 
-  // Counts a visit once per browser session (reloads do not count again) and shows the totals.
-  function loadUsage() {
-    let counted = false;
-    try { counted = sessionStorage.getItem(VISIT_KEY) === "1"; } catch (e) { /* storage blocked */ }
-    if (counted) { counter("GET", "/counts"); return; }
-    try { sessionStorage.setItem(VISIT_KEY, "1"); } catch (e) { /* storage blocked */ }
-    counter("POST", "/hit?k=visits");
-  }
-
-  // Adds one to the download count and shows the new totals.
-  function countDownload() { counter("POST", "/hit?k=downloads"); }
+  // A download of one entry's report (with its id) or of a ZIP (without).
+  function countDownload(id) { count("downloads", id); }
 
   function downloadBlob(text, name, type) {
     const url = URL.createObjectURL(new Blob([text], { type }));
@@ -170,7 +160,7 @@
     $("stat-entries").textContent = fmtInt(state.rows.length);
     $("stat-updated").textContent = last ? last.date : "n/a";
     $("stat-version").textContent = last ? last.rubric_version : "n/a";
-    loadUsage();
+    countOnce("rubric-visit", "visits");
   }
 
   // ---- Table of all entries ----------------------------------------------------
@@ -744,6 +734,69 @@
       </tr>`).join("");
   }
 
+  // Residues sort by chain, then by number along the chain.
+  function resCompare(a, b) {
+    const x = splitRes(a);
+    const y = splitRes(b);
+    return x.chain.localeCompare(y.chain, "en", { numeric: true }) ||
+      (parseInt(x.num, 10) - parseInt(y.num, 10)) || x.num.localeCompare(y.num) || x.name.localeCompare(y.name);
+  }
+
+  const byCount = (list) => (list || []).length;
+  const ENTRY_COLUMNS = {
+    pairs: [
+      { key: "tier", label: "Tier", get: (p) => TIER_ORDER[p.tier] ?? 3 },
+      { key: "res1", label: "Residue 1", get: (p) => p.res_id1, cmp: resCompare },
+      { key: "res2", label: "Residue 2", get: (p) => p.res_id2, cmp: resCompare },
+      { key: "class", label: "Class", get: (p) => (p.classification || {}).lw_class },
+      { key: "bases", label: "Bases", get: (p) => p.bp_type },
+      { key: "score", label: "Score", num: true, get: (p) => p.score },
+      { key: "hbonds", label: "H-bonds", num: true, get: (p) => p.num_hbonds },
+      { key: "issues", label: "Issues", get: (p) => byCount(p.issue_details) },
+    ],
+    backbone: [
+      { key: "res", label: "Residue", get: (b) => b.res_id, cmp: resCompare },
+      { key: "tier", label: "Recommendation", get: (b) => BB_ORDER[b.tier] ?? 3 },
+      { key: "suiteness", label: "RUBRIC suiteness", num: true, get: (b) => b.suiteness },
+      { key: "conformer", label: "Target conformer", get: (b) => b.target_conformer },
+      { key: "torsions", label: "Torsions (current → target)", get: (b) => byCount(b.deviations) },
+    ],
+    outliers: [
+      { key: "res", label: "Residue", get: (p) => p.res_id, cmp: resCompare },
+      { key: "delta", label: "δ", num: true, get: (p) => p.delta },
+      { key: "pperp", label: "P-perp", num: true, get: (p) => p.pperp },
+      { key: "by_delta", label: "Pucker from δ", get: (p) => p.pucker_by_delta },
+      { key: "by_pperp", label: "Pucker from P-perp", get: (p) => p.pucker_by_pperp },
+    ],
+  };
+  ENTRY_COLUMNS.unclassified = ENTRY_COLUMNS.outliers.filter((c) => c.key !== "by_delta");
+
+  // Sorts a copy of an entry table's rows by the clicked column; empty values go last.
+  // Ties keep the default order.
+  function sortEntryRows(list, name, spec) {
+    if (!spec) return list;
+    const col = ENTRY_COLUMNS[name].find((c) => c.key === spec.key);
+    return list.slice().sort((a, b) => {
+      const x = col.get(a);
+      const y = col.get(b);
+      const xm = x == null || x === "";
+      const ym = y == null || y === "";
+      if (xm || ym) return xm && ym ? 0 : xm ? 1 : -1;
+      if (col.cmp) return col.cmp(x, y) * spec.dir;
+      if (typeof x === "number") return (x - y) * spec.dir;
+      return String(x).localeCompare(String(y), "en", { numeric: true }) * spec.dir;
+    });
+  }
+
+  function entryHead(name, spec) {
+    return ENTRY_COLUMNS[name].map((c) => {
+      const active = spec && spec.key === c.key;
+      const arrow = active ? (spec.dir === 1 ? "▲" : "▼") : "";
+      return `<th class="sortable${c.num ? " num" : ""}" data-tsort="${name}:${c.key}" scope="col"
+        aria-sort="${active ? (spec.dir === 1 ? "ascending" : "descending") : "none"}" title="Sort by ${esc(c.label)}">${esc(c.label)}<span class="arrow">${arrow}</span></th>`;
+    }).join("");
+  }
+
   function table(head, rows, colspan, emptyText) {
     return `<div class="inner-table"><table class="data"><thead><tr>${head}</tr></thead><tbody>${
       rows || `<tr><td class="empty" colspan="${colspan}">${emptyText}</td></tr>`}</tbody></table></div>`;
@@ -775,6 +828,7 @@
     }
     host.innerHTML = entrySkeleton(id);
     window.scrollTo({ top: 0 });
+    countOnce(`rubric-view-${id}`, "views", id);
 
     let data;
     try {
@@ -1003,7 +1057,7 @@
     const allOutliers = rep.pucker_outliers || [];
     const allUnclassified = rep.pucker_unclassified || [];
 
-    const view = { tab: "pairs", pairMode: allPairs.some(isFlagged) ? "flagged" : "all", limit: ROW_LIMIT };
+    const view = { tab: "pairs", pairMode: allPairs.some(isFlagged) ? "flagged" : "all", limit: ROW_LIMIT, sort: {} };
 
     host.innerHTML = renderEntryHead(row) + renderTiles(row, rep) + renderContext(row) + viewerPanel(rep) + `
       <div class="panel">
@@ -1051,33 +1105,33 @@
           <b>${[...hidden].map(esc).join(", ")}</b>. <button type="button" class="link-btn" data-chains="all">Show all chains</button></p>` : "";
       host.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-selected", t.dataset.tab === view.tab ? "true" : "false"));
       if (view.tab === "pairs") {
-        const list = view.pairMode === "flagged" ? flagged : pairs;
+        const list = sortEntryRows(view.pairMode === "flagged" ? flagged : pairs, "pairs", view.sort.pairs);
         shown.pair = list.slice(0, view.limit);
         body.innerHTML = note + `<div class="tab-tools">
-            <p class="tab-note">Pairs are sorted by tier, then by score. Issues in red are of concern; hover an issue for its severity.</p>
+            <p class="tab-note">Pairs are listed from Priority review to Preferred with the lowest scores first. You can click a column title to sort by it. Issues in red are of concern; hover an issue for its severity.</p>
             <div class="seg" role="group" aria-label="Pairs to show">
               <button type="button" data-mode="flagged" aria-pressed="${view.pairMode === "flagged"}">Flagged (${fmtInt(flagged.length)})</button>
               <button type="button" data-mode="all" aria-pressed="${view.pairMode === "all"}">All pairs (${fmtInt(pairs.length)})</button>
             </div>
           </div>` +
-          table(`<th>Tier</th><th>Residue 1</th><th>Residue 2</th><th>Class</th><th>Bases</th><th class="num">Score</th><th class="num">H-bonds</th><th>Issues</th>`,
+          table(entryHead("pairs", view.sort.pairs),
             pairRows(shown.pair, 0), 8, view.pairMode === "flagged" ? `No flagged pairs ${hidden.size ? "on the visible chains" : "in this entry"}.` : `No base pairs ${hidden.size ? "on the visible chains" : "in this entry"}.`) +
           (list.length > shown.pair.length ? `<div class="more"><button type="button" class="btn" data-more>Show all ${fmtInt(list.length)} rows</button></div>` : "");
       } else if (view.tab === "backbone") {
-        shown.suite = backbone.slice(0, view.limit);
-        body.innerHTML = note + `<div class="tab-tools"><p class="tab-note">Suites that fit their conformer poorly or match none, with RUBRIC's suggested target torsions. Fixable suites come first.</p></div>` +
-          table(`<th>Residue</th><th>Recommendation</th><th class="num">RUBRIC suiteness</th><th>Target conformer</th><th>Torsions (current → target)</th>`,
+        shown.suite = sortEntryRows(backbone, "backbone", view.sort.backbone).slice(0, view.limit);
+        body.innerHTML = note + `<div class="tab-tools"><p class="tab-note">Suites that fit their conformer poorly or match none, with RUBRIC's suggested target torsions. Suites are listed from Fixable to Flag only with the lowest suiteness first. You can click a column title to sort by it.</p></div>` +
+          table(entryHead("backbone", view.sort.backbone),
             backboneRows(shown.suite), 5, `No backbone suites flagged ${hidden.size ? "on the visible chains" : "in this entry"}.`) +
           (backbone.length > shown.suite.length ? `<div class="more"><button type="button" class="btn" data-more>Show all ${fmtInt(backbone.length)} rows</button></div>` : "");
       } else {
         body.innerHTML = note + `<h3 style="margin-top:0">Pucker outliers <span class="muted">(${fmtInt(outliers.length)})</span></h3>
           <p class="tab-note" style="margin-bottom:10px">Riboses whose pucker from the δ torsion and from the P-perpendicular distance disagree.</p>` +
-          table(`<th>Residue</th><th class="num">δ</th><th class="num">P-perp</th><th>Pucker from δ</th><th>Pucker from P-perp</th>`,
-            puckerRows(outliers, false), 5, `No pucker outliers ${hidden.size ? "on the visible chains" : "in this entry"}.`) +
+          table(entryHead("outliers", view.sort.outliers),
+            puckerRows(sortEntryRows(outliers, "outliers", view.sort.outliers), false), 5, `No pucker outliers ${hidden.size ? "on the visible chains" : "in this entry"}.`) +
           `<h3>Unclassified puckers <span class="muted">(${fmtInt(unclassified.length)})</span></h3>
           <p class="tab-note" style="margin-bottom:10px">Riboses for which the δ torsion gives no pucker assignment; the pucker from the P-perpendicular distance is shown.</p>` +
-          table(`<th>Residue</th><th class="num">δ</th><th class="num">P-perp</th><th>Pucker from P-perp</th>`,
-            puckerRows(unclassified, true), 4, `No unclassified puckers ${hidden.size ? "on the visible chains" : "in this entry"}.`);
+          table(entryHead("unclassified", view.sort.unclassified),
+            puckerRows(sortEntryRows(unclassified, "unclassified", view.sort.unclassified), true), 4, `No unclassified puckers ${hidden.size ? "on the visible chains" : "in this entry"}.`);
       }
     };
 
@@ -1120,6 +1174,14 @@
         $("viewer3d").closest(".viewer-panel").scrollIntoView({ behavior: "smooth", block: "nearest" });
         return;
       }
+      const th = e.target.closest("[data-tsort]");
+      if (th) {
+        const [name, key] = th.dataset.tsort.split(":");
+        const cur = view.sort[name];
+        view.sort[name] = { key, dir: cur && cur.key === key ? -cur.dir : 1 };
+        draw();
+        return;
+      }
       const tab = e.target.closest("[data-tab]");
       if (tab) { view.tab = tab.dataset.tab; view.limit = ROW_LIMIT; draw(); return; }
       const mode = e.target.closest("[data-mode]");
@@ -1128,8 +1190,8 @@
       const copy = e.target.closest("[data-copy]");
       if (copy) { copyText(copy.dataset.copy); return; }
       if (e.target.closest("[data-copy-link]")) { copyText(location.href, "Link copied"); return; }
-      if (e.target.closest('a[download][href$=".json.gz"]')) { countDownload(); return; }
-      if (e.target.closest('[data-dl="json"]')) { downloadBlob(data.text, `${id}.json`, "application/json"); countDownload(); }
+      if (e.target.closest('a[download][href$=".json.gz"]')) { countDownload(id); return; }
+      if (e.target.closest('[data-dl="json"]')) { downloadBlob(data.text, `${id}.json`, "application/json"); countDownload(id); }
     };
     redrawTables = draw;
     draw();
