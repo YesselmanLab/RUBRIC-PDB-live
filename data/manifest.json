@@ -77,9 +77,9 @@
    }
   },
   "10JF": {
-   "revision_date": "2026-11-25",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-26",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 6,
@@ -96,9 +96,9 @@
    }
   },
   "10JG": {
-   "revision_date": "2026-11-25",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-26",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 9,
@@ -115,9 +115,9 @@
    }
   },
   "10JH": {
-   "revision_date": "2026-11-25",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-26",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 9,
@@ -134,9 +134,9 @@
    }
   },
   "10JI": {
-   "revision_date": "2026-11-25",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-26",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 10,
@@ -153,9 +153,9 @@
    }
   },
   "10JJ": {
-   "revision_date": "2026-11-25",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-26",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 11,
@@ -172,9 +172,9 @@
    }
   },
   "10JK": {
-   "revision_date": "2026-11-25",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-26",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 12,
@@ -514,9 +514,9 @@
    }
   },
   "10ZP": {
-   "revision_date": "2026-10-28",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 35,
@@ -7753,9 +7753,9 @@
    }
   },
   "1LNT": {
-   "revision_date": "2026-07-22",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 13,
@@ -16093,6 +16093,25 @@
     "n_pucker_outliers": 0
    }
   },
+  "21SJ": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 15,
+    "n_rna_pairs": 15,
+    "n_scored_pairs": 15,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": 95.39,
+    "n_preferred": 6,
+    "n_secondary_review": 8,
+    "n_priority_review": 1,
+    "backbone_suiteness": 0.72,
+    "n_unassigned_suites": 2,
+    "n_pucker_outliers": 0
+   }
+  },
   "21TH": {
    "revision_date": "2026-11-04",
    "rubric_version": "1.0",
@@ -16359,6 +16378,25 @@
     "n_pucker_outliers": 0
    }
   },
+  "22HM": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 15,
+    "n_rna_pairs": 15,
+    "n_scored_pairs": 15,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": 92.47,
+    "n_preferred": 3,
+    "n_secondary_review": 10,
+    "n_priority_review": 2,
+    "backbone_suiteness": 0.79,
+    "n_unassigned_suites": 0,
+    "n_pucker_outliers": 0
+   }
+  },
   "22MT": {
    "revision_date": "2026-10-21",
    "rubric_version": "1.0",
@@ -16474,9 +16512,9 @@
    }
   },
   "22YN": {
-   "revision_date": "2026-11-04",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 2089,
@@ -16493,9 +16531,9 @@
    }
   },
   "22YP": {
-   "revision_date": "2026-11-04",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 2075,
@@ -16512,9 +16550,9 @@
    }
   },
   "23AR": {
-   "revision_date": "2026-11-04",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 2098,
@@ -16531,9 +16569,9 @@
    }
   },
   "23EA": {
-   "revision_date": "2026-11-04",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 2001,
@@ -16550,9 +16588,9 @@
    }
   },
   "23EZ": {
-   "revision_date": "2026-11-04",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 1998,
@@ -16569,9 +16607,9 @@
    }
   },
   "23FS": {
-   "revision_date": "2026-11-25",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-26",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 0,
@@ -17401,6 +17439,44 @@
     "n_priority_review": 0,
     "backbone_suiteness": 0.7,
     "n_unassigned_suites": 0,
+    "n_pucker_outliers": 0
+   }
+  },
+  "28BD": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 15,
+    "n_rna_pairs": 15,
+    "n_scored_pairs": 15,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": 95.96,
+    "n_preferred": 5,
+    "n_secondary_review": 10,
+    "n_priority_review": 0,
+    "backbone_suiteness": 0.72,
+    "n_unassigned_suites": 1,
+    "n_pucker_outliers": 0
+   }
+  },
+  "28BE": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 15,
+    "n_rna_pairs": 15,
+    "n_scored_pairs": 15,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": 96.54,
+    "n_preferred": 4,
+    "n_secondary_review": 11,
+    "n_priority_review": 0,
+    "backbone_suiteness": 0.74,
+    "n_unassigned_suites": 1,
     "n_pucker_outliers": 0
    }
   },
@@ -27912,9 +27988,9 @@
    }
   },
   "2P7E": {
-   "revision_date": "2026-08-12",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 28,
@@ -31636,9 +31712,9 @@
    }
   },
   "30EQ": {
-   "revision_date": "2026-11-25",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-26",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 62,
@@ -31655,9 +31731,9 @@
    }
   },
   "30ER": {
-   "revision_date": "2026-11-25",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-26",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 64,
@@ -45465,6 +45541,25 @@
     "backbone_suiteness": 0.44,
     "n_unassigned_suites": 741,
     "n_pucker_outliers": 5
+   }
+  },
+  "44CN": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 0,
+    "n_rna_pairs": 0,
+    "n_scored_pairs": 0,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": null,
+    "n_preferred": 0,
+    "n_secondary_review": 0,
+    "n_priority_review": 0,
+    "backbone_suiteness": 0.07,
+    "n_unassigned_suites": 2,
+    "n_pucker_outliers": 0
    }
   },
   "45PZ": {
@@ -64164,9 +64259,9 @@
    }
   },
   "5DHC": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 24,
@@ -73797,9 +73892,9 @@
    }
   },
   "5UZ6": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 42,
@@ -154946,9 +155041,9 @@
    }
   },
   "8UKQ": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 22,
@@ -154965,9 +155060,9 @@
    }
   },
   "8UKR": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 22,
@@ -154984,9 +155079,9 @@
    }
   },
   "8UKS": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 22,
@@ -155003,9 +155098,9 @@
    }
   },
   "8UKT": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 22,
@@ -155022,9 +155117,9 @@
    }
   },
   "8UKU": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 23,
@@ -157169,9 +157264,9 @@
    }
   },
   "8VVP": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 2345,
@@ -157188,18 +157283,18 @@
    }
   },
   "8VVQ": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 2378,
     "n_rna_pairs": 2378,
     "n_scored_pairs": 2369,
     "n_ambiguous_pairs": 9,
-    "pairs_score": 97.9,
-    "n_preferred": 1805,
-    "n_secondary_review": 490,
+    "pairs_score": 97.91,
+    "n_preferred": 1807,
+    "n_secondary_review": 488,
     "n_priority_review": 74,
     "backbone_suiteness": 0.52,
     "n_unassigned_suites": 1146,
@@ -157207,9 +157302,9 @@
    }
   },
   "8VVR": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 2298,
@@ -157217,8 +157312,8 @@
     "n_scored_pairs": 2290,
     "n_ambiguous_pairs": 8,
     "pairs_score": 97.06,
-    "n_preferred": 1426,
-    "n_secondary_review": 789,
+    "n_preferred": 1424,
+    "n_secondary_review": 791,
     "n_priority_review": 75,
     "backbone_suiteness": 0.53,
     "n_unassigned_suites": 1089,
@@ -157226,9 +157321,9 @@
    }
   },
   "8VVS": {
-   "revision_date": "2026-07-01",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 2298,
@@ -157240,7 +157335,7 @@
     "n_secondary_review": 784,
     "n_priority_review": 74,
     "backbone_suiteness": 0.53,
-    "n_unassigned_suites": 1083,
+    "n_unassigned_suites": 1081,
     "n_pucker_outliers": 0
    }
   },
@@ -175295,9 +175390,9 @@
    }
   },
   "9JA7": {
-   "revision_date": "2026-08-12",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 16,
@@ -175314,9 +175409,9 @@
    }
   },
   "9JA9": {
-   "revision_date": "2026-08-12",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 16,
@@ -183123,9 +183218,9 @@
    }
   },
   "9O9L": {
-   "revision_date": "2026-05-20",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 0,
@@ -187929,6 +188024,63 @@
     "n_pucker_outliers": 0
    }
   },
+  "9RA6": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 1096,
+    "n_rna_pairs": 1096,
+    "n_scored_pairs": 1092,
+    "n_ambiguous_pairs": 4,
+    "pairs_score": 98.98,
+    "n_preferred": 936,
+    "n_secondary_review": 142,
+    "n_priority_review": 14,
+    "backbone_suiteness": 0.57,
+    "n_unassigned_suites": 308,
+    "n_pucker_outliers": 0
+   }
+  },
+  "9RA8": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 1163,
+    "n_rna_pairs": 1163,
+    "n_scored_pairs": 1157,
+    "n_ambiguous_pairs": 6,
+    "pairs_score": 98.8,
+    "n_preferred": 985,
+    "n_secondary_review": 151,
+    "n_priority_review": 21,
+    "backbone_suiteness": 0.55,
+    "n_unassigned_suites": 323,
+    "n_pucker_outliers": 0
+   }
+  },
+  "9RA9": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 1065,
+    "n_rna_pairs": 1065,
+    "n_scored_pairs": 1063,
+    "n_ambiguous_pairs": 2,
+    "pairs_score": 98.79,
+    "n_preferred": 900,
+    "n_secondary_review": 145,
+    "n_priority_review": 18,
+    "backbone_suiteness": 0.51,
+    "n_unassigned_suites": 356,
+    "n_pucker_outliers": 0
+   }
+  },
   "9RAF": {
    "revision_date": "2026-03-25",
    "rubric_version": "1.0",
@@ -188272,9 +188424,9 @@
    }
   },
   "9RU6": {
-   "revision_date": "2026-10-28",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 1073,
@@ -190419,9 +190571,9 @@
    }
   },
   "9SL3": {
-   "revision_date": "2026-10-28",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 1052,
@@ -191786,6 +191938,25 @@
     "n_pucker_outliers": 0
    }
   },
+  "9T2U": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 26,
+    "n_rna_pairs": 26,
+    "n_scored_pairs": 26,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": 92.05,
+    "n_preferred": 6,
+    "n_secondary_review": 17,
+    "n_priority_review": 3,
+    "backbone_suiteness": 0.34,
+    "n_unassigned_suites": 27,
+    "n_pucker_outliers": 0
+   }
+  },
   "9T3B": {
    "revision_date": "2026-10-21",
    "rubric_version": "1.0",
@@ -193079,9 +193250,9 @@
    }
   },
   "9TRS": {
-   "revision_date": "2026-11-04",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 700,
@@ -193098,9 +193269,9 @@
    }
   },
   "9TRT": {
-   "revision_date": "2026-11-04",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 717,
@@ -193117,9 +193288,9 @@
    }
   },
   "9TRV": {
-   "revision_date": "2026-11-04",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 699,
@@ -193136,9 +193307,9 @@
    }
   },
   "9TS7": {
-   "revision_date": "2026-11-04",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 1929,
@@ -193364,9 +193535,9 @@
    }
   },
   "9TZV": {
-   "revision_date": "2026-11-18",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 1353,
@@ -194712,6 +194883,82 @@
     "n_pucker_outliers": 0
    }
   },
+  "9V8B": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 8,
+    "n_rna_pairs": 8,
+    "n_scored_pairs": 8,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": 93.22,
+    "n_preferred": 1,
+    "n_secondary_review": 7,
+    "n_priority_review": 0,
+    "backbone_suiteness": 0.2,
+    "n_unassigned_suites": 10,
+    "n_pucker_outliers": 0
+   }
+  },
+  "9V8J": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 8,
+    "n_rna_pairs": 8,
+    "n_scored_pairs": 8,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": 92.93,
+    "n_preferred": 3,
+    "n_secondary_review": 4,
+    "n_priority_review": 1,
+    "backbone_suiteness": 0.31,
+    "n_unassigned_suites": 10,
+    "n_pucker_outliers": 0
+   }
+  },
+  "9V8K": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 7,
+    "n_rna_pairs": 7,
+    "n_scored_pairs": 7,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": 91.73,
+    "n_preferred": 3,
+    "n_secondary_review": 3,
+    "n_priority_review": 1,
+    "backbone_suiteness": 0.2,
+    "n_unassigned_suites": 16,
+    "n_pucker_outliers": 1
+   }
+  },
+  "9V8O": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 15,
+    "n_rna_pairs": 15,
+    "n_scored_pairs": 15,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": 91.65,
+    "n_preferred": 3,
+    "n_secondary_review": 10,
+    "n_priority_review": 2,
+    "backbone_suiteness": 0.22,
+    "n_unassigned_suites": 24,
+    "n_pucker_outliers": 0
+   }
+  },
   "9V93": {
    "revision_date": "2026-06-10",
    "rubric_version": "1.0",
@@ -196005,9 +196252,9 @@
    }
   },
   "9WA3": {
-   "revision_date": "2026-11-18",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 0,
@@ -196024,9 +196271,9 @@
    }
   },
   "9WA4": {
-   "revision_date": "2026-11-18",
+   "revision_date": "2026-12-02",
    "rubric_version": "1.0",
-   "scored_on": "2026-11-18",
+   "scored_on": "2026-12-04",
    "status": "scored",
    "results": {
     "n_pairs": 0,
@@ -197825,6 +198072,82 @@
     "n_priority_review": 25,
     "backbone_suiteness": 0.61,
     "n_unassigned_suites": 579,
+    "n_pucker_outliers": 0
+   }
+  },
+  "9XXF": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 0,
+    "n_rna_pairs": 0,
+    "n_scored_pairs": 0,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": null,
+    "n_preferred": 0,
+    "n_secondary_review": 0,
+    "n_priority_review": 0,
+    "backbone_suiteness": 0.33,
+    "n_unassigned_suites": 4,
+    "n_pucker_outliers": 0
+   }
+  },
+  "9XXG": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 0,
+    "n_rna_pairs": 0,
+    "n_scored_pairs": 0,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": null,
+    "n_preferred": 0,
+    "n_secondary_review": 0,
+    "n_priority_review": 0,
+    "backbone_suiteness": 0.28,
+    "n_unassigned_suites": 4,
+    "n_pucker_outliers": 0
+   }
+  },
+  "9XXH": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 0,
+    "n_rna_pairs": 0,
+    "n_scored_pairs": 0,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": null,
+    "n_preferred": 0,
+    "n_secondary_review": 0,
+    "n_priority_review": 0,
+    "backbone_suiteness": 0.11,
+    "n_unassigned_suites": 8,
+    "n_pucker_outliers": 0
+   }
+  },
+  "9XXI": {
+   "revision_date": "2026-12-02",
+   "rubric_version": "1.0",
+   "scored_on": "2026-12-04",
+   "status": "scored",
+   "results": {
+    "n_pairs": 0,
+    "n_rna_pairs": 0,
+    "n_scored_pairs": 0,
+    "n_ambiguous_pairs": 0,
+    "pairs_score": null,
+    "n_preferred": 0,
+    "n_secondary_review": 0,
+    "n_priority_review": 0,
+    "backbone_suiteness": 0.36,
+    "n_unassigned_suites": 2,
     "n_pucker_outliers": 0
    }
   },
@@ -202276,5 +202599,5 @@
   }
  },
  "rubric_version": "1.0",
- "updated_on": "2026-11-26"
+ "updated_on": "2026-12-04"
 }
