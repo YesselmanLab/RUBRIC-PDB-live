@@ -845,9 +845,11 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 21EA,Cryo-EM structure of AtCas9-sgRNA-underwound DNA (TATA PAM) ternary complex,ELECTRON MICROSCOPY,2.65,2026-07-01,2026-07-22,1,117,69,34,34,0,97.85,28,4,2,0.56,15,0,1.0,2026-11-18
 21ET,1'-sugar-tethered cholesterol-modified siRNA,X-RAY DIFFRACTION,2.8,2026-07-15,2026-08-12,6,78,24,24,24,0,98.52,17,7,0,0.71,0,0,1.0,2026-11-18
 21HP,"Crystal structure of human ALKBH5 in complex with 2OG and N6,N6-dimethyladenosine-containing ssRNA",X-RAY DIFFRACTION,2.1,2026-12-16,2026-12-16,5,40,0,0,0,0,,0,0,0,0.12,13,0,1.0,2026-12-17
-21JC,Filament-like structure of HMA-ssDNA/ssRNA,ELECTRON MICROSCOPY,3.4,2026-11-25,2026-11-25,1,24,0,0,0,0,,0,0,0,0.24,11,0,1.0,2026-11-26
+21JC,Filament-like structure of HMA-ssDNA/ssRNA,ELECTRON MICROSCOPY,3.54,2026-11-25,2026-12-23,1,24,0,0,0,0,,0,0,0,0.24,11,0,1.0,2026-12-24
 21KL,Cryo-EM structure of TasH-pre-tigRNA-dsDNA complex,ELECTRON MICROSCOPY,3.19,2026-03-11,2026-04-22,1,37,33,3,3,0,93.05,1,2,0,0.46,8,0,1.0,2026-11-18
+21KM,Crystal structure of human ALKBH5 in complex with succinate and m6A-containing ssRNA,X-RAY DIFFRACTION,2.26,2026-12-23,2026-12-23,3,24,0,0,0,0,,0,0,0,0.22,1,0,1.0,2026-12-24
 21LD,Crystal structure of the ester-hydrolyzing ribozyme (EHR),X-RAY DIFFRACTION,2.69,2026-11-04,2026-12-16,3,62,24,24,24,0,98.48,19,4,1,0.57,8,0,1.0,2026-12-17
+21NN,Cryo-EM structure of the AMP-bound ARC-70S ribosome complex from Methanolobus,ELECTRON MICROSCOPY,2.6,2026-12-23,2026-12-23,3,4510,2047,2047,2039,8,98.83,1669,346,24,0.55,795,0,1.0,2026-12-24
 21SJ,Structure of MDA5-dsRNA in complex with NP6 scFv antibody,ELECTRON MICROSCOPY,2.5,2026-12-02,2026-12-02,2,30,15,15,15,0,95.39,6,8,1,0.72,2,0,1.0,2026-12-04
 21TH,Enterovirus 71 Polymerase (S417G mutant) Elongation Complex with Remdesivir Nucleotides at Product Strand Positions -2 and -4 (C1S1 form),X-RAY DIFFRACTION,2.23,2026-10-07,2026-11-04,2,49,8,8,8,0,96.42,5,3,0,0.67,1,0,1.0,2026-11-18
 21TI,Enterovirus 71 Polymerase (S417G mutant) Elongation Complex with Remdesivir Nucleotides at Product Strand Positions -3 and -5 (C2S4 form),X-RAY DIFFRACTION,2.22,2026-10-07,2026-11-04,2,51,7,7,7,0,98.6,3,4,0,0.75,0,0,1.0,2026-11-18
@@ -870,12 +872,12 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 22MZ,"Crystal structure of a variant c-di-GMP-II Riboswitch c-di-GMP-II-Bh bound with 3',3'-cGAMP",X-RAY DIFFRACTION,1.7,2026-10-21,2026-10-21,1,76,35,35,34,1,99.06,30,3,1,0.62,10,1,1.0,2026-11-18
 22TR,Cryo-EM structure of Crimean-Congo hemorrhagic fever virus RNA polymerase in complex with 5' vRNA promotor,ELECTRON MICROSCOPY,2.75,2026-08-19,2026-09-16,1,15,1,1,1,0,61.44,0,0,1,0.37,4,0,1.0,2026-11-18
 22TU,Human 80S ribosome in complex with DHX29,ELECTRON MICROSCOPY,3.0,2026-04-01,2026-05-20,6,7367,2326,2326,2319,7,98.22,1772,492,55,0.51,1190,0,1.0,2026-11-18
-22YN,Rotated 80S with A/A'-P/E tRNA,ELECTRON MICROSCOPY,2.9,2026-11-04,2026-12-02,7,5639,2089,2089,2081,8,97.22,1490,504,87,0.40,1572,0,1.0,2026-12-04
-22YP,Rotated 80S with A/A-P/E tRNA,ELECTRON MICROSCOPY,2.93,2026-11-04,2026-12-02,7,5639,2075,2075,2068,7,97.08,1420,563,85,0.39,1639,0,1.0,2026-12-04
-23AR,Rotated 80S with A/P-P/E tRNA,ELECTRON MICROSCOPY,2.75,2026-11-04,2026-12-02,7,5639,2098,2098,2088,10,97.79,1539,486,63,0.42,1570,0,1.0,2026-12-04
-23EA,Non-rotated 80S with eRF1(AAQ) and P/P tRNA,ELECTRON MICROSCOPY,2.59,2026-11-04,2026-12-02,6,5562,2001,2001,1992,9,98.14,1618,310,64,0.39,1612,0,1.0,2026-12-04
+22YN,Rotated 80S with A/A'-P/E tRNA,ELECTRON MICROSCOPY,2.9,2026-11-04,2026-12-23,7,5639,2089,2089,2081,8,97.22,1490,504,87,0.40,1572,0,1.0,2026-12-24
+22YP,Rotated 80S with A/A-P/E tRNA,ELECTRON MICROSCOPY,2.93,2026-11-04,2026-12-23,7,5639,2075,2075,2068,7,97.08,1420,563,85,0.39,1639,0,1.0,2026-12-24
+23AR,Rotated 80S with A/P-P/E tRNA,ELECTRON MICROSCOPY,2.75,2026-11-04,2026-12-23,7,5639,2098,2098,2088,10,97.79,1539,486,63,0.42,1570,0,1.0,2026-12-24
+23EA,Non-rotated 80S with eRF1(AAQ) and P/P tRNA,ELECTRON MICROSCOPY,2.59,2026-11-04,2026-12-23,6,5562,2001,2001,1992,9,98.14,1618,310,64,0.39,1612,0,1.0,2026-12-24
 23EP,The cryo-EM structure of RNA polymerase holoenzyme with ECF sigma factor HetZ,ELECTRON MICROSCOPY,2.88,2026-12-16,2026-12-16,1,5,45,0,0,0,,0,0,0,0.65,0,0,1.0,2026-12-17
-23EZ,semi-rotated 80S with A/A-P/P tRNA,ELECTRON MICROSCOPY,3.35,2026-11-04,2026-12-02,7,5634,1998,1998,1990,8,95.8,1160,697,133,0.38,1734,1,1.0,2026-12-04
+23EZ,semi-rotated 80S with A/A-P/P tRNA,ELECTRON MICROSCOPY,3.35,2026-11-04,2026-12-23,7,5634,1998,1998,1990,8,95.8,1160,697,133,0.38,1734,1,1.0,2026-12-24
 23FS,Structure for Cascade-Acr1 complex,ELECTRON MICROSCOPY,3.6,2026-11-25,2026-12-02,1,40,0,0,0,0,,0,0,0,0.13,22,0,1.0,2026-12-04
 23JY,pre-miR-6074 internal loop,X-RAY DIFFRACTION,2.8,2026-05-06,2026-06-24,2,44,20,20,20,0,97.79,11,9,0,0.55,5,0,1.0,2026-11-18
 23JZ,pre-miR-6074 internal loop in complex with amiloride (Form 1),X-RAY DIFFRACTION,2.9,2026-05-06,2026-06-24,1,35,14,14,14,0,99.74,12,2,0,0.54,6,0,1.0,2026-11-18
@@ -918,6 +920,19 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 26JZ,Cryo-EM structure of Crimean-Congo hemorrhagic fever virus RNA polymerase in complex with 5'/3' vRNA dual-promotor,ELECTRON MICROSCOPY,2.65,2026-08-19,2026-09-16,2,41,1,1,1,0,97.19,0,1,0,0.16,11,0,1.0,2026-11-18
 26KA,Cryo-EM structure of Crimean-Congo hemorrhagic fever virus RNA polymerase in complex with the 5' vRNA promotor from the 5'/3' vRNA dual-promoter dataset,ELECTRON MICROSCOPY,3.03,2026-08-19,2026-09-16,1,15,1,1,1,0,100.0,1,0,0,0.30,5,0,1.0,2026-11-18
 26VV,"Gdi-1 FL Branched product(K,Mg)",ELECTRON MICROSCOPY,2.86,2026-11-25,2026-11-25,1,935,342,342,338,4,97.88,250,79,9,0.48,173,0,1.0,2026-11-26
+27OQ,Cryo-EM structure of the Cas9d.MG34-1-sgRNA-target DNA complex in the early R-loop state,ELECTRON MICROSCOPY,2.79,2026-12-23,2026-12-23,1,137,77,57,56,1,97.43,29,25,2,0.61,19,1,1.0,2026-12-24
+27OS,Cryo-EM structure of the Cas9d.MG34-1-sgRNA-target DNA complex in the middle R-loop state-I,ELECTRON MICROSCOPY,2.93,2026-12-23,2026-12-23,1,140,81,58,57,1,96.61,26,28,3,0.56,25,1,1.0,2026-12-24
+27OT,Cryo-EM structure of the Cas9d.MG34-1-sgRNA-target DNA complex in the middle R-loop state-II,ELECTRON MICROSCOPY,2.87,2026-12-23,2026-12-23,1,147,87,58,58,0,97.48,30,26,2,0.62,17,0,1.0,2026-12-24
+27OV,Cryo-EM structure of the Cas9d.MG34-1-sgRNA-target DNA complex in the middle R-loop state-III,ELECTRON MICROSCOPY,2.78,2026-12-23,2026-12-23,1,147,88,59,59,0,96.8,36,20,3,0.58,18,0,1.0,2026-12-24
+27PJ,Cryo-EM structure of the CjCas9-sgRNA-target DNA complex in the early R-loop state,ELECTRON MICROSCOPY,2.94,2026-12-23,2026-12-23,1,95,54,34,34,0,99.34,31,3,0,0.60,9,0,1.0,2026-12-24
+27PK,Cryo-EM structure of the CjCas9-sgRNA-target DNA complex in the middle R-loop state,ELECTRON MICROSCOPY,2.71,2026-12-23,2026-12-23,1,95,60,33,33,0,98.54,29,3,1,0.53,7,0,1.0,2026-12-24
+27PM,Cryo-EM structure of the CjCas91-sgRNA-target DNA complex in the late R-loop state-II,ELECTRON MICROSCOPY,2.61,2026-12-23,2026-12-23,1,95,76,34,33,1,98.89,29,3,1,0.49,7,0,1.0,2026-12-24
+27PP,Cryo-EM structure of the IscB.m13-omega RNA-target DNA complex in the pre-R-loop state,ELECTRON MICROSCOPY,2.8,2026-12-23,2026-12-23,1,233,88,76,76,0,96.89,51,20,5,0.56,35,2,1.0,2026-12-24
+27PR,Cryo-EM structure of the IscB.m13-omega RNA-target DNA complex in the late R-loop state,ELECTRON MICROSCOPY,2.99,2026-12-23,2026-12-23,1,233,96,71,71,0,96.86,51,17,3,0.54,34,0,1.0,2026-12-24
+27PU,Cryo-EM structure of the PsCas9-sgRNA-target DNA complex in the early R-loop state,ELECTRON MICROSCOPY,3.29,2026-12-23,2026-12-23,1,131,58,38,38,0,99.7,30,8,0,0.56,15,0,1.0,2026-12-24
+27PV,Cryo-EM structure of the PsCas9-sgRNA-target DNA complex in the middle R-loop state,ELECTRON MICROSCOPY,3.12,2026-12-23,2026-12-23,1,131,63,38,38,0,98.13,23,15,0,0.49,19,0,1.0,2026-12-24
+27PW,Cryo-EM structure of the PsCas9-sgRNA-target DNA complex in the late R-loop state-I,ELECTRON MICROSCOPY,3.04,2026-12-23,2026-12-23,1,131,63,38,38,0,98.13,23,15,0,0.49,19,0,1.0,2026-12-24
+27PX,Cryo-EM structure of the PsCas9-sgRNA-target DNA complex in the late R-loop state-II,ELECTRON MICROSCOPY,2.69,2026-12-23,2026-12-23,1,131,80,38,38,0,99.04,30,8,0,0.60,15,0,1.0,2026-12-24
 280D,THE STRUCTURE OF AN RNA DODECAMER SHOWS HOW TANDEM U-U BASE PAIRS INCREASE THE RANGE OF STABLE RNA STRUCTURES AND THE DIVERSITY OF RECOGNITION SITES,X-RAY DIFFRACTION,2.4,1996-09-30,2024-04-03,4,48,24,24,24,0,99.69,20,4,0,0.69,2,0,1.0,2026-11-18
 283D,A CURVED RNA HELIX INCORPORATING AN INTERNAL LOOP WITH G-A AND A-A NON-WATSON-CRICK BASE PAIRING,X-RAY DIFFRACTION,2.3,1996-09-30,2024-04-03,1,12,0,0,0,0,,0,0,0,0.70,0,0,1.0,2026-11-18
 28BD,Structure of MDA5-dsRNA in complex with NP8 scFv antibody,ELECTRON MICROSCOPY,2.47,2026-12-02,2026-12-02,2,30,15,15,15,0,95.96,5,10,0,0.72,1,0,1.0,2026-12-04
@@ -1679,13 +1694,20 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 30GB,Cryo-EM structure of the PseCascade-TniQ-TnsC complex bound to PseTnsB-hook motifs,ELECTRON MICROSCOPY,2.9,2026-06-17,2026-12-09,1,93,65,6,6,0,99.04,5,1,0,0.22,26,0,1.0,2026-12-10
 30GT,Cryo-EM structure of the PseCascade-TniQ-TnsC complex,ELECTRON MICROSCOPY,3.3,2026-06-17,2026-12-09,1,93,60,6,6,0,98.53,5,1,0,0.23,26,0,1.0,2026-12-10
 30HI,"Ternary complex of translating ribosome, NAC and NatB",ELECTRON MICROSCOPY,3.2,2026-10-07,2026-10-07,6,7296,2306,2306,2304,2,95.91,1350,807,147,0.58,883,0,1.0,2026-11-18
-30QM,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco1 subtype",ELECTRON MICROSCOPY,3.2,2026-10-07,2026-11-25,1,126,37,37,37,0,96.75,30,5,2,0.31,39,2,1.0,2026-11-26
-30QU,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco3 subtype.",ELECTRON MICROSCOPY,3.5,2026-10-07,2026-11-25,1,137,34,34,34,0,99.19,24,10,0,0.49,28,0,1.0,2026-11-26
-30QX,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco3 subtype with dNTPs",ELECTRON MICROSCOPY,3.3,2026-10-07,2026-11-25,1,137,34,34,34,0,99.61,30,4,0,0.48,29,0,1.0,2026-11-26
+30QM,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco1 subtype",ELECTRON MICROSCOPY,3.2,2026-10-07,2026-12-23,1,126,37,37,37,0,96.75,30,5,2,0.31,39,2,1.0,2026-12-24
+30QU,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco3 subtype.",ELECTRON MICROSCOPY,3.5,2026-10-07,2026-12-23,1,137,34,34,34,0,99.19,24,10,0,0.49,28,0,1.0,2026-12-24
+30QX,"Cryo-EM structure of the E. coli DRT10 RT-ncRNA complex, Eco3 subtype with dNTPs",ELECTRON MICROSCOPY,3.3,2026-10-07,2026-12-23,1,137,34,34,34,0,99.61,30,4,0,0.48,29,0,1.0,2026-12-24
 30QZ,E. coli 50S ribosome with peptidyl-tRNA and Hsp15,ELECTRON MICROSCOPY,2.23,2026-05-27,2026-06-24,3,3101,1370,1370,1367,3,98.76,1096,250,21,0.54,368,2,1.0,2026-11-18
 30RA,"E. coli 70S ribosome with peptidyl-tRNA, mRNA and Hsp15",ELECTRON MICROSCOPY,2.78,2026-05-27,2026-06-24,5,4646,2083,2083,2080,3,98.26,1511,536,33,0.48,753,7,1.0,2026-11-18
 30RB,E. coli 70S ribosome with peptidyl-tRNA and Hsp15,ELECTRON MICROSCOPY,2.92,2026-05-27,2026-06-24,4,4643,2042,2042,2038,4,96.71,1224,720,94,0.44,818,6,1.0,2026-11-18
 30SC,Hairpin Inosine GCAA tetraloop,SOLUTION NMR,,2026-07-22,2026-08-05,1,15,5,5,5,0,93.99,4,0,1,0.58,3,0,1.0,2026-11-18
+30SL,Yeast RNA polymerase III arrested complex with ordered C11Ct,ELECTRON MICROSCOPY,2.5,2026-12-23,2026-12-23,1,15,25,0,0,0,,0,0,0,0.38,3,0,1.0,2026-12-24
+30UD,Yeast RNA Polymerase III at high resolution,ELECTRON MICROSCOPY,2.0,2026-12-23,2026-12-23,1,10,23,0,0,0,,0,0,0,0.45,1,0,1.0,2026-12-24
+30UO,Yeast RNA polymerase III elongation complex in the post-translocated state,ELECTRON MICROSCOPY,2.4,2026-12-23,2026-12-23,1,10,24,0,0,0,,0,0,0,0.19,3,0,1.0,2026-12-24
+30WD,Yeast RNA polymerase III arrested complex (backtracked),ELECTRON MICROSCOPY,2.4,2026-12-23,2026-12-23,1,10,27,0,0,0,,0,0,0,0.19,5,0,1.0,2026-12-24
+30WE,Yeast RNA polymerase III post-cleavage reactivated complex,ELECTRON MICROSCOPY,2.4,2026-12-23,2026-12-23,1,10,24,0,0,0,,0,0,0,0.28,3,0,1.0,2026-12-24
+30YC,Yeast RNA polymerase III arrested complex with ordered C11Ct (slow cleavage RNA),ELECTRON MICROSCOPY,2.5,2026-12-23,2026-12-23,1,15,22,0,0,0,,0,0,0,0.07,8,0,1.0,2026-12-24
+30YD,Yeast RNA polymerase III pre-cleavage reactivation complex,ELECTRON MICROSCOPY,2.5,2026-12-23,2026-12-23,1,15,23,0,0,0,,0,0,0,0.10,7,0,1.0,2026-12-24
 310D,Crystal structure of 2'-O-Me(CGCGCG)2: an RNA duplex at 1.3 A resolution. Hydration pattern of 2'-O-methylated RNA,X-RAY DIFFRACTION,1.3,1997-06-24,2024-04-03,2,12,6,6,6,0,100.0,6,0,0,0.61,0,0,1.0,2026-11-18
 31FX,"Mouse 80S ribosome, sgRNA control",ELECTRON MICROSCOPY,2.54,2026-09-23,2026-09-23,4,6879,2035,2035,2030,5,95.69,1373,486,171,0.52,1036,1,1.0,2026-11-18
 31FY,"Mouse 80S ribosome, Gm10076 KO",ELECTRON MICROSCOPY,2.57,2026-09-23,2026-09-23,4,6879,2035,2035,2029,6,95.68,1367,493,169,0.52,1034,1,1.0,2026-11-18
@@ -1700,13 +1722,14 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 31KY,70S ribosome from the E. coli ybeY deletion mutant,ELECTRON MICROSCOPY,2.65,2026-12-16,2026-12-16,2,1662,1800,667,1796,4,97.67,1250,509,37,0.50,607,0,1.0,2026-12-17
 31LE,HRV E1007A mutant,ELECTRON MICROSCOPY,2.64,2026-09-09,2026-09-23,1,14,0,0,0,0,,0,0,0,0.16,7,0,1.0,2026-11-18
 31LF,HRV virion E2250A mutant,ELECTRON MICROSCOPY,2.71,2026-09-09,2026-09-23,1,14,0,0,0,0,,0,0,0,0.16,7,0,1.0,2026-11-18
-31TU,"Synechocystis sp. PCC 6803 ribosome in translating state with with A-, P- and E-site tRNAs",ELECTRON MICROSCOPY,2.53,2026-12-16,2026-12-16,7,4740,2123,2123,2120,3,96.39,1262,741,117,0.51,723,0,1.0,2026-12-17
-31TV,Synechocystis sp. PCC 6803 70S ribosome in translating state bound to EF-Tu,ELECTRON MICROSCOPY,2.61,2026-12-16,2026-12-16,7,4740,2111,2111,2104,7,96.77,1255,748,101,0.47,773,0,1.0,2026-12-17
-31TW,Synechocystis sp. PCC 6803 70S ribosome in non-translating state bound to EF-Tu,ELECTRON MICROSCOPY,2.13,2026-12-16,2026-12-16,5,4646,2108,2108,2103,5,98.03,1564,475,64,0.54,643,0,1.0,2026-12-17
-31TX,Synechocystis sp. PCC 6803 70S ribosome in non-translating state bound to Balon,ELECTRON MICROSCOPY,2.48,2026-12-16,2026-12-16,4,4570,2055,2055,2050,5,96.8,1237,736,77,0.53,635,0,1.0,2026-12-17
-31VK,Chloroplast 70S ribosome (Sinapis alba),ELECTRON MICROSCOPY,1.76,2026-12-16,2026-12-16,5,4601,2069,2069,2062,7,98.23,1581,427,54,0.56,547,0,1.0,2026-12-17
-31VL,"Sinapis alba chloroplast 70S ribosome in translating state bound to A-, P- and E-site tRNAs",ELECTRON MICROSCOPY,2.74,2026-12-16,2026-12-16,8,4771,2118,2118,2111,7,97.39,1354,692,65,0.51,727,0,1.0,2026-12-17
-32FH,Synechocystis sp. PCC 6803 70S ribosome,ELECTRON MICROSCOPY,2.03,2026-12-16,2026-12-16,4,4570,2076,2076,2072,4,98.58,1632,405,35,0.57,593,0,1.0,2026-12-17
+31TU,"Synechocystis sp. PCC 6803 ribosome in translating state with with A-, P- and E-site tRNAs",ELECTRON MICROSCOPY,2.53,2026-12-16,2026-12-23,7,4740,2123,2123,2120,3,96.39,1262,741,117,0.51,723,0,1.0,2026-12-24
+31TV,Synechocystis sp. PCC 6803 70S ribosome in translating state bound to EF-Tu,ELECTRON MICROSCOPY,2.61,2026-12-16,2026-12-23,7,4740,2111,2111,2104,7,96.77,1255,748,101,0.47,773,0,1.0,2026-12-24
+31TW,Synechocystis sp. PCC 6803 70S ribosome in non-translating state bound to EF-Tu,ELECTRON MICROSCOPY,2.13,2026-12-16,2026-12-23,5,4646,2108,2108,2103,5,98.03,1564,475,64,0.54,643,0,1.0,2026-12-24
+31TX,Synechocystis sp. PCC 6803 70S ribosome in non-translating state bound to Balon,ELECTRON MICROSCOPY,2.48,2026-12-16,2026-12-23,4,4570,2055,2055,2050,5,96.8,1237,736,77,0.53,635,0,1.0,2026-12-24
+31VK,Chloroplast 70S ribosome (Sinapis alba),ELECTRON MICROSCOPY,1.76,2026-12-16,2026-12-23,5,4601,2069,2069,2062,7,98.23,1581,427,54,0.56,547,0,1.0,2026-12-24
+31VL,"Sinapis alba chloroplast 70S ribosome in translating state bound to A-, P- and E-site tRNAs",ELECTRON MICROSCOPY,2.74,2026-12-16,2026-12-23,8,4771,2118,2118,2111,7,97.39,1354,692,65,0.51,727,0,1.0,2026-12-24
+31VN,Sinapis alba chloroplast 70S ribosome in non-translating state bound to PSRP1 and RRF,ELECTRON MICROSCOPY,2.86,2026-12-23,2026-12-23,5,4601,2020,2020,2011,9,96.58,1149,777,85,0.52,629,0,1.0,2026-12-24
+32FH,Synechocystis sp. PCC 6803 70S ribosome,ELECTRON MICROSCOPY,2.03,2026-12-16,2026-12-23,4,4570,2076,2076,2072,4,98.58,1632,405,35,0.57,593,0,1.0,2026-12-24
 32NJ,Cryo-EM structure of SKM-M.smegmatis 70S ribosomal complex,ELECTRON MICROSCOPY,3.0,2026-08-05,2026-08-05,1,1528,629,629,626,3,98.41,443,175,8,0.46,253,2,1.0,2026-11-18
 32PB,Structural characterization of hibernating ribosomes in the Gram-negative pathogen Pseudomonas aeruginosa without bS21,ELECTRON MICROSCOPY,2.8,2026-11-18,2026-11-18,4,4562,2082,2082,2075,7,98.96,1771,275,29,0.50,898,1,1.0,2026-11-18
 32PC,Structural characterization of hibernating ribosomes in the Gram-negative pathogen Klebsiella quasipneumoniae with no E-site tRNA and no bS21,ELECTRON MICROSCOPY,2.5,2026-11-18,2026-11-18,4,4604,2118,2118,2114,4,99.04,1831,256,27,0.55,681,1,1.0,2026-11-18
@@ -1720,8 +1743,24 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 32ZR,B. subtilis RNA Polymerase delta omega variant with SigA,ELECTRON MICROSCOPY,2.8,2026-10-28,2026-12-16,1,5,51,0,0,0,,0,0,0,0.80,0,0,1.0,2026-12-17
 32ZS,B. subtilis RNA Polymerase with SigA,ELECTRON MICROSCOPY,3.1,2026-10-28,2026-12-16,1,5,41,0,0,0,,0,0,0,0.79,0,0,1.0,2026-12-17
 333D,THE CRYSTAL STRUCTURE OF AN RNA OLIGOMER INCORPORATING TANDEM ADENOSINE-INOSINE MISMATCHES,X-RAY DIFFRACTION,2.52,1997-10-16,2024-04-03,1,8,0,0,0,0,,0,0,0,0.45,0,0,1.0,2026-11-18
+33FG,TiLV replication complex bound to tilapia ANP32A: Local refinement around the replicase minus 627(R),ELECTRON MICROSCOPY,3.1,2026-12-23,2026-12-23,1,8,1,1,1,0,96.82,0,1,0,0.38,3,0,1.0,2026-12-24
+33FJ,TiLV replication complex bound to human ANP32A: Local refinement around the replicase minus 627(R),ELECTRON MICROSCOPY,3.18,2026-12-23,2026-12-23,1,8,2,2,2,0,86.17,0,1,1,0.43,2,0,1.0,2026-12-24
+33FL,vRNA-bound TiLV replication complex bound to tilapia ANP32A: Local refinement around the encapsidase-tiANP32A plus 627(R) in initiation state (mode A),ELECTRON MICROSCOPY,2.45,2026-12-23,2026-12-23,2,80,8,8,8,0,95.97,5,2,1,0.51,7,0,1.0,2026-12-24
+33FM,vRNA-bound TiLV replication complex bound to tilapia ANP32A: Local refinement around the encapsidase-tiANP32A plus 627(R) with 5' hook bound,ELECTRON MICROSCOPY,2.84,2026-12-23,2026-12-23,1,40,1,1,1,0,86.09,0,1,0,0.34,2,0,1.0,2026-12-24
+33FN,vRNA-bound TiLV replication complex bound to tilapia ANP32A: Local refinement around the replicase minus 627(R) in initiation state (mode A),ELECTRON MICROSCOPY,2.83,2026-12-23,2026-12-23,2,80,6,6,6,0,87.08,3,1,2,0.55,6,0,1.0,2026-12-24
+33FO,vRNA-bound TiLV replication complex bound to tilapia ANP32A: Local refinement around the replicase minus 627(R) in mode B with closed core,ELECTRON MICROSCOPY,2.51,2026-12-23,2026-12-23,2,80,2,2,2,0,97.96,0,2,0,0.41,4,0,1.0,2026-12-24
+33FP,vRNA-bound TiLV replication complex bound to tilapia ANP32A: Local refinement around the replicase minus 627(R) in mode B with open core,ELECTRON MICROSCOPY,2.71,2026-12-23,2026-12-23,2,80,6,6,6,0,98.37,3,3,0,0.45,6,0,1.0,2026-12-24
+33FS,vRNA-bound TiLV replication complex bound to tilapia ANP32A: Consensus refinement with the replicase in initiation mode A,ELECTRON MICROSCOPY,3.09,2026-12-23,2026-12-23,4,160,12,12,12,0,89.35,6,3,3,0.49,12,0,1.0,2026-12-24
+33FT,vRNA-bound TiLV replication complex bound to tilapia ANP32A: Consensus refinement with the replicase in mode B with closed core,ELECTRON MICROSCOPY,2.64,2026-12-23,2026-12-23,4,160,9,9,9,0,94.22,5,3,1,0.46,11,0,1.0,2026-12-24
+33FU,vRNA-bound TiLV replication complex bound to tilapia ANP32A: Consensus refinement with the replicase in mode B with open core,ELECTRON MICROSCOPY,2.87,2026-12-23,2026-12-23,4,160,13,13,13,0,97.31,8,4,1,0.45,14,0,1.0,2026-12-24
 33XT,YicC complex with MicA,ELECTRON MICROSCOPY,3.35,2026-12-09,2026-12-09,1,73,13,13,13,0,95.28,9,3,1,0.45,7,0,1.0,2026-12-10
 33YQ,Chaperone modulation and the structural basis for sRNA recognition in the conserved ribonuclease YicC,ELECTRON MICROSCOPY,3.35,2026-12-09,2026-12-09,1,73,14,14,14,0,93.15,10,1,3,0.45,8,0,1.0,2026-12-10
+34PO,50S ribosomal subunit with E-tRNA and RsfS from the alphaproteobacteria Asaia platycodi,ELECTRON MICROSCOPY,2.98,2026-12-23,2026-12-23,3,2857,1122,1122,1119,3,97.51,794,293,32,0.45,497,0,1.0,2026-12-24
+34PV,70S ribosome with E- and P-tRNA from the alphaproteobacteria Asaia platycodi,ELECTRON MICROSCOPY,3.01,2026-12-23,2026-12-23,6,4373,1821,1821,1814,7,97.41,1277,478,59,0.48,784,0,1.0,2026-12-24
+34PW,P- and E-site tRNA in Escherichia coli,ELECTRON MICROSCOPY,3.03,2026-12-23,2026-12-23,3,159,31,31,31,0,90.36,10,16,5,0.33,47,0,1.0,2026-12-24
+34PX,E-tRNA and HPF from Escherichia coli,ELECTRON MICROSCOPY,2.86,2026-12-23,2026-12-23,1,77,31,31,31,0,97.27,21,10,0,0.30,32,0,1.0,2026-12-24
+34PY,70S ribosome with E-tRNA and HPF from Rhodospirillum rubrum,ELECTRON MICROSCOPY,3.29,2026-12-23,2026-12-23,4,4374,1823,1823,1819,4,97.28,1166,598,55,0.50,644,0,1.0,2026-12-24
+34QA,70S ribosome with E- and P-tRNA from Rhodospirillum rubrum,ELECTRON MICROSCOPY,3.19,2026-12-23,2026-12-23,6,4449,1835,1835,1831,4,97.17,1155,621,55,0.52,683,0,1.0,2026-12-24
 353D,CRYSTAL STRUCTURE OF DOMAIN A OF THERMUS FLAVUS 5S RRNA AND THE CONTRIBUTION OF WATER MOLECULES TO ITS STRUCTURE,X-RAY DIFFRACTION,2.4,1997-11-10,2023-08-02,2,24,12,12,12,0,87.8,3,6,3,0.34,2,0,1.0,2026-11-18
 354D,Structure of loop E FROM E. coli 5S RRNA,X-RAY DIFFRACTION,1.5,1997-11-26,2024-02-21,2,24,11,11,10,0,99.81,8,2,0,0.85,0,0,1.0,2026-11-18
 357D,3.5 A structure of fragment I from E. coli 5S RRNA,X-RAY DIFFRACTION,3.5,1997-12-01,2024-02-21,3,61,27,27,26,0,95.05,13,12,1,0.44,12,0,1.0,2026-11-18
@@ -1744,7 +1783,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 36LE,RNA-dGMP complex with L-G-terminal primer,X-RAY DIFFRACTION,1.73,2026-07-01,2026-12-09,4,56,24,24,24,0,99.89,23,1,0,0.60,0,0,1.0,2026-12-10
 36LL,16mer self-complementary RNA duplex with L-U,X-RAY DIFFRACTION,1.35,2026-07-01,2026-12-09,1,16,0,0,0,0,,0,0,0,0.71,2,0,1.0,2026-12-10
 36LM,RNA-dGMP complex,X-RAY DIFFRACTION,1.42,2026-07-01,2026-12-09,2,28,12,12,12,0,100.0,12,0,0,0.69,0,0,1.0,2026-12-10
-36MQ,Thiamine pyrophosphate riboswitch bound to Z2,ELECTRON MICROSCOPY,3.85,2026-12-16,2026-12-16,1,82,35,35,35,0,98.64,21,14,0,0.37,34,2,1.0,2026-12-17
+36MQ,Thiamine pyrophosphate riboswitch bound to Z2,ELECTRON MICROSCOPY,3.85,2026-12-16,2026-12-23,1,82,35,35,35,0,98.64,21,14,0,0.37,34,2,1.0,2026-12-24
 36PB,"VIPR Ternary Complex with an ssDNA substrate, 10 subunits",ELECTRON MICROSCOPY,3.1,2026-09-16,2026-09-30,1,94,31,10,10,0,99.09,6,4,0,0.31,27,0,1.0,2026-11-18
 36PC,"VIPR Ternary Complex with an ssDNA substrate, 11 subunits",ELECTRON MICROSCOPY,3.0,2026-09-16,2026-09-30,1,94,32,10,10,0,99.59,8,2,0,0.29,29,0,1.0,2026-11-18
 36PD,P. fulva VIPR Ternary Complex with four subunits,ELECTRON MICROSCOPY,2.8,2026-09-16,2026-11-04,1,20,7,0,0,0,,0,0,0,0.30,5,0,1.0,2026-11-18
@@ -1772,7 +1811,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 37KX,Gammacoronavirus IBV dsRNA-bound nsp15,ELECTRON MICROSCOPY,3.0,2026-09-09,2026-11-04,2,42,19,19,19,0,95.19,11,6,2,0.64,2,0,1.0,2026-11-18
 37OP,Isoreticular co-crystal 1 with asymmetrical expanded duplex (31mer) containing RNA:DNA hybrid insert sequence GAAGAGAAGCAC,X-RAY DIFFRACTION,3.66,2026-08-12,2026-08-12,1,12,31,0,0,0,,0,0,0,0.15,3,0,1.0,2026-11-18
 37PO,Cryo-EM structure of the hovlinc ribozyme in complex with Fab BL3-6 at 4.5 A global resolution,ELECTRON MICROSCOPY,4.51,2026-12-16,2026-12-16,1,115,50,50,50,0,97.68,31,18,1,0.54,22,0,1.0,2026-12-17
-37PP,X-ray structure of the inactive G38A hovlinc ribozyme (mutant G89A) in complex with Fab BL3-6 Crystal Kappa variant,X-RAY DIFFRACTION,3.08,2026-12-16,2026-12-16,1,114,46,46,46,0,91.17,16,22,8,0.39,36,0,1.0,2026-12-17
+37PP,X-ray structure of the inactive G38A hovlinc ribozyme (mutant G89A) in complex with Fab BL3-6 Crystal Kappa variant,X-RAY DIFFRACTION,3.08,2026-12-16,2026-12-23,1,114,46,46,46,0,91.17,16,22,8,0.39,36,0,1.0,2026-12-24
 37PQ,Cryo-EM structure of the inactive G38A mutant hovlinc ribozyme in complex with Fab BL3-6 at 3.7 A global resolution,ELECTRON MICROSCOPY,3.71,2026-12-16,2026-12-16,1,115,48,48,48,0,96.67,31,16,1,0.43,33,1,1.0,2026-12-17
 37SF,Cryo-EM structure of the hovlinc ribozyme in complex with Fab BL3-6 at 4.5 A global resolution (alternative modeling),ELECTRON MICROSCOPY,4.51,2026-12-16,2026-12-16,1,115,49,49,49,0,98.39,37,12,0,0.57,17,0,1.0,2026-12-17
 37SO,"tC19Z RNA polymerase ribozyme, apo state",ELECTRON MICROSCOPY,3.1,2026-08-19,2026-08-19,1,602,66,66,66,0,94.85,27,35,4,0.46,34,0,1.0,2026-11-18
@@ -9849,8 +9888,8 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9Q3C,RNA oligonucleotide containing a 3'-deoxyapio-T,X-RAY DIFFRACTION,1.4,2025-11-05,2026-07-22,14,112,42,42,42,0,98.99,39,2,1,0.81,3,0,1.0,2026-11-18
 9Q3F,Structure of neurodevelopmental mutant AGO1 F180del in complex with guide RNA,ELECTRON MICROSCOPY,3.3,2025-11-05,2026-05-06,1,8,0,0,0,0,,0,0,0,0.33,0,0,1.0,2026-11-18
 9Q3G,Cryo-EM structure of human AGO1 in complex with guide RNA,ELECTRON MICROSCOPY,3.3,2025-10-29,2026-05-06,1,8,0,0,0,0,,0,0,0,0.28,1,0,1.0,2026-11-18
-9Q3Q,"Cryo-EM structure of translating Escherichia coli 70S ribosome bound to mRNA, P-site QKF-peptidyl-tRNAPhe, glycyl-tRNAGly in A/T conformation, EF-Tu-GDP, and bottromycin at 2.01A resolution",ELECTRON MICROSCOPY,2.01,2026-08-26,2026-09-23,6,4763,2177,2177,2170,7,99.27,1910,242,18,0.56,680,0,1.0,2026-11-18
-9Q3R,"Cryo-EM structure of the Escherichia coli 70S ribosome bound to mRNA, P-site fMet-tRNAfMet, glycyl-tRNAGly in A/T conformation, EF-Tu-GDPCP, and bottromycin at 1.99A resolution",ELECTRON MICROSCOPY,1.99,2026-08-26,2026-09-23,6,4741,2175,2175,2171,4,99.28,1925,232,14,0.56,693,1,1.0,2026-11-18
+9Q3Q,"Cryo-EM structure of translating Escherichia coli 70S ribosome bound to mRNA, P-site QKF-peptidyl-tRNAPhe, glycyl-tRNAGly in A/T conformation, EF-Tu-GDP, and bottromycin at 2.01A resolution",ELECTRON MICROSCOPY,2.01,2026-08-26,2026-12-23,6,4763,2177,2177,2170,7,99.27,1910,242,18,0.56,680,0,1.0,2026-12-24
+9Q3R,"Cryo-EM structure of the Escherichia coli 70S ribosome bound to mRNA, P-site fMet-tRNAfMet, glycyl-tRNAGly in A/T conformation, EF-Tu-GDPCP, and bottromycin at 1.99A resolution",ELECTRON MICROSCOPY,1.99,2026-08-26,2026-12-23,6,4741,2175,2175,2171,4,99.28,1925,232,14,0.56,693,1,1.0,2026-12-24
 9Q40,Pseudomonas aeruginosa 50S ribosome bound to RsfS (L1 stalk in 'mid' conformation),ELECTRON MICROSCOPY,2.29,2026-08-26,2026-11-04,3,3089,1393,1393,1388,5,99.18,1229,144,15,0.60,349,0,1.0,2026-11-18
 9Q42,Pseudomonas aeruginosa 50S ribosome bound to RsfS (L1 stalk 'in' conformation),ELECTRON MICROSCOPY,2.29,2026-08-26,2026-11-04,3,3089,1393,1393,1388,5,99.16,1231,141,16,0.59,355,0,1.0,2026-11-18
 9Q43,Pseudomonas aeruginosa 50S ribosome bound to RsfS (L1 stalk in 'out' conformation),ELECTRON MICROSCOPY,2.29,2026-08-26,2026-11-04,3,3089,1389,1389,1385,4,99.18,1225,146,14,0.60,348,0,1.0,2026-11-18
@@ -10030,7 +10069,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9SC3,Structure of Yeast RNA polymerase II elongation complex with ATP frame-19,ELECTRON MICROSCOPY,3.68,2026-07-01,2026-07-08,1,9,43,0,0,0,,0,0,0,0.60,0,0,1.0,2026-11-18
 9SC4,Structure of Yeast RNA polymerase II elongation complex with ATP frame-20,ELECTRON MICROSCOPY,3.76,2026-07-01,2026-07-08,1,9,43,0,0,0,,0,0,0,0.40,2,0,1.0,2026-11-18
 9SCU,Cryo-EM structure of the Arabidopsis thaliana 60S ribosomal subunit,ELECTRON MICROSCOPY,2.9,2026-06-10,2026-08-19,3,3666,1289,1289,1285,4,98.03,912,347,26,0.48,669,1,1.0,2026-11-18
-9SD9,6-Helix Bundle - with a Clasp (6HB-C)-dimer with 2'-Fluoro-modified pyrimidines (FY RNA),ELECTRON MICROSCOPY,9.6,2026-06-10,2026-12-09,2,1440,586,586,28,1,92.27,5,19,4,0.51,84,0,1.0,2026-12-10
+9SD9,6-Helix Bundle - with a Clasp (6HB-C)-dimer with 2'-Fluoro-modified pyrimidines (FY RNA),ELECTRON MICROSCOPY,9.6,2026-06-10,2026-12-23,2,1440,586,586,28,1,92.27,5,19,4,0.51,84,0,1.0,2026-12-24
 9SDA,Cryo-EM structure of the 70S ribosome from Francisella tularensis bound to a hibernation-promoting factor,ELECTRON MICROSCOPY,2.39,2026-05-06,2026-05-06,3,4529,1859,1859,1853,6,99.25,1616,225,12,0.54,511,0,1.0,2026-11-18
 9SDF,"Structure at 1.9 A resolution of Thermus thermophilus tyrosyl-tRNA synthetase bound to wild-type modified tRNA(Tyr), tyrosine and AMP",X-RAY DIFFRACTION,1.9,2025-09-03,2025-12-10,1,86,34,34,34,0,99.84,33,1,0,0.62,11,0,1.0,2026-11-18
 9SDP,Cryo-EM structure of the Arabidopsis thaliana 40S ribosomal subunit,ELECTRON MICROSCOPY,3.3,2026-06-10,2026-08-19,1,1804,414,414,413,1,96.06,221,173,19,0.46,254,0,1.0,2026-11-18
@@ -10208,10 +10247,10 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9TQA,"E. coli 70S ribosome, trapped conformational ground state of SSU-h44 apical loop, with A- and P-site tRNA",ELECTRON MICROSCOPY,2.06,2026-05-20,2026-12-09,6,4732,2133,2133,2129,4,98.86,1763,335,31,0.58,512,2,1.0,2026-12-10
 9TRD,Bacterial antiviral defense protein PD-T7-3 (H122A) in complex with single-stranded DNA and a fragment of RNA,ELECTRON MICROSCOPY,3.38,2026-09-16,2026-09-16,2,16,8,8,8,0,99.98,6,2,0,0.80,0,0,1.0,2026-11-18
 9TRE,Bacterial antiviral defense protein PD-T7-3 (H122A) in complex with a fragment of RNA,ELECTRON MICROSCOPY,3.08,2026-09-16,2026-09-16,2,14,7,7,7,0,96.42,2,5,0,0.81,0,0,1.0,2026-11-18
-9TRS,"Structure of the Plant mitochondrial pre-initiation complex 2, (SSU,mtIF3,mRNA)",ELECTRON MICROSCOPY,2.55,2026-11-04,2026-12-02,2,1619,700,700,698,2,98.51,561,127,10,0.51,304,2,1.0,2026-12-04
-9TRT,"Structure of the Plant mitochondrial pre-initiation complex 3, (SSU,mtIF3,mRNA,tRNA)",ELECTRON MICROSCOPY,3.05,2026-11-04,2026-12-02,3,1683,717,717,716,1,98.21,538,162,16,0.49,322,4,1.0,2026-12-04
-9TRV,"Structure of the Plant mitochondrial pre-initiation complex 1, (SSU,mtIF3)",ELECTRON MICROSCOPY,2.28,2026-11-04,2026-12-02,1,1611,699,699,697,2,98.52,558,129,10,0.51,299,2,1.0,2026-12-04
-9TS7,"Structure of the Plant mitochondrial initiation complex, (SSU, LSU, initiator tRNA, mRNA)",ELECTRON MICROSCOPY,2.92,2026-11-04,2026-12-02,5,4890,1929,1929,1921,8,98.27,1518,361,42,0.52,848,1,1.0,2026-12-04
+9TRS,"Structure of the Plant mitochondrial pre-initiation complex 2, (SSU,mtIF3,mRNA)",ELECTRON MICROSCOPY,2.55,2026-11-04,2026-12-23,2,1619,700,700,698,2,98.51,561,127,10,0.51,304,2,1.0,2026-12-24
+9TRT,"Structure of the Plant mitochondrial pre-initiation complex 3, (SSU,mtIF3,mRNA,tRNA)",ELECTRON MICROSCOPY,3.05,2026-11-04,2026-12-23,3,1683,717,717,716,1,98.21,538,162,16,0.49,322,4,1.0,2026-12-24
+9TRV,"Structure of the Plant mitochondrial pre-initiation complex 1, (SSU,mtIF3)",ELECTRON MICROSCOPY,2.28,2026-11-04,2026-12-23,1,1611,699,699,697,2,98.52,558,129,10,0.51,299,2,1.0,2026-12-24
+9TS7,"Structure of the Plant mitochondrial initiation complex, (SSU, LSU, initiator tRNA, mRNA)",ELECTRON MICROSCOPY,2.92,2026-11-04,2026-12-23,5,4890,1929,1929,1921,8,98.27,1518,361,42,0.52,848,1,1.0,2026-12-24
 9TT7,80S ribosome of WT EBV infected human B-cells,ELECTRON MICROSCOPY,2.2,2026-07-22,2026-09-16,5,7214,2061,2061,2056,5,99.15,1782,253,21,0.55,702,0,1.0,2026-11-18
 9TV2,80S ribosomes from primary B-cells infected with delta v-snoRNA1 EBV,ELECTRON MICROSCOPY,2.1,2026-07-01,2026-09-16,5,7214,2063,2063,2059,4,99.13,1773,262,24,0.58,647,1,1.0,2026-11-18
 9TVU,Structure of the Chlamydomonas reinhardtii chlororibosome,ELECTRON MICROSCOPY,2.52,2026-02-18,2026-06-24,5,4285,1936,1936,1931,5,99.06,1661,244,26,0.54,615,0,1.0,2026-11-18
@@ -10223,9 +10262,13 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9TZ5,Triple Stack Doxycycline Bound 50S Subunit of the Coxiella burnetii Ribosome,ELECTRON MICROSCOPY,2.22,2026-04-22,2026-11-04,2,3042,1365,1365,1364,1,98.81,1132,210,22,0.56,366,7,1.0,2026-11-18
 9TZ9,Empty 50S Subunit of the Coxiella burnetii Ribosome,ELECTRON MICROSCOPY,2.19,2026-04-22,2026-11-04,2,3042,1364,1364,1363,1,98.8,1126,216,21,0.55,373,8,1.0,2026-11-18
 9TZE,70S Coxiella burnetii Ribosome with Doxycycline and HPFcold,ELECTRON MICROSCOPY,2.48,2026-04-22,2026-11-04,3,4577,2095,2095,2092,3,98.87,1727,332,33,0.55,604,8,1.0,2026-11-18
+9TZQ,Human mitochondrial tRNA CCA-adding enzyme complex with TRNT1 and tRNA-Gln - (Composite model),ELECTRON MICROSCOPY,2.9,2026-12-23,2026-12-23,1,74,26,26,26,0,97.88,20,5,1,0.48,19,0,1.0,2026-12-24
 9TZV,60S ribosome subunit from plasmaFIB milled S. cerevisiae as part of a damage study,ELECTRON MICROSCOPY,3.2,2026-11-18,2026-12-02,3,3675,1353,1353,1353,0,98.33,1023,304,26,0.50,642,0,1.0,2026-12-04
-9U0F,Bovine ephemeral fever virus nucleoprotein in complex with RNA,ELECTRON MICROSCOPY,2.9,2026-11-25,2026-12-16,1,9,0,0,0,0,,0,0,0,0.26,3,0,1.0,2026-12-17
+9U0F,Bovine ephemeral fever virus nucleoprotein in complex with RNA,ELECTRON MICROSCOPY,2.9,2026-11-25,2026-12-23,1,9,0,0,0,0,,0,0,0,0.26,3,0,1.0,2026-12-24
+9U0I,"Human mitochondrial tRNA CCA-adding enzyme complex with TRNT1, CpCpp, and tRNA-Tyr - (Composite model)",ELECTRON MICROSCOPY,3.0,2026-12-23,2026-12-23,1,66,25,25,25,0,98.99,22,3,0,0.53,14,0,1.0,2026-12-24
 9U0O,Priestia megaterium isoleucyl-tRNA synthetase 2 in complex with Escherichia coli tRNA-Ile-GAU and ATP,X-RAY DIFFRACTION,5.3,2026-09-16,2026-11-25,4,308,127,127,127,0,98.84,102,23,2,0.59,52,0,1.0,2026-11-26
+9U0S,Human mitochondrial tRNA CCA-adding enzyme complex with TRNT1 and tRNA-Tyr-3'CC - (Composite model),ELECTRON MICROSCOPY,3.0,2026-12-23,2026-12-23,1,68,25,25,25,0,97.44,17,7,1,0.48,17,0,1.0,2026-12-24
+9U14,Human mitochondrial tRNA CCA-adding enzyme complex with TRNT1 and tRNA-Tyr-3'CCC - (Composite model),ELECTRON MICROSCOPY,3.0,2026-12-23,2026-12-23,1,69,25,25,24,1,98.91,20,3,1,0.41,19,0,1.0,2026-12-24
 9U47,Cryo-EM structure of spMETTL16 in complex with U6 snRNA_delta17,ELECTRON MICROSCOPY,3.4,2025-08-06,2025-09-24,1,82,17,17,17,0,97.73,11,6,0,0.47,10,0,1.0,2026-11-18
 9U48,Cryo-EM structure of spMETTL16 in complex with U6 snRNA and SAM,ELECTRON MICROSCOPY,2.99,2025-08-06,2025-09-24,1,99,18,18,18,0,95.89,12,4,2,0.36,14,0,1.0,2026-11-18
 9U49,crystal structure of Cdn1 in complex with cA4,X-RAY DIFFRACTION,1.9,2026-02-04,2026-02-04,1,4,0,0,0,0,,0,0,0,0.00,3,0,1.0,2026-11-18
@@ -10520,7 +10563,7 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9YMX,De novo initial transcribing RNA polymerase with 5-mer RNA AUCUA (RPitc5b),ELECTRON MICROSCOPY,2.7,2026-04-29,2026-06-03,1,5,27,0,0,0,,0,0,0,0.57,1,0,1.0,2026-11-18
 9YMY,De novo initial transcribing RNA polymerase with 9-mer RNA (RPitc9),ELECTRON MICROSCOPY,3.1,2026-04-29,2026-06-03,1,9,24,0,0,0,,0,0,0,0.66,1,0,1.0,2026-11-18
 9YN0,De novo initial transcribing RNA polymerase with sigma 70 region 1.1 bound (RPitc-s70_1.1),ELECTRON MICROSCOPY,2.9,2026-04-29,2026-06-03,1,3,48,0,0,0,,0,0,0,0.40,1,0,1.0,2026-11-18
-9YN7,"De Novo RNA Pseudocycle, pC2-240-0",ELECTRON MICROSCOPY,6.63,2026-10-14,2026-10-14,1,242,92,92,92,0,98.73,78,12,2,0.74,18,1,1.0,2026-11-18
+9YN7,"De Novo RNA Pseudocycle, pC2-240-0",ELECTRON MICROSCOPY,6.63,2026-10-14,2026-12-23,1,242,92,92,92,0,98.73,78,12,2,0.74,18,1,1.0,2026-12-24
 9YNP,Cryo-EM structure of Escherichia coli transcription initiation complex with GpA and pseudouridimycin (PUM),ELECTRON MICROSCOPY,3.06,2026-04-08,2026-04-22,1,2,12,0,0,0,,0,0,0,0.97,0,0,1.0,2026-11-18
 9YNQ,Cryo-EM structure of Escherichia coli transcription initiation complex with GpA and des-hydroxy pseudouridimycin (des-hydroxy PUM),ELECTRON MICROSCOPY,3.32,2026-04-08,2026-04-22,1,2,12,0,0,0,,0,0,0,0.90,0,0,1.0,2026-11-18
 9YPE,"S. aureus YhaM D193A hexamer, 2 NTDs, hairpin RNA substrate",ELECTRON MICROSCOPY,3.2,2026-06-10,2026-07-01,1,40,10,10,10,0,99.68,9,1,0,0.72,1,0,1.0,2026-11-18
@@ -10665,8 +10708,8 @@ pdb_id,title,method,resolution,release_date,revision_date,rna_chains,rna_nucleot
 9ZIX,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 20",ELECTRON MICROSCOPY,3.68,2026-05-13,2026-12-16,1,417,172,172,172,0,94.2,92,65,15,0.38,144,0,1.0,2026-12-17
 9ZIY,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 21",ELECTRON MICROSCOPY,3.3,2026-05-13,2026-12-16,1,417,167,167,166,1,94.42,87,66,13,0.40,121,0,1.0,2026-12-17
 9ZIZ,"Cryo-EM structure of Geobacillus stearothermophilus RNase P holoenzyme in 1 mM Mg2+, conformer 19",ELECTRON MICROSCOPY,3.24,2026-05-13,2026-12-16,1,417,171,171,171,0,95.78,103,54,14,0.44,104,0,1.0,2026-12-17
-9ZJ9,"Structure of the yeast stable-intron complex spliceosome, state I",ELECTRON MICROSCOPY,2.74,2026-12-16,2026-12-16,5,1712,132,132,132,0,98.78,105,27,0,0.54,50,2,1.0,2026-12-17
-9ZJA,"Structure of the yeast stable-intron complex spliceosome, state II",ELECTRON MICROSCOPY,2.59,2026-12-16,2026-12-16,5,1712,130,130,130,0,98.88,105,25,0,0.54,49,3,1.0,2026-12-17
+9ZJ9,"Structure of the yeast stable-intron complex spliceosome, state I",ELECTRON MICROSCOPY,2.74,2026-12-16,2026-12-23,5,1712,132,132,132,0,98.78,105,27,0,0.54,50,2,1.0,2026-12-24
+9ZJA,"Structure of the yeast stable-intron complex spliceosome, state II",ELECTRON MICROSCOPY,2.59,2026-12-16,2026-12-23,5,1712,130,130,130,0,98.88,105,25,0,0.54,49,3,1.0,2026-12-24
 9ZN2,Escherichia coli 70S ribosome initiation complex bound to IF1 and extended IF2-GDPCP (70S IC*),ELECTRON MICROSCOPY,3.0,2026-09-30,2026-09-30,5,4667,2026,2026,2019,7,98.67,1613,373,33,0.52,664,0,1.0,2026-11-18
 9ZNF,Cryo-EM structure of the Methanosarcina acetivorans 70S ribosome in complex with SriA and SriB,ELECTRON MICROSCOPY,2.03,2026-01-28,2026-07-01,4,4590,1982,1982,1974,8,99.05,1681,274,19,0.60,625,3,1.0,2026-11-18
 9ZNG,Cryo-EM structure of the Methanosarcina acetivorans 70S ribosome in complex with SriD,ELECTRON MICROSCOPY,2.06,2026-01-28,2026-07-01,4,4590,1990,1990,1983,7,99.24,1748,214,21,0.60,576,2,1.0,2026-11-18
