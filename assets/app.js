@@ -75,7 +75,15 @@
   // the totals are shown on the key-protected track/ page.
   const COUNTER_URL = window.RUBRIC_COUNTER_URL || "https://rubric-counter.yesselmanlab-unl.workers.dev";
 
-  function count(kind, id) {
+  // Visitors in Nebraska are left out, because most of them are the lab itself. The check only
+  // answers yes or no and stores nothing; if it cannot be reached, the visitor is counted.
+  const IN_NEBRASKA = fetch("https://nebraska-visitor-check.yesselmanlab.workers.dev/")
+    .then((answer) => answer.json())
+    .then((visitor) => visitor.nebraska === true)
+    .catch(() => false);
+
+  async function count(kind, id) {
+    if (await IN_NEBRASKA) return;
     const query = `k=${kind}` + (id ? `&id=${encodeURIComponent(id)}` : "");
     fetch(`${COUNTER_URL}/hit?${query}`, { method: "POST", keepalive: true }).catch(() => {});
   }
